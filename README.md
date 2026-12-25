@@ -4,7 +4,7 @@
 
 Список читает RyazhaHome, главный экран сборки [Ряженка](https://github.com/Dimasick-git/Ryzhenka): порты видны в разделе Ownfoil и в «Homebrew → Каталог» и ставятся оттуда. Прочитать его может любая программа, формат описан в [docs/format.md](docs/format.md).
 
-Готовый список: <https://dimasick-git.github.io/switch-ports/ports.json>, картинки рядом, в `icons/`. То же самое лежит в ветке `list`.
+Готовый список лежит в ветке `list`: <https://raw.githubusercontent.com/Dimasick-git/switch-ports/list/ports.json>, картинки рядом, в `icons/`. То же самое — на странице <https://dimasick-git.github.io/switch-ports/ports.json>.
 
 ## Что попадает в список
 

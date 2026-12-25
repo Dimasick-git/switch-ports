@@ -198,6 +198,41 @@ class Api(unittest.TestCase):
             with self.assertRaises(net.Heavy):
                 self.api(s).graphql("x")
 
+    def test_graphql_waits_for_the_limit_too(self):
+        """О кончившемся лимите GraphQL говорит ответом 200: в действиях GitHub он всего тысяча вопросов в час."""
+        spent = json.dumps({"errors": [{"type": "RATE_LIMITED", "message": "API rate limit exceeded for site ID installation."}]}).encode()
+        for told, nap in (({"X_RateLimit_Remaining": 0, "X_RateLimit_Reset": 1090}, 91), ({"Retry_After": 7}, 7), ({}, 60)):
+            turns = []
+
+            def limited(r):
+                turns.append(1)
+                r.send(200, spent, **told) if len(turns) == 1 else r.send(200, b'{"data": {"a": 1}}')
+            with self.subTest(told), Server({"/graphql": limited}) as s:
+                self.assertEqual(self.api(s).graphql("x"), {"a": 1})
+                self.assertEqual(self.slept, [nap])
+
+    def test_graphql_does_not_wait_longer_than_allowed(self):
+        spent = json.dumps({"errors": [{"type": "RATE_LIMITED", "message": "API rate limit exceeded"}]}).encode()
+        with Server({"/graphql": lambda r: r.send(200, spent, X_RateLimit_Remaining=0, X_RateLimit_Reset=9000)}) as s:
+            with self.assertRaises(net.Limited):
+                self.api(s, patience=60).graphql("x")
+
+    def test_graphql_question_github_has_no_time_for(self):
+        """На ответ у GitHub десять секунд. Не уложился два раза подряд — вопрос велик: спросить надо о меньшем, а не о том же ещё пять раз."""
+        with Server({"/graphql": lambda r: r.send(502, b"<html>")}) as s:
+            with self.assertRaises(net.Heavy):
+                self.api(s).graphql("x")
+            self.assertEqual(len(s.seen), 2)
+
+    def test_graphql_one_stumble_is_not_a_reason(self):
+        turns = []
+
+        def stumble(r):
+            turns.append(1)
+            r.send(502, b"<html>") if len(turns) == 1 else r.send(200, b'{"data": {"a": 1}}')
+        with Server({"/graphql": stumble}) as s:
+            self.assertEqual(self.api(s).graphql("x"), {"a": 1})
+
     def test_graphql_refusal_is_an_error(self):
         body = json.dumps({"errors": [{"message": "bad"}]}).encode()
         with Server({"/graphql": lambda r: r.send(200, body)}) as s:

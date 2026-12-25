@@ -47,7 +47,7 @@ def romfs(files):
     return head + bytes(table) + bytes(names) + b"\0" * (data_at - file_at - len(names)) + bytes(data)
 
 
-def nro(names=None, version="1.0.0", icon=b"\xff\xd8icon", files=None, code=0x3000, assets=True, console=0, strings=b"", plugin=False):
+def nro(names=None, version="1.0.0", icon=b"\xff\xd8\xff\xe0icon", files=None, code=0x3000, assets=True, console=0, strings=b"", plugin=False):
     """console — для какой консоли собрано: 0 — не сказано, 1 и 2 — первая и вторая Switch. strings — что лежит среди констант. plugin — плагин к игре: MOD0 есть, а записей libnx за ним нет."""
     body = bytearray(code)
     body[0x10:0x20] = b"NRO0" + struct.pack("<III", 0, code, 0)

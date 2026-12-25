@@ -21,11 +21,16 @@ def glance(api, names, step=100):
                 lambda r: {"repo": r["nameWithOwner"], "about": (r["description"] or "").strip(), "topics": [t["topic"]["name"] for t in r["repositoryTopics"]["nodes"]]})
 
 
-def with_files(api, names, step=40):
+def with_files(api, names, step=40, ours=pick.named):
     """Те из репозиториев, в чьих выпусках есть файл, названный для Switch."""
     got = _ask(api, names, step, "fragment Card on Repository { nameWithOwner isPrivate releases(first: 6, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { isDraft releaseAssets(first: 60) { nodes { name } } } } }",
-               lambda r: (r["nameWithOwner"], pick.named([a["name"] for one in r["releases"]["nodes"] if not one["isDraft"] for a in one["releaseAssets"]["nodes"]])))
-    return sorted(name for name, ours in got.values() if ours)
+               lambda r: (r["nameWithOwner"], ours([a["name"] for one in r["releases"]["nodes"] if not one["isDraft"] for a in one["releaseAssets"]["nodes"]])))
+    return sorted(name for name, yes in got.values() if yes)
+
+
+def perhaps(api, names):
+    """Те, чьи выпуски стоит вскрыть: среди файлов есть такой, что может оказаться портом."""
+    return with_files(api, names, ours=lambda names: pick.switch_files(names) or pick.packages(names) or pick.closed_files(names))
 
 
 def downloads(api, files, step=50):

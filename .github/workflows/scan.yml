@@ -32,7 +32,7 @@ jobs:
         run: python3 -m unittest discover -s tests -t .
 
       # Что уже смотрели: без этого каждый день пришлось бы вскрывать все выпуски заново
-      - uses: actions/cache@v5
+      - uses: actions/cache/restore@v5
         with:
           path: state
           key: looked-${{ github.run_id }}
@@ -51,6 +51,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scan.py find look where book ${{ inputs.anyway && 'anyway' || '' }}
+
+      # Обход не дошёл до конца — сделанное остаётся: завтра он продолжит, а не начнёт сначала
+      - uses: actions/cache/save@v5
+        if: always()
+        with:
+          path: state
+          key: looked-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Сомнительное: решает человек, ответ — в lists/rules.json
       - uses: actions/upload-artifact@v7
@@ -73,8 +80,9 @@ jobs:
           git commit -q -m "Список портов"
           git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" list
 
-      # Страница — первый адрес, по которому список читает HOME; ветка — запасной. Сама страница за веткой не следит: коммиты,
-      # отправленные с ключом действия, GitHub Pages не замечает. В настройках репозитория: Pages → Source → GitHub Actions
+      # Страница — запасной адрес: HOME читает список из ветки, а сюда идёт, если ветка не ответила. Сама страница за веткой
+      # не следит: коммиты, отправленные с ключом действия, GitHub Pages не замечает. В настройках репозитория: Pages →
+      # Source → GitHub Actions
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -23,7 +23,7 @@ class Gone(Refused):
 
 
 class Heavy(Refused):
-    """GitHub бросил отвечать на середине: вопрос слишком велик, спрашивать надо о меньшем."""
+    """GitHub не успел ответить или бросил на середине: вопрос слишком велик, спрашивать надо о меньшем."""
 
 
 class Limited(Refused):
@@ -221,6 +221,11 @@ def page(url, most, pause=_nap):
     raise Refused("связь рвётся: " + url)
 
 
+def _spent(answer):
+    """GraphQL и о кончившемся лимите говорит ответом 200."""
+    return isinstance(answer, dict) and any(e.get("type") == "RATE_LIMITED" or "rate limit" in str(e.get("message")).lower() for e in answer.get("errors") or [])
+
+
 class Api:
     """GitHub. Кончился лимит — ждём, сколько он сказал, но не дольше patience секунд на вопрос."""
 
@@ -232,7 +237,7 @@ class Api:
         if not self.token:
             raise NoKey("нет ключа GitHub: переменная GITHUB_TOKEN пуста")
         headers = {"Authorization": "Bearer " + self.token, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
-        spent = 0
+        waited, late = 0, 0
         for turn in range(TRIES):
             wait = min(2 ** turn, 30)
             try:
@@ -243,26 +248,32 @@ class Api:
                     r.link.close()
                 self.asked += 1
                 if r.status == 200:
-                    return json.loads(data)
+                    answer = json.loads(data)
+                    if not _spent(answer):
+                        return answer
                 if r.status in (404, 410, 451):
                     return None
                 if r.status == 401:
                     raise NoKey("GitHub не принял ключ из GITHUB_TOKEN")
-                if r.status in (403, 429):
+                if r.status in (200, 403, 429):
                     if r.getheader("Retry-After"):
                         wait = int(r.getheader("Retry-After"))
                     elif r.getheader("X-RateLimit-Remaining") == "0":
                         wait = max(1, int(r.getheader("X-RateLimit-Reset")) - int(self.clock()) + 1)
-                    elif b"rate limit" in data.lower():
+                    elif r.status == 200 or b"rate limit" in data.lower():
                         wait = 60
                     else:
                         raise Refused("GitHub отказал: %s %s" % (path, data[:200].decode("utf-8", "replace")))
                 elif r.status < 500:
                     raise Refused("GitHub ответил %d: %s %s" % (r.status, path, data[:200].decode("utf-8", "replace")))
+                elif path == "/graphql":            # на ответ у него десять секунд
+                    late += 1
+                    if late > 1:
+                        raise Heavy("GitHub не успел ответить: вопрос слишком велик")
             except (OSError, http.client.HTTPException, ValueError):
                 pass
-            spent += wait
-            if spent > self.patience:
+            waited += wait
+            if waited > self.patience:
                 raise Limited("GitHub просит ждать %d с: %s" % (wait, path))
             self.pause(wait)
         raise Refused("GitHub не отвечает: " + path)

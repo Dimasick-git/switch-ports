@@ -42,10 +42,10 @@ class Book(Folder):
             scan.write_book(api=api)
         return {e["repo"]: e for e in scan.load("out/ports.json", {})["ports"]}
 
-    def picture(self, path):
+    def picture(self, path, data=b"\xff\xd8\xff\xe0jpeg"):
         os.makedirs(os.path.dirname(scan.at(path)), exist_ok=True)
         with open(scan.at(path), "wb") as f:
-            f.write(b"jpeg")
+            f.write(data)
 
     def test_renamed_repository_is_still_known(self):
         self.add("New/game-nx", was="Old/game")
@@ -111,6 +111,16 @@ class Book(Folder):
         self.assertEqual((got["a/one"]["icon"], got["a/two"]["icon"]), ("aa", ""))
         self.assertEqual(os.listdir(scan.at("out/icons")), ["aa.jpg"])
 
+    def test_what_the_program_cannot_draw_is_left_out(self):
+        self.picture("state/icons/aa.jpg", b"\x89PNG\r\n\x1a\npng")
+        self.picture("state/icons/bb.jpg", b"BM6D\0\0")
+        self.picture("out/icons/cc.jpg", b"<?xml version")
+        for n, icon in enumerate(("aa", "bb", "cc")):
+            self.add("a/%d" % n, icon=icon)
+        got = self.book()
+        self.assertEqual([got["a/%d" % n]["icon"] for n in range(3)], ["aa", "", ""])
+        self.assertEqual(os.listdir(scan.at("out/icons")), ["aa.jpg"])
+
     def test_list_that_shrank_is_not_written(self):
         for i in range(40):
             self.add("a/game%d" % i)
@@ -162,9 +172,9 @@ class Catalogs(Folder):
         with open(scan.at(path), "w", encoding="utf-8") as f:
             f.write(text)
 
-    def look_for(self, with_files=lambda api, part: []):
-        with unittest.mock.patch.object(scan.find, "search", lambda api, q: ["c/found"]), unittest.mock.patch.object(scan.find, "authors", lambda api, part: []), \
-                unittest.mock.patch.object(scan.repos, "with_files", with_files), contextlib.redirect_stdout(io.StringIO()):
+    def look_for(self, with_files=lambda api, part: [], perhaps=lambda api, part: part, authors=lambda api, part: [], search=lambda api, q: ["c/found"]):
+        with unittest.mock.patch.object(scan.find, "search", search), unittest.mock.patch.object(scan.find, "authors", authors), \
+                unittest.mock.patch.object(scan.repos, "with_files", with_files), unittest.mock.patch.object(scan.repos, "perhaps", perhaps), contextlib.redirect_stdout(io.StringIO()):
             scan.look_for(unittest.mock.Mock(asked=0))
         return scan.load("state/found.json", {})
 
@@ -195,6 +205,42 @@ class Catalogs(Folder):
             self.write("lists/games.txt", "%s/gone\n" % s.url)
             scan.save("state/search.json", {"full": "2020-01-01", "last": "2020-01-01"})        # через неделю список не ответил — прошлые находки остаются
             self.assertEqual((sorted(self.look_for(with_files)), scan.listed()), (["a/one", "c/found"], {"a/one"}))
+
+    def test_only_those_with_files_for_switch_stay(self):
+        """Сколько бы вопросов ни нашли репозиторий, о его файлах спрашиваем раз; о тех, кто в чужих списках, не спрашиваем вовсе."""
+        asked = []
+
+        def perhaps(api, part):
+            asked.extend(part)
+            return [n for n in part if n != "c/pc"]
+        self.write("lists/queries.txt", "topic:switch-port\nnx port\n")
+        self.write("lists/games.txt", "")
+        scan.save("state/porthub.json", [{"repo": "Hub/One"}])
+        got = self.look_for(perhaps=perhaps, search=lambda api, q: ["c/found", "c/pc", "Hub/One"], authors=lambda api, part: ["c/found", "c/more"])
+        self.assertEqual({k: sorted(v) for k, v in got.items()}, {"Hub/One": ["nx port", "porthub", "topic:switch-port"], "c/found": ["author", "nx port", "topic:switch-port"], "c/more": ["author"]})
+        self.assertEqual(sorted(asked), ["c/found", "c/more", "c/pc"])
+
+    def test_files_github_says_nothing_about(self):
+        def perhaps(api, part):
+            raise scan.net.Refused("нет ответа")
+        self.write("lists/queries.txt", "topic:switch-port\n")
+        self.write("lists/games.txt", "")
+        scan.save("state/found.json", {"a/old": ["q"]})
+        self.assertEqual(sorted(self.look_for(perhaps=perhaps)), ["a/old"])
+        self.assertEqual(scan.load("state/search.json", {}), {})
+
+    def test_author_github_says_nothing_about(self):
+        """GitHub не ответил об одном авторе — обход идёт дальше, прошлые находки остаются, а завтра спросим обо всех снова."""
+        def authors(api, part):
+            if "hub" in part:
+                raise scan.net.Refused("нет ответа")
+            return ["%s/other" % login for login in part]
+        self.write("lists/queries.txt", "topic:switch-port\n")
+        self.write("lists/games.txt", "")
+        scan.save("state/found.json", {"hub/old": ["author"]})
+        scan.save("state/porthub.json", [{"repo": "Hub/One"}, {"repo": "me/two"}])
+        self.assertEqual(sorted(self.look_for(authors=authors)), ["Hub/One", "c/found", "hub/old", "me/other", "me/two"])
+        self.assertEqual(scan.load("state/search.json", {}), {})
 
     def test_games_of_the_store_are_looked_at_too(self):
         self.write("lists/queries.txt", "topic:switch-port\n")

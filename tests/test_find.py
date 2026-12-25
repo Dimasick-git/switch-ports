@@ -8,9 +8,8 @@ from ports import find, net
 from tests.server import Server
 
 
-def repo(name, files=("a.nro",), created="2024-01-01", **k):
-    rel = [{"tagName": "1", "isDraft": False, "isPrerelease": False, "publishedAt": "2024-02-01T00:00:00Z", "releaseAssets": {"nodes": [{"name": f} for f in files]}}] if files else []
-    return {"nameWithOwner": name, "createdAt": created + "T00:00:00Z", "isFork": k.get("fork", False), "releases": {"nodes": rel}}
+def repo(name, releases=1, created="2024-01-01", **k):
+    return {"nameWithOwner": name, "createdAt": created + "T00:00:00Z", "isFork": k.get("fork", False), "releases": {"totalCount": releases}}
 
 
 class GitHub:
@@ -58,9 +57,17 @@ class Search(unittest.TestCase):
         gh = GitHub([repo("a/%d" % i, created="2024-05-05") for i in range(150)], most=100)
         self.assertEqual(len(find.search(gh, "switch", most=100)), 100)
 
-    def test_repository_without_files_for_switch_is_not_a_candidate(self):
-        gh = GitHub([repo("a/good"), repo("a/none", files=None), repo("a/pc", files=("game-windows.zip",)), repo("a/packed", files=("Game_NX.7z",)), repo("a/system", files=("game.nsp",))])
-        self.assertEqual(sorted(find.search(gh, "switch")), ["a/good", "a/packed", "a/system"])
+    def test_repository_without_releases_is_not_a_candidate(self):
+        gh = GitHub([repo("a/good"), repo("a/none", releases=0)])
+        self.assertEqual(sorted(find.search(gh, "switch")), ["a/good"])
+
+    def test_question_is_cheap(self):
+        """Лимит GitHub считает не вопросы, а вложенные списки: о файлах выпусков поиск не спрашивает, зато страница у него самая большая."""
+        gh = GitHub([repo("a/one")])
+        find.search(gh, "switch")
+        find.authors(gh, ["a"])
+        self.assertEqual([v["n"] for v in gh.asked], [100, 100])
+        self.assertNotIn("releaseAssets", find.SEARCH + find.AUTHOR)
 
 
 class Authors(unittest.TestCase):

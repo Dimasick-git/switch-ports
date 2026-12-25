@@ -3,23 +3,17 @@ import datetime
 import json
 import re
 
-from ports import net, pick
+from ports import net
 
 PORTHUB = "https://porthub-cache.atomiccat404.workers.dev/catalog"
 STORE = "https://switch.cdn.fortheusers.org/repo.json"
 WEEK = 7
 
-CARD = """nameWithOwner createdAt isFork
-releases(first: 6, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft isPrerelease publishedAt releaseAssets(first: 40) { nodes { name } } } }"""
+CARD = "nameWithOwner createdAt isFork releases { totalCount }"        # лимит GitHub считает вложенные списки: о файлах выпусков спросим потом и раз на репозиторий
 SEARCH = """query($q: String!, $n: Int!, $after: String) { search(query: $q, type: REPOSITORY, first: $n, after: $after) {
 repositoryCount pageInfo { hasNextPage endCursor } nodes { ... on Repository { %s } } } }""" % CARD
 AUTHOR = """query($login: String!, $n: Int!, $after: String) { repositoryOwner(login: $login) {
 repositories(first: $n, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC) { pageInfo { hasNextPage endCursor } nodes { %s } } } }""" % CARD
-
-
-def _ours(r):
-    names = [a["name"] for rel in r["releases"]["nodes"] if not rel["isDraft"] for a in rel["releaseAssets"]["nodes"]]
-    return bool(pick.switch_files(names) or pick.packages(names) or pick.closed_files(names))
 
 
 def _pages(api, query, where, **v):
@@ -49,7 +43,7 @@ def questions(lines, past, today):
     return ["%s pushed:>=%s" % (q, day(past["last"]) - datetime.timedelta(2)) for q in lines], False
 
 
-def search(api, q, step=50, most=1000, since=datetime.date(2017, 1, 1), till=None):
+def search(api, q, step=100, most=1000, since=datetime.date(2017, 1, 1), till=None):
     """{репозиторий: форк ли}. GitHub показывает не больше тысячи находок на вопрос, поэтому большой вопрос делим по дате создания."""
     out, todo = {}, [(since, till or datetime.date.today())]
     while todo:
@@ -59,16 +53,16 @@ def search(api, q, step=50, most=1000, since=datetime.date(2017, 1, 1), till=Non
                 mid = a + (b - a) // 2
                 todo += [(a, mid), (mid + datetime.timedelta(1), b)]
                 break
-            out.update((r["nameWithOwner"], r["isFork"]) for r in part["nodes"] if r and _ours(r))
+            out.update((r["nameWithOwner"], r["isFork"]) for r in part["nodes"] if r and r["releases"]["totalCount"])
     return out
 
 
-def authors(api, logins, step=50):
+def authors(api, logins, step=100):
     """Остальные репозитории тех, кто уже делал порты."""
     out = {}
     for login in logins:
         for part in _pages(api, AUTHOR, lambda d: (d["repositoryOwner"] or {}).get("repositories"), login=login, n=step):
-            out.update((r["nameWithOwner"], r["isFork"]) for r in part["nodes"] if r and _ours(r))
+            out.update((r["nameWithOwner"], r["isFork"]) for r in part["nodes"] if r and r["releases"]["totalCount"])
     return out
 
 

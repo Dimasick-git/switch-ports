@@ -110,35 +110,42 @@ def look_for(api):
     if anew:
         free_games(api)
     known = {"porthub": [r["repo"] for r in load("state/porthub.json", [])], "list": sorted({r.lower(): r for links in load("state/links.json", {}).values() for r in links}.values()), "store": sorted(games(load("state/store.json", {}))), "games": load("state/games.json", [])}
-    for whose, repositories in known.items():
+    for name, repositories in known.items():
         for r in repositories:
-            fresh.setdefault(r, []).append(whose)
+            fresh.setdefault(r, []).append(name)
 
     def one(q):
         t = time.time()
         got = find.search(api, q)
         print("%5d  %4.0f c  %s" % (len(got), time.time() - t, q), flush=True)
         return q, got
-    with pool.ThreadPoolExecutor(3) as p:
-        for job in [p.submit(one, q) for q in ask]:
+
+    def whose(got):
+        for r in got[1]:
+            fresh.setdefault(r, []).append(got[0])
+
+    def take(jobs, use):
+        """Ответы — в дело; на что GitHub не ответил, то остальному не помеха."""
+        for job in jobs:
             try:
-                q, got = job.result()
-                for r in got:
-                    fresh.setdefault(r, []).append(q)
+                use(job.result())
             except net.Refused as x:
                 bad.append(str(x))
                 print("НЕТ ОТВЕТА", x, flush=True)
+    sure, good = set(fresh), set()
+    with pool.ThreadPoolExecutor(3) as p:
+        take([p.submit(one, q) for q in ask], whose)
         if anew:
-            logins = sorted({r.split("/")[0].lower() for repositories in known.values() for r in repositories})
-            for got in p.map(lambda part: find.authors(api, part), [logins[i::3] for i in range(3)]):
-                for r in got:
-                    fresh.setdefault(r, []).append("author")
+            take([p.submit(lambda login: ("author", find.authors(api, [login])), login) for login in sorted({r.split("/")[0].lower() for r in sure})], whose)
+        names = sorted(set(fresh) - sure)
+        take([p.submit(repos.perhaps, api, names[i:i + 40]) for i in range(0, len(names), 40)], good.update)
+    fresh = {r: why for r, why in fresh.items() if r in sure or r in good}
     if bad or not anew:                             # ответили не на всё — прошлые находки не забываем
         fresh = dict(found, **fresh)
     save("state/found.json", fresh)
     if not bad:
         save("state/search.json", {"full": str(today) if anew else past["full"], "last": str(today)})
-    print("нашлось", len(fresh), "вопросов без ответа", len(bad), "обращений", api.asked, flush=True)
+    print("нашлось", len(fresh), "из", len(names) + len(sure), "вопросов без ответа", len(bad), "обращений", api.asked, flush=True)
 
 
 def choose(api, names, full):
@@ -358,17 +365,24 @@ def put_out(folder, ports):
     save(folder + "/ports.json", {"format": 1, "made": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "ports": ports}, rows="ports")
 
 
+def is_picture(path):
+    """Программа рисует JPEG и PNG, а вшито в порты бывает всякое: и BMP, и страница с ошибкой."""
+    if not os.path.exists(path):
+        return False
+    with open(path, "rb") as f:
+        return f.read(8).startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n"))
+
+
 def pictures(folder, ports):
-    """icons — ровно те значки, что есть в списке. Потерялся значок — запись без него, программа покажет букву."""
+    """icons — ровно те значки, что есть в списке. Потерялся значок или он не картинка — запись без него, программа покажет букву."""
     folder += "/icons"
     os.makedirs(at(folder), exist_ok=True)
     for e in ports:
         there, here = at(folder, e["icon"] + ".jpg"), at("state/icons", e["icon"] + ".jpg")
-        if e["icon"] and not os.path.exists(there):
-            if os.path.exists(here):
-                shutil.copyfile(here, there)
-            else:
-                e["icon"] = ""
+        if e["icon"] and not os.path.exists(there) and os.path.exists(here):
+            shutil.copyfile(here, there)
+        if not is_picture(there):
+            e["icon"] = ""
     for name in set(os.listdir(at(folder))) - {e["icon"] + ".jpg" for e in ports}:
         os.remove(at(folder, name))
 

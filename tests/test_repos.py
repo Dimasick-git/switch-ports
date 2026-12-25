@@ -83,6 +83,14 @@ class WithFiles(unittest.TestCase):
         api = GitHub(("a/one", node("A/One", "one-win64.zip", "one-switch.zip")), ("b/two", node("b/two", "two.zip")), ("c/three", node("c/three", "three.nro", draft=True)))
         self.assertEqual(repos.with_files(api, ["a/one", "b/two", "c/three", "gone/away"]), ["A/One"])
 
+    def test_those_worth_opening(self):
+        """Кого нашёл поиск, тот о Switch уже сказал: файлу его имени говорить не обязательно, лишь бы он не был явно чужим."""
+        def node(repo, *names, draft=False):
+            return {"nameWithOwner": repo, "isPrivate": False, "releases": {"nodes": [{"isDraft": draft, "releaseAssets": {"nodes": [{"name": n} for n in names]}}]}}
+        files = {"a/good": ["a.nro"], "a/plain": ["game.zip"], "a/packed": ["Game_NX.7z"], "a/system": ["game.nsp"], "a/pc": ["game-windows.zip"], "a/none": []}
+        api = GitHub(*((n, node(n, *f)) for n, f in files.items()), ("a/draft", node("a/draft", "a.nro", draft=True)))
+        self.assertEqual(repos.perhaps(api, [*files, "a/draft"]), ["a/good", "a/packed", "a/plain", "a/system"])
+
 
 class Glance(unittest.TestCase):
     """Быстрый взгляд на многих сразу: только имя, описание и темы."""
