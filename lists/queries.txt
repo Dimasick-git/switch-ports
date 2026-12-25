@@ -1,0 +1,35 @@
+# Вопросы к поиску GitHub, по одному в строке. fork:true — вместе с форками: многие порты живут в форке игры.
+topic:switch-homebrew fork:true
+topic:nintendo-switch-homebrew fork:true
+topic:nintendo-switch fork:true
+topic:switch-port fork:true
+topic:nintendo-switch-port fork:true
+topic:libnx fork:true
+topic:devkita64 fork:true
+topic:devkitpro fork:true
+topic:nx-homebrew fork:true
+"nintendo switch" port in:name,description fork:true
+"switch port" in:name,description fork:true
+"for nintendo switch" in:name,description fork:true
+"for the nintendo switch" in:name,description fork:true
+"to nintendo switch" in:name,description fork:true
+"on nintendo switch" in:name,description fork:true
+"switch homebrew" in:name,description fork:true
+"nintendo switch" homebrew in:name,description fork:true
+"nintendo switch" recomp in:name,description fork:true
+"nintendo switch" recompiled in:name,description fork:true
+"nintendo switch" decompilation in:name,description fork:true
+"nintendo switch" android in:name,description fork:true
+switch nro in:name,description fork:true
+nx port in:name,description fork:true
+nx recomp in:name fork:true
+nx homebrew in:name,description fork:true
+libnx in:name,description fork:true
+libnx in:readme
+devkitA64 in:readme
+hbmenu nro in:readme
+"sdmc:/switch" in:readme
+"/switch/" nro port in:readme
+"nintendo switch" homebrew port in:readme
+"atmosphere" ".nro" in:readme
+"nintendo switch" ".nro" game in:readme

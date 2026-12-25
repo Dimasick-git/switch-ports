@@ -1,0 +1,6 @@
+# Другие списки портов, по одному адресу в строке. Берём из них только ссылки на репозитории: что внутри выпусков, проверяем сами.
+https://raw.githubusercontent.com/CodyG0228/RecompNX/HEAD/romfs/catalog.json
+https://raw.githubusercontent.com/JohnUzoka/portzone-nx/HEAD/store/ports.json
+https://raw.githubusercontent.com/Esplossy/SwitchPorts-Catalog/HEAD/data/catalog-seed.ts
+https://raw.githubusercontent.com/robzilla10001/SwitchPorts/HEAD/README.md
+https://raw.githubusercontent.com/robzilla10001/SwitchPorts/HEAD/DEAD.md

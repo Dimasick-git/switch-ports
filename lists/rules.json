@@ -1,0 +1,5711 @@
+{
+ "0x78f1935/PyNX_Terminal": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "123barriosfelipedoodland-ops/Apk-To-Nro": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "605MEMZ/astrodx-nx": {
+  "put": "yes",
+  "why": "порт под свой APK",
+  "title": "AstroDX",
+  "platform": "Android",
+  "needs": {
+   "game": "AstroDX 2.2.0",
+   "platform": "Android",
+   "to": "switch/astrodx220/",
+   "how": "AstroDX is free. Take the APK of version 2.2.0.0023 from its page github.com/2394425147/astrodx, open it as a zip and copy to /switch/astrodx220/: libmain.so, libunity.so and libil2cpp.so from lib/arm64-v8a, and the folder assets."
+  },
+  "folder": "switch/astrodx220/"
+ },
+ "ad3333m/HomeNX-Legacy": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Adumah/Luanti-NX": {
+  "free": true
+ },
+ "aeon1911/Xash3D-NX-Complete-Edition": {
+  "put": "yes",
+  "why": "библиотеки собраны из открытого кода, файлы игр — свои",
+  "title": "Half-Life + Counter-Strike 1.6",
+  "platform": "PC",
+  "needs": {
+   "game": "Half-Life, Blue Shift, Opposing Force, Counter-Strike 1.6"
+  }
+ },
+ "aks796/flappy_bird_nx": {
+  "free": true
+ },
+ "aks796/mari0_ae_nx": {
+  "free": true
+ },
+ "aks796/mmim_nx": {
+  "put": "yes",
+  "why": "бесплатная любительская игра",
+  "free": true
+ },
+ "aks796/pvz_touch_nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "aks796/sm127_nx": {
+  "put": "yes",
+  "why": "бесплатная любительская игра",
+  "free": true
+ },
+ "alexart878/dethrace-switch": {
+  "put": "yes",
+  "why": "порт Carmageddon под свои файлы",
+  "title": "Carmageddon",
+  "platform": "PC"
+ },
+ "andrewqsantos/love-nx": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Antaite/GameShelf-releases": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Antonrefjs/Doki-Doki-Literature-Club-Rain-Clouds-Nintendo-Switch-": {
+  "put": "no",
+  "why": "выложил не автор, сам порт утерян"
+ },
+ "arduino-htts/bms-nx": {
+  "put": "yes",
+  "why": "своя программа для песен BMS",
+  "free": true
+ },
+ "artem14133q/open-ptk": {
+  "put": "yes",
+  "why": "новый движок, файлы игры — свои",
+  "platform": "PC",
+  "about": "Новый движок для игры «Петька и Василий Иванович спасают галактику», написанный на C"
+ },
+ "autorunhq/autorun": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "averne/SpaceCadetPinball-NX": {
+  "put": "no",
+  "why": "внутри сама игра из Windows XP: PINBALL.DAT, звуки, pinball.exe"
+ },
+ "axewoo/Mindustry-NX": {
+  "put": "yes",
+  "why": "свободная игра, данные — её же",
+  "free": true
+ },
+ "axewoo/ShatteredPD-NX": {
+  "put": "yes",
+  "why": "свободная игра, данные — её же",
+  "free": true
+ },
+ "Axolat000/Credule": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "aylz10/ldn_mitm": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "BanhMi93P/9dragons-nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "BanhMi93P/fate-seeker-nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "BanhMi93P/vukiem-nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "BanhMi93P/watchdogs-nx": {
+  "put": "no",
+  "why": "внутри game.xex — код самой игры"
+ },
+ "bavvtm/godot-platform-switch": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "BeLfayza/MHGU-Rise-Focus-Camera": {
+  "put": "no",
+  "why": "правка к купленной игре, а не порт"
+ },
+ "BelmontSlayer/Magi-Nation-NX": {
+  "put": "yes",
+  "why": "порт игры",
+  "title": "Magi Nation",
+  "needs": {
+   "game": "Magi Nation",
+   "platform": "Game Boy Color",
+   "to": "switch/MAGI-NATION-NX/",
+   "how": "Copy your own ROM of Magi Nation (.gbc or .zip) to /switch/MAGI-NATION-NX/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "BlackDes1/SAMPI-NX": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "Blackmoonlight0/PS4NX-Odin": {
+  "put": "no",
+  "why": "копия сборки DevCrashDay/dragons-crown-pro-nx"
+ },
+ "bladeSk/opentyrian-nx": {
+  "put": "yes",
+  "why": "свободная игра, данные — её же",
+  "free": true
+ },
+ "BonkReigu/MHGU-Iai-LS-Guild-Style": {
+  "put": "no",
+  "why": "правка к купленной игре, а не порт"
+ },
+ "brendongl/supermariowar-nx": {
+  "free": true
+ },
+ "bscarell/GuitarNX": {
+  "put": "yes",
+  "why": "песни внутри — свободные",
+  "free": true,
+  "title": "GuitarNX (new controls)"
+ },
+ "Caleb-Goodnite/smomodmanager": {
+  "put": "no",
+  "why": "правка к купленной игре, а не порт"
+ },
+ "CapsIsCapin09/switch-simdash": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "ChanseyIsTheBest/feedingfrenzy-nx": {
+  "title": "Feeding Frenzy",
+  "needs": {
+   "game": "Feeding Frenzy",
+   "platform": "Xbox 360",
+   "to": "switch/feedingfrenzy-nx/",
+   "how": "Open the web installer of this port (chanseyisthebest.github.io/feedingfrenzy-nx-installer) in the browser of a computer: it makes feedingfrenzy-nx.zip from the Xbox Live Arcade package of your own Feeding Frenzy. Unpack it to /switch/.\nStart it over a game (hold R) or make an icon with sphaira (39-bit address space): from the album there is not enough memory."
+  }
+ },
+ "Chazq2023/CloudPad-Switch": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Cid2mizard/Hamsters_NX": {
+  "put": "yes",
+  "why": "своя игра автора",
+  "free": true
+ },
+ "ClmentCch/FakeGTAivSwitch": {
+  "put": "no",
+  "why": "шутка: показывает ролик, самой игры нет"
+ },
+ "cmdada/3DS-CLI": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Coder-Dude10/cognito": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "CodyG0228/RecompNX": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "CollectingW/quakespasm": {
+  "put": "no",
+  "why": "только движок: сама игра — у nzp-team/nzportable"
+ },
+ "Craftyawesome/Kart-Public": {
+  "put": "yes",
+  "why": "свободная любительская игра, данные — её же",
+  "free": true,
+  "title": "Sonic Robo Blast 2 Kart",
+  "kind": "fan"
+ },
+ "Craftyawesome/SRB2": {
+  "put": "yes",
+  "why": "свободная любительская игра, данные — её же",
+  "free": true,
+  "title": "Sonic Robo Blast 2",
+  "kind": "fan"
+ },
+ "crashbandicode/ssbu-online-deluxe-rewrite": {
+  "put": "no",
+  "why": "правка к купленной игре, а не порт"
+ },
+ "crashbandicode/ssbu-refresh-clock": {
+  "put": "no",
+  "why": "правка к купленной игре, а не порт"
+ },
+ "Cristonimus/ShareBridge": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "cyberiainteraktiv/GodotNXPorts": {
+  "put": "yes",
+  "why": "свободные игры на Godot, у каждой свой выпуск",
+  "free": true,
+  "title": "Sealed Bite",
+  "take": [
+   "SealedBite.nro"
+  ],
+  "folder": "switch/SealedBite/",
+  "about": "A port of Sealed Bite by securas. What sort of trouble can you get into in the forest?"
+ },
+ "cyberiainteraktiv/RenpyNXPorts": {
+  "put": "no",
+  "why": "разные игры в одном выпуске, часть платные"
+ },
+ "delsonazevedo/Celeste64-Switch": {
+  "put": "yes",
+  "why": "бесплатная игра авторов Celeste, код открыт",
+  "free": true
+ },
+ "delsonazevedo/openbor": {
+  "put": "no",
+  "why": "есть в Homebrew App Store: openbor"
+ },
+ "dev-lusaja/collections-nx": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "devgsantos/kbore": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "DevianceLe/Zelda-Classic-Vulkan": {
+  "put": "yes",
+  "why": "свободный движок со своими заданиями",
+  "free": true,
+  "title": "Zelda Classic",
+  "kind": "fan"
+ },
+ "DI4VOLO-dev/Zenonia_nx": {
+  "put": "yes",
+  "why": "порт под свою копию; у каждой из двух частей свой выпуск",
+  "platform": "Android",
+  "take": [
+   "zenonia2_nx.nro"
+  ],
+  "title": "ZENONIA 2",
+  "folder": "switch/zenonia2_nx/",
+  "needs": {
+   "platform": "Android",
+   "to": "switch/zenonia2_nx/",
+   "how": "You need:\n• A Switch running Atmosphère, with sphaira installed.\n• Your own APK of ZENONIA 2: com.gamevil.zenonia2.global, version 1.0.3 (versionCode 103). The port refuses any other build.\n\n1. Copy the APK (any file name ending in .apk) to /switch/zenonia2_nx/. Nothing needs to be extracted from it.\n2. In sphaira: Homebrew → the game → Install Forwarder, then launch the new HOME icon. The first launch unpacks the game's library (once).\n\nTo remove the port, delete its forwarder and its atmosphere/contents folder (the ID is in title_id.txt, inside the game's folder)."
+  }
+ },
+ "Dima353/2ship2harkinian-Switch-rus": {
+  "put": "yes",
+  "why": "порт под свой ROM, с русским переводом",
+  "title": "The Legend of Zelda: Majora's Mask (2Ship, русский перевод)",
+  "platform": "Nintendo 64",
+  "needs": {
+   "game": "The Legend of Zelda: Majora's Mask",
+   "platform": "Nintendo 64"
+  },
+  "about": "2 Ship 2 Harkinian, порт Majora's Mask, с русским переводом"
+ },
+ "Dimasick-git/LUCID-BLOCKS-NX": {
+  "put": "no",
+  "why": "личный список"
+ },
+ "Dimasick-git/ULTRAKILL-NX": {
+  "put": "no",
+  "why": "личный список"
+ },
+ "doggywatty/OpenSyobonNX": {
+  "put": "yes",
+  "why": "бесплатная игра",
+  "free": true
+ },
+ "EddieBN/re4-inventory-link": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "Eladerino/jsrf-encore-nx": {
+  "pre": true,
+  "why": "автор сам советует пробный выпуск, описание — о нём"
+ },
+ "Electr0Whale/nx-gravityrush": {
+  "put": "yes",
+  "why": "сборка под одну игру, просит свою копию",
+  "platform": "PlayStation Vita",
+  "needs": {
+   "game": "Gravity Rush"
+  }
+ },
+ "Electr0Whale/nx-yumenikki": {
+  "put": "yes",
+  "why": "Yume Nikki бесплатна, порт — вместе с ней",
+  "free": true
+ },
+ "eliasqylu/gamelex": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "ELY3M/Hamsters_NX": {
+  "put": "no",
+  "why": "копия Cid2mizard/Hamsters_NX без изменений"
+ },
+ "ELY3M/Mice-Breeder-for-switch": {
+  "put": "yes",
+  "why": "своя игра автора",
+  "free": true
+ },
+ "enupi/BadAppleNX": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "excinus/Tenkaichi3Decomp-NX": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "Fancy2209/quakespasm": {
+  "put": "no",
+  "why": "только движок: сама игра — у nzp-team/nzportable"
+ },
+ "Fange-AI-Dev/switch-mahjong": {
+  "put": "yes",
+  "why": "своя игра автора",
+  "free": true
+ },
+ "FelipheStival/chaves-kart-nx": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "FelipheStival/injustice-nx": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "fernandotron/pokemon-anil-switch": {
+  "put": "no",
+  "why": "полная игра — в .rar, его HOME не откроет"
+ },
+ "fgsfdsfgs/gzdoom": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "fgsfdsfgs/nxquake2": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "Fibrak/nuvionx": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "fildicio/jak-project-nx": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "Fishnoop/ra3-nx": {
+  "put": "yes",
+  "why": "порт под свою копию",
+  "title": "Command & Conquer: Red Alert 3",
+  "platform": "Xbox 360"
+ },
+ "frwololo/warnel-chawpiovs": {
+  "put": "yes",
+  "why": "свободная любительская игра",
+  "free": true,
+  "title": "Warnel Chawpiovs"
+ },
+ "FullMetalMaster/openhome-nx": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "FunkinNXTeam/FunkinLegacy": {
+  "put": "yes",
+  "why": "Friday Night Funkin' бесплатна",
+  "free": true,
+  "title": "Friday Night Funkin' Legacy"
+ },
+ "gastonvejar/nuvio-switch": {
+  "put": "no",
+  "why": "не игра: программа, служба или движок"
+ },
+ "gerisson1996/BLACK-NX-PORT": {
+  "title": "Black",
+  "put": "yes",
+  "needs": {
+   "game": "Black",
+   "platform": "Xbox",
+   "to": "switch/black/game/",
+   "how": "Copy the files of your own Black disc for Xbox (default.xbe and the folders) to /switch/black/game/, or put the disc image (.iso) there.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "gingka8233/Ace-Higurashi-Attorney-Switch-Portage": {
+  "put": "no",
+  "why": "внутри сама игра, автор просит свою копию"
+ },
+ "greg6821-debug/BurialNX": {
+  "put": "no",
+  "why": "копия ETCHDEV/BurialNX"
+ },
+ "GuillermoJC456/pong-switch": {
+  "put": "yes",
+  "why": "своя игра автора",
+  "free": true
+ },
+ "guiwege/jetforcegemini-nx": {
+  "put": "yes",
+  "why": "порт под свою копию",
+  "title": "Jet Force Gemini",
+  "platform": "Nintendo 64",
+  "about": "Unofficial port of Jet Force Gemini made with N64Recomp"
+ },
+ "h-wenfeng/CDDAforSwitch": {
+  "put": "yes",
+  "why": "Cataclysm DDA — свободная игра, данные — её же",
+  "free": true
+ },
+ "HarbourMasters/Shipwright-Switch": {
+  "put": "no",
+  "why": "старее: живой порт — timschneeb/Shipwright-Switch"
+ },
+ "HarryPeach/DinoRunNX": {
+  "put": "no",
+  "why": "ставится в папку atmosphere"
+ },
+ "hasanzainul10/xi-on-3dswitch": {
+  "put": "no",
+  "why": "порт целиком собирают на компьютере из своей копии"
+ },
+ "HDErick/BO2-Requiem-NX": {
+  "put": "no",
+  "why": "внутри программа самой игры: t6mp_guest.elf, t6zm_guest.elf"
+ },
+ "HDErick/NSMB-MarioVsLuigi-Accurate": {
+  "put": "yes",
+  "why": "бесплатная любительская игра, порт — вместе с ней",
+  "free": true,
+  "title": "NSMB: Mario vs. Luigi",
+  "kind": "fan"
+ },
+ "heruixii/subahibi-hd-switch-chs": {
+  "put": "no",
+  "why": "внутри сама игра, 4 ГБ"
+ },
+ "Holiaaa/flappybird-nx": {
+  "title": "Flappy Bird",
+  "free": true
+ },
+ "Imnot-Ha3kin6/Switchname-Engine": {
+  "put": "yes",
+  "why": "Friday Night Funkin' бесплатна, движок раздают вместе с ней",
+  "free": true,
+  "take": [
+   "SwitchnameEngine.nro"
+  ]
+ },
+ "jportoh/pokemon-showdown-nx": {
+  "put": "no",
+  "why": "внутри музыка из игр Pokémon"
+ },
+ "McKay42/McOsu-NX": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "mzy1996/mc2bp_nx": {
+  "put": "no",
+  "why": "внутри заставка самой игры, 91 МБ"
+ },
+ "nzp-team/nzportable": {
+  "put": "yes",
+  "why": "свободная игра, данные — её же",
+  "free": true
+ },
+ "prolinecl/pokesurvivor-switch": {
+  "free": true
+ },
+ "R-drg/defjam-sw": {
+  "title": "Def Jam: Fight for NY"
+ },
+ "Thorhax/GZDoom-NX-Modern": {
+  "put": "no",
+  "why": "внутри DOOM.WAD — файл самой игры"
+ },
+ "Thorhax/War1gus-NX-Modern": {
+  "put": "no",
+  "why": "внутри музыка самой игры, 163 МБ"
+ },
+ "toniisound/smbr-nx": {
+  "put": "yes",
+  "why": "game.pck — свободная любительская игра, просит только ROM",
+  "title": "Super Mario Bros. Remastered",
+  "needs": {
+   "game": "Super Mario Bros.",
+   "platform": "NES",
+   "to": "switch/smbr_nx/save/"
+  }
+ },
+ "Tweebbo/TweebboNX": {
+  "free": true
+ },
+ "worthis/ZeldaOLB-new-engine": {
+  "free": true
+ },
+ "worthis/ZeldaROTH-new-engine": {
+  "title": "The Legend of Zelda: Return of the Hylian",
+  "free": true
+ },
+ "yassinsolim/aw-nx": {
+  "folder": "switch/aw-nx/",
+  "needs": {
+   "to": "aw-nx/",
+   "game": "Call of Duty: Advanced Warfare, both discs",
+   "platform": "Xbox 360",
+   "how": "The game itself is built once on a computer, or online, from your own two discs for Xbox 360: the author's page gives the steps. The files go to the folder /aw-nx/ of the SD card, about 12 GB.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Call of Duty: Advanced Warfare"
+ },
+ "Ibnuard/pes21_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "Ibnuard/slay_the_spire_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "Slay the Spire",
+   "platform": "Android",
+   "to": "switch/sts_nx/",
+   "how": "On a computer, take STSNX-Prepare from the release on the author's page. Put the APK of your own Slay the Spire for Android next to its script prepare-runtime.ps1, name it STS.apk and run the script. Copy what the folder dist/sts_nx holds to /switch/sts_nx/. In the file sts_nx.cfg there must be disable_gc 0.\nThe game is played by touch, in handheld mode. Start it over a game (hold R): from the album there is not enough memory."
+  },
+  "folder": "switch/sts_nx/"
+ },
+ "Kaays/warband_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "RandyVie/Laserlords": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "Laser Lords",
+   "platform": "CD-i"
+  },
+  "about": "Native runner for the CD-i adventure Laser Lords"
+ },
+ "jcampos6098-ops/minititanes2_NX": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "maafeu/SSX-nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "SSX (0.0.8430)",
+   "platform": "Android",
+   "to": "switch/ssx-android/",
+   "how": "Copy the APK of your own SSX for Android (com.ea.ssx, 0.0.8430) to /switch/ssx-android/. Then make an icon for the HOME Menu with sphaira: select SSX and Install Forwarder. The game starts only from that icon; the first start takes a few minutes."
+  }
+ },
+ "muhilhammau/Backstab-NX": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "zqzhuhai-commits/Lorera-switch": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "Lorera",
+   "platform": "Android",
+   "to": "switch/Lorera/",
+   "how": "Copy the APK of your own Lorera for Android to /switch/Lorera/ under the name game.apk."
+  },
+  "title": "Lorera"
+ },
+ "iqbalriz/hawx_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "iqbalriz/heroofsparta_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "iqbalriz/nova2_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "iqbalriz/splintercell_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "r4lix/superhexagon-nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "lozp1/f14": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "FIFA 14"
+  },
+  "title": "FIFA 14",
+  "about": "FIFA 14 for Android with its own icon on the HOME Menu; in Spanish"
+ },
+ "sodasoba1/Cho-Ren-Cha-NX": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "title": "Cho Ren Sha 68k",
+  "needs": {
+   "game": "Cho Ren Sha 68k",
+   "platform": "PC",
+   "to": "switch/chorensha/",
+   "how": "Cho Ren Sha 68k is given away for free by its author, but the files are not in the release. Copy the files of the Windows version to /switch/chorensha/, next to the program."
+  }
+ },
+ "jjmhalew/SkipperRE": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "Skipper & Skeeto in Pretpark",
+   "platform": "PC"
+  }
+ },
+ "volkanturkut/openmw-xbox-UI-nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии",
+  "needs": {
+   "game": "The Elder Scrolls III: Morrowind",
+   "platform": "PC",
+   "to": "switch/openmw/data/",
+   "how": "Copy what the folder Data Files of your own Morrowind for PC holds to /switch/openmw/data/, and its Morrowind.ini to /switch/openmw/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "mzy1996/bia2_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии; внутри только заставка",
+  "title": "Brothers in Arms 2: Global Front",
+  "needs": {
+   "game": "Brothers in Arms 2 (1.0.4)",
+   "platform": "Android",
+   "to": "switch/bia2_nx/",
+   "how": "Copy your own APK of version 1.0.4 (any name) to /switch/bia2_nx/ and its data, the folder gameloft/games/bia2, as the author's page shows. The game needs an icon on the HOME Menu made by sphaira: it is a 32-bit program."
+  }
+ },
+ "mzy1996/mc1_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии; внутри только заставка",
+  "title": "Modern Combat: Sandstorm",
+  "needs": {
+   "game": "Modern Combat: Sandstorm (3.4.2)",
+   "platform": "Android",
+   "to": "switch/mc1_nx/",
+   "how": "Copy your own APK of version 3.4.2 (any name) to /switch/mc1_nx/ and its data as the author's page shows. The game needs an icon on the HOME Menu made by sphaira: it is a 32-bit program."
+  }
+ },
+ "mzy1996/nova_nx": {
+  "put": "yes",
+  "why": "порт под файлы своей копии; внутри только заставка",
+  "title": "N.O.V.A. Near Orbit Vanguard Alliance",
+  "needs": {
+   "game": "N.O.V.A. (4.0.5)",
+   "platform": "Android",
+   "to": "switch/nova_nx/",
+   "how": "Copy your own APK of version 4.0.5 (any name) to /switch/nova_nx/ and its data as the author's page shows. The game needs an icon on the HOME Menu made by sphaira: it is a 32-bit program."
+  }
+ },
+ "RoDeluxe/Voxelcraft": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "title": "Voxelcraft"
+ },
+ "Teddy312/Snakey-NX": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора"
+ },
+ "Yot360/pong": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора"
+ },
+ "Zoboo/Connections": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора"
+ },
+ "jamesishandsome/switch-snake": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора"
+ },
+ "quatric/babysmash": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "sdardouchi/NX_Snake": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "about": "Snake"
+ },
+ "skelly-2-1/cpp-retro-games": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "title": "Retro Games"
+ },
+ "liangzhen6/TankWars": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "Parzval-Net/Mahjoli": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора"
+ },
+ "Inferture/NotBeatSaber": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "Sunrase/Pong-Pokemon-NX": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "Terremotixx/PokeDoku-NX": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "haveanair/chiikawa-volleyball": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "ikbenyfer/SmallGiveawayBike1": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "koditra/Anukrama": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "varnholt/deceptus_engine": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "worthis/SundayPanzers": {
+  "put": "yes",
+  "why": "своя бесплатная игра автора",
+  "free": true
+ },
+ "Jonathan8520/mvlo-nx": {
+  "put": "yes",
+  "why": "бесплатная любительская игра, порт — вместе с ней",
+  "free": true,
+  "kind": "fan"
+ },
+ "SwitchGDX/jewelthief-switchgdx": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "SwitchGDX/pixelwheels-switchgdx": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "juanp9180-cmyk/ikemen-nx": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "kaizerfcm/iwbtg-remastered-tribute-edition-switch": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "keeganatorr/wiiero-switch": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "retronx-team/stepmania-nx": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "retronx-team/supermariowar-nx": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true,
+  "folder": "switch/supermariowar/"
+ },
+ "rsn8887/Enigma": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true,
+  "title": "Enigma"
+ },
+ "theheroGAC/SuperTux-Milestone-2-Multi-Console": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "YingFengTingYu/FlipsideReloaded": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "Riviera71/Flare-Switch": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "zqzhuhai-commits/Call-of-Duty-Zombies-Switch": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "Tijeras94/GuitarNX": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "quatric/PactheManX": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "type0labs-dev/dink-smallwood-switch": {
+  "put": "yes",
+  "why": "бесплатная игра, раздают целиком",
+  "free": true
+ },
+ "LukeZGD/DDLC-LOVE": {
+  "put": "yes",
+  "why": "Doki Doki Literature Club бесплатна, порт давно есть в Homebrew App Store",
+  "free": true
+ },
+ "Slushi-Github/funkin-nx": {
+  "put": "yes",
+  "why": "Friday Night Funkin' бесплатна",
+  "free": true,
+  "title": "Friday Night Funkin' (V-Slice)",
+  "platform": "PC"
+ },
+ "IgnacioLeivaP/Emerald-launcher": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "K3yn/xplayer": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "LLiLiTo/CactusTV-NX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "LLiLiTo/Xuper-TV-by-JonaRuacho": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Lordnns/kestrel": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "MateusMendes0/nsw-vitrine": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "NghiaBHT/xuongnho-viethoa": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Nopal-Dev/BienChipocludo": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "NyxTheShield/Tico-GC-Remapper": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Otavio-Novais/nx-media-hub": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Pablocg04/GameClub": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Peugeot205GTI/NXDonut": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Pietro00x/llama-switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "PoloNX/UpcomingSwitchGames": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Stary2001/godot-forwarder": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "TR4UNEXUS/CyberFoil-Nexus": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "ToThangGTVT/linux-nxx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Zheng-liu-94/wo1wan": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "jean-louis1776/nextendo-status": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "joaods800-sketch/fps-nx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "jonaruacho/Xuper-TV-by-JonaRuacho": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "kratospan/bilipocket": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "kratospan/switch-demo": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "kuvwa/NX-Stach": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "lanterna-net/preterna": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "luishidalgoa/GameHubNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "m4st3rP/Switch-Play-Statistics-Exporter": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "matteofo/LANHelper": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "miguelfdz/hypermap64": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "modforgeyt/SteamNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "mogery/90spot": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "monster-hub14/SwitchTalk": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "multeam3dia/nova-switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "nicholemattera/Chocolate-Doom-Launcher": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "notnotme/osp2": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "rainhoop/SwitchXMB": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "reixa-forge/Cards-nx-Plus": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "sklart/gtasa-unexplored": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "theStyleWithin/anti-social": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "thiagovieiracunha35/UnnaGames": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "tieuvoton123/supermanh": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "tomvargasd/Mplayer_switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "tukwk/exteraSwitch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "veritr1x/ldn-relay": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "viejunerd/Eglantine-PS5-": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "whatdahopper-archive/nx-midi": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "williamhackett0/SkyNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "wrealpr/DivaSwitchNSlide": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "xdpirate/DriftDenialNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "xiangpenpendexiaoye/bedropLND-nx1": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "youquzhiji/totk-unexplored": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "yurigm1/ffsm-hub-releases": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "zKinqJustin/NXExtract": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "easyworld/PKSE": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "PurplefinNeptuna/mhgu-please-do-better": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "ZLostTK/UTM-Crash-Fix-13.0.4-": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "jimbabwe420/ps5-adaptive-triggers-for-switch": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "jinghaihan/fee-better-somniel": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "sbergeron42/DoublesTrainingModpack": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "zacharysepulvado/ssbu-quickplay-team-attack": {
+  "put": "no",
+  "why": "правка к игре, а не порт"
+ },
+ "Olmectron/nx2-flow": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "Olmectron/toronja-loader": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "Viridite/Viridite": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "hussainch151/miniCDi_nx": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "jenergy/jzIntvImGui": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "joshbirnholz/dual-screen": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "linkinterk/XboxNX": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "yuk27/VBoyColor": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "ravensclawx/nes-classic-edition-port": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "ravensclawx/snes-classic-edition-port": {
+  "put": "no",
+  "why": "эмулятор или запуск чужих игр"
+ },
+ "P4rfa1t/rpynx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "TomorrowX6/ElfHub": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "TomorrowX6/EushullyHub": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "postskt/cs2-nx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "randygil/rgss-switch": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "nzp-team/quakespasm": {
+  "put": "no",
+  "why": "только движок: сама игра — у nzp-team/nzportable"
+ },
+ "sbeeds/quakespasm": {
+  "put": "no",
+  "why": "только движок: сама игра — у nzp-team/nzportable"
+ },
+ "Vroccolli/ChronicleTwo-Switch-Packager": {
+  "put": "no",
+  "why": "порт собирают на компьютере"
+ },
+ "sodasoba1/ReccaNX": {
+  "put": "no",
+  "why": "порт собирают на компьютере"
+ },
+ "DevCrashDay/ps22switch": {
+  "put": "no",
+  "why": "порт собирают на компьютере"
+ },
+ "Lass934/OptiCraft-NX": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "Odyssey649060/Mario-Kart-64-Port-Nintendo-Switch": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "UwUahah07/bouncemasters_nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "lilmik/shin-rebuild": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "lozp1/07z": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "mrowfishing/Switchfishing-Webfishing-Demo": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "r4lix/speedracer_tgp-nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "ryogatwo/mlp-card-game-releases": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "LeagueEnjoyer64/PokeFields-Switch-Port": {
+  "put": "no",
+  "why": "автор пишет, что проверенного выпуска ещё нет"
+ },
+ "P-AS/srb2-switch": {
+  "put": "no",
+  "why": "старее Craftyawesome/SRB2, та же игра"
+ },
+ "Yeet-Masta/Switch-Funkin": {
+  "put": "no",
+  "why": "старее Slushi-Github/Switch-Funkin, та же игра"
+ },
+ "TomSellecksMustache/PokeMMO-NXpanded": {
+  "put": "no",
+  "why": "старее Petit-Prince-dev/PokeMMO-NX, переделка того же порта"
+ },
+ "etonedemid/minecraft-switch": {
+  "put": "no",
+  "why": "код самой игры вшит в программу"
+ },
+ "kak4po/Minecraft-java-switch": {
+  "put": "no",
+  "why": "код самой игры вшит в программу"
+ },
+ "rashevskyv/emuradar-store": {
+  "put": "no",
+  "why": "магазин чужих портов: их берём у авторов"
+ },
+ "Zeton-beller/x9e5e981ebf702083": {
+  "put": "no",
+  "why": "копия чужого порта"
+ },
+ "hyunwoo597-boop/Dragons-crawn-Pro-NX-": {
+  "put": "no",
+  "why": "копия чужого порта"
+ },
+ "manzana19rl/doki-doki-blue-skies-switch": {
+  "put": "no",
+  "why": "в выпуске только ярлык"
+ },
+ "kiiwiibiirb/some-game-made-in-love": {
+  "put": "no",
+  "why": "проба, играть не во что"
+ },
+ "jamesparkin675/HBSwitchGame": {
+  "put": "no",
+  "why": "проба, играть не во что"
+ },
+ "jaygriggs/AsteroidsYo": {
+  "put": "no",
+  "why": "540 МБ, почти всё — чужая музыка"
+ },
+ "Aster145/HomeGuard": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Cid2mizard/MikMod-Music-Visualizer": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "NaGaa95/TegraBurn-NX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "illyasever-lol/HacBrewPackLZ-zh-CN": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "ipungsx/SwitchFox": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "rashevskyv/kefir": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "rashevskyv/kefir-hub": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "souldbminerr/bad-apple-switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "souldbminerr/sys-ColorCurve": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Electr0Whale/nx-shipwright": {
+  "put": "no",
+  "why": "порт собирают на компьютере"
+ },
+ "zqzhuhai-commits/DeadSpace-Switch": {
+  "put": "no",
+  "why": "автор пишет, что играть ещё нельзя"
+ },
+ "r4lix/scpcb-nx": {
+  "put": "yes",
+  "free": true,
+  "why": "игра бесплатная и открытая (CC BY-SA)",
+  "title": "SCP: Containment Breach — Ultimate Edition Reborn"
+ },
+ "simplePsyduck/BusterBustsLoose-NX": {
+  "put": "yes",
+  "why": "порт под файлы своей копии"
+ },
+ "exelix11/mono-nx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Nathantendo/FirefoNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Wertko29/NetSurf-NX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "etonedemid/netsurf-switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "davidkalil10/netsurf-switch2": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "sjfrvs/MagicCamNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "ShiroBlank/NXFetch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "mueslimak3r/fdf-nintendoswitch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "mueslimak3r/wolf3d-nintendoswitch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "faithvoid/ParticleFireNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "luizpestana/raylib-nx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "larphang/love-nx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "retronx-team/love-nx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "Stary2001/godot": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "uyjulian/onscripter-switch": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "xmoezzz/ethornell-rs": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "ajusa/VNDS-LOVE": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "nzp-team/vril-engine": {
+  "put": "no",
+  "why": "только движок: сама игра — у nzp-team/nzportable"
+ },
+ "p-sam/supermariowar-nx": {
+  "put": "no",
+  "why": "переехал в retronx-team/supermariowar-nx"
+ },
+ "efimandreev0/minecraftpe-nx-ctr": {
+  "put": "no",
+  "why": "внутри сама игра с её картинками и звуками"
+ },
+ "SaMeiers/Minecraft-Pe-Switch-Port": {
+  "put": "no",
+  "why": "внутри сама игра с её картинками и звуками"
+ },
+ "xrip/star-goose": {
+  "put": "no",
+  "why": "внутри сама игра с её картинками и звуками"
+ },
+ "uyjulian/renpy-switch": {
+  "put": "no",
+  "why": "движок с показом"
+ },
+ "aprithul/Clone-Keen-NX": {
+  "needs": {
+   "game": "Commander Keen 1–3"
+  },
+  "put": "yes",
+  "title": "Commander Keen (Clone Keen)",
+  "free": true,
+  "kind": "reimplementation",
+  "platform": "PC",
+  "about": "Commander Keen on the engine Clone Keen. Episode 1, the free one, is inside",
+  "why": "внутри первый эпизод, его авторы раздают бесплатно"
+ },
+ "Cpasjuste/eduke32": {
+  "needs": {
+   "game": "Duke Nukem 3D",
+   "platform": "PC",
+   "to": "switch/eduke32/",
+   "how": "Copy DUKE3D.GRP and DUKE3D.RTS of your Duke Nukem 3D to /switch/eduke32/, next to the program."
+  },
+  "put": "yes",
+  "title": "Duke Nukem 3D (EDuke32)"
+ },
+ "efimandreev0/DoomIIRPG-RE-NSLite": {
+  "needs": {
+   "game": "Doom II RPG",
+   "platform": "iOS",
+   "to": "switch/doom2rpg/",
+   "how": "Copy the .ipa of your own Doom II RPG for iPhone to /switch/doom2rpg/ under the name DoomIIRPG.ipa."
+  },
+  "put": "yes",
+  "title": "Doom II RPG"
+ },
+ "efimandreev0/WolfensteinRPG-RE-NSLite": {
+  "needs": {
+   "game": "Wolfenstein RPG",
+   "platform": "iOS",
+   "to": "switch/wolf-rpg/",
+   "how": "Copy the .ipa of your own Wolfenstein RPG for iPhone to /switch/wolf-rpg/ under the name WolfensteinRPG.ipa."
+  },
+  "put": "yes",
+  "title": "Wolfenstein RPG"
+ },
+ "SkyeHDD/REminiscence": {
+  "put": "no",
+  "why": "черновой: без меню, уровни надо звать по имени; готовый есть в каталоге fortheusers"
+ },
+ "Sch-LikA/postal-nx": {
+  "needs": {
+   "game": "POSTAL: Classic and Uncut",
+   "platform": "PC",
+   "to": "switch/Sch-LikA-postal-nx/",
+   "how": "The author does not say which files are needed. The PC game keeps them in the folder res: copy it to /switch/Sch-LikA-postal-nx/, next to the program."
+  },
+  "put": "yes",
+  "title": "POSTAL"
+ },
+ "miraficus/postal-nx": {
+  "needs": {
+   "game": "Postal",
+   "platform": "PC",
+   "to": "switch/postal-nx/",
+   "how": "Copy the folder res of your own Postal for PC to /switch/postal-nx/."
+  },
+  "title": "Postal (miraficus)"
+ },
+ "aryajf/basara-3-nx": {
+  "needs": {
+   "game": "Sengoku Basara 3: Utage",
+   "platform": "Wii",
+   "to": "switch/basara3-nx/disc/",
+   "how": "Unpack your own Wii disc on a computer: you get the folders sys and files, about 3.5 GB. Copy both to /switch/basara3-nx/disc/."
+  },
+  "put": "yes",
+  "title": "Sengoku Basara 3: Utage"
+ },
+ "xmoezzz/softpal-rs": {
+  "needs": {
+   "game": "Koikake",
+   "platform": "PC",
+   "to": "switch/sena/",
+   "how": "Copy the files of your own Koikake for PC to /switch/sena/. The author says nothing more about the Switch version."
+  },
+  "put": "yes",
+  "title": "Koikake (sena-rs)",
+  "kind": "reimplementation"
+ },
+ "clamintus/xash3d-switch": {
+  "needs": {
+   "game": "Half-Life",
+   "platform": "PC",
+   "to": "switch/xash3d-switch/valve/",
+   "how": "Copy the folder valve of your Half-Life to /switch/xash3d-switch/, next to the program."
+  },
+  "put": "yes",
+  "title": "Half-Life (Xash3D)"
+ },
+ "KakarottoCake/sm64coopnx": {
+  "needs": {
+   "game": "Super Mario 64 (USA)",
+   "platform": "Nintendo 64",
+   "to": "switch/sm64coopNX/",
+   "how": "Copy your own ROM of Super Mario 64 (USA, .z64) to /switch/sm64coopNX/, next to the program."
+  },
+  "put": "yes",
+  "title": "SM64CoopDX (KakarottoCake)"
+ },
+ "auggeythecat/NX-VVVVVV--recomp": {
+  "needs": {
+   "game": "VVVVVV",
+   "platform": "PC",
+   "to": "switch/NX-VVVVVV--recomp/",
+   "how": "Copy data.zip of your own VVVVVV to /switch/NX-VVVVVV--recomp/, next to the program. The file from the free Make and Play edition works too, for player levels."
+  },
+  "put": "yes",
+  "title": "VVVVVV (new firmware)"
+ },
+ "ihhub/engine4heroes": {
+  "put": "no",
+  "why": "только черновые сборки движка"
+ },
+ "UnseenSonic/segasonic-recompiled": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "davidkalil10/Heroes-Lore-Zero-Recomp": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "eonlynx/emerald-nx": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "HayatoG/tmc": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "fantonioluz/tmc-switch-community": {
+  "put": "no",
+  "why": "внутри файлы самой игры"
+ },
+ "aks796/labyrinth2_nx": {
+  "put": "no",
+  "why": "внутри пакет платной игры для iPad"
+ },
+ "The1Day/gravity-defied-nx": {
+  "put": "no",
+  "why": "внутри картинки и уровни игры Codebrew, а разрешения раздавать их автор не приводит"
+ },
+ "nemerpus/magicTupper": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "mnnobre/NestBox": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Starwarsfan2099/MapRando-NX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "ddk1800/kodi-switch": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Thia-ko/cais": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "KidFeroz/delanx-launcher": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Ibnuard/housenx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "wyldts/pkai": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Sadeeed/pkHouseEX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Lazzarov/NX-PortBridge": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "JohnUzoka/portzone-nx": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "IGNSeed/TexNX": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "ipungsx/autorunFORK": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "Foyer-Frontend/foyer": {
+  "put": "no",
+  "why": "не игра: программа, меню или запускатель"
+ },
+ "TomorrowX6/AliceHub": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "postskt/artemis-nx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "Strrationalism/CPyMO": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "KliffDesaix/gmrunner": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "DrFlyingPig/krkr-ns": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "Erige005/Kirikiroid2-NX": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "pdapandapda/Kirikiroid2-NX2": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "P4rfa1t/nx.rpg": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "clamintus/ONScripter-NX": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "postskt/openbgi-switch": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "kagaminehaku/OpenShiina": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "XasterVN/RLVM-NX": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "xmoezzz/rfvp": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "LunkezB/RenpySwitch": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "nixentric/rpynx": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "timschneeb/nsmbw-nx-modules": {
+  "put": "no",
+  "why": "правки к другому порту: timschneeb/nsmbw-nx"
+ },
+ "KhabirTheGoat/gen1recomp-backup": {
+  "put": "no",
+  "why": "старая копия bryanthaboi/gen1recomp"
+ },
+ "JhondyDario/greeny-ports": {
+  "put": "no",
+  "why": "сборник из нескольких чужих портов"
+ },
+ "sinan520a/tsukihime-switch-port": {
+  "put": "no",
+  "why": "в выпуске только браузер: саму игру собирают на компьютере"
+ },
+ "DevCrashDay/NFSU2XYZNX": {
+  "put": "no",
+  "why": "берёт игру с чужого сайта, а не из своей копии"
+ },
+ "exelix11/nx-stream": {
+  "put": "no",
+  "why": "часть порта лежит мимо папки switch/, HOME её не перенесёт"
+ },
+ "zxkzxx/SVPC-NX": {
+  "put": "no",
+  "why": "часть порта лежит мимо папки switch/, HOME её не перенесёт"
+ },
+ "DaQueenJodi/Pyramid-NX": {
+  "put": "no",
+  "why": "часть порта лежит мимо папки switch/, HOME её не перенесёт"
+ },
+ "htv04/funkin-rewritten": {
+  "put": "yes",
+  "free": true
+ },
+ "PHANTOMCLO/vsneonrewritten": {
+  "put": "yes",
+  "free": true
+ },
+ "OneSear/blip-blop-nx": {
+  "put": "yes",
+  "free": true
+ },
+ "axelei/fjones": {
+  "put": "yes",
+  "free": true
+ },
+ "HopeAero/nfm-switch-port": {
+  "put": "yes",
+  "free": true
+ },
+ "DanyBOMB/Chess-NX": {
+  "put": "yes",
+  "free": true
+ },
+ "Mode8fx/Trogdor-Reburninated": {
+  "put": "yes",
+  "free": true
+ },
+ "theraccoonbear/QBooster": {
+  "put": "yes",
+  "free": true
+ },
+ "Mayo0x0/Clanbomber2-Nintendo-Switch-Port": {
+  "put": "yes",
+  "free": true
+ },
+ "ikbenyfer/pixel-quest": {
+  "put": "yes",
+  "free": true
+ },
+ "JoaoDavi-201000/Tube-Jumpers-Expanded": {
+  "put": "yes",
+  "free": true
+ },
+ "MrPowerUp82/wizard-coop-ports": {
+  "put": "yes",
+  "free": true,
+  "title": "Arcana Survivors",
+  "about": "Survival roguelite for 1 to 4 players"
+ },
+ "emit2show/MurdoSX": {
+  "put": "yes",
+  "free": true
+ },
+ "rsn8887/BreakoutMayhem": {
+  "put": "yes",
+  "free": true
+ },
+ "lucarchives/SwitChess": {
+  "put": "yes",
+  "free": true
+ },
+ "joyrider3774/blips_embedded": {
+  "put": "yes",
+  "free": true
+ },
+ "joyrider3774/blockdude_embedded": {
+  "put": "yes",
+  "free": true
+ },
+ "joyrider3774/puztrix_embedded": {
+  "put": "yes",
+  "free": true
+ },
+ "joyrider3774/puzzleland_embedded": {
+  "put": "yes",
+  "free": true
+ },
+ "joyrider3774/znax_embedded": {
+  "put": "yes",
+  "free": true
+ },
+ "ronvotri/PKMSVV": {
+  "put": "yes",
+  "free": true,
+  "program": "PKMSVV.nro",
+  "title": "Pokémon Survivor"
+ },
+ "Vroccolli/MegaMan-Fan-Legacy-Collection": {
+  "program": "MegaManFanLegacy.nro",
+  "title": "Mega Man Fan Legacy Collection",
+  "needs": {
+   "game": "12 фанатских игр Mega Man",
+   "to": "switch/"
+  }
+ },
+ "simplePsyduck/SuperMarioAllStars-NX": {
+  "put": "yes",
+  "needs": {
+   "game": "Super Mario All-Stars",
+   "platform": "Super Nintendo"
+  }
+ },
+ "Desperadas-G/2ship2harkinian-Switch-PAL": {
+  "needs": {
+   "game": "The Legend of Zelda: Majora's Mask"
+  }
+ },
+ "gminustwo/3DNewLand": {
+  "needs": {
+   "game": "Super Mario 3D Land",
+   "platform": "Nintendo 3DS"
+  }
+ },
+ "muhilhammau/tintin-nx": {
+  "needs": {
+   "game": "The Adventures of Tintin"
+  },
+  "title": "The Adventures of Tintin",
+  "take": [
+   "tintin*"
+  ]
+ },
+ "gminustwo/albs": {
+  "needs": {
+   "game": "The Legend of Zelda: A Link Between Worlds",
+   "platform": "Nintendo 3DS",
+   "to": "switch/alinkbetweenscreens/user/",
+   "how": "On a computer, open the PC version of A Link Between Screens with your own decrypted dump of A Link Between Worlds and choose Build for Android. Copy the dump to /switch/alinkbetweenscreens/user/ and the folder user/albw/recomp-android of the PC version to /switch/alinkbetweenscreens/user/albw/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "A Link Between Screens"
+ },
+ "starboard-nx/albw-switch": {
+  "needs": {
+   "game": "The Legend of Zelda: A Link Between Worlds"
+  }
+ },
+ "kingboxnt/albw-switch": {
+  "needs": {
+   "game": "The Legend of Zelda: A Link Between Worlds"
+  },
+  "title": "A Link Between Worlds (Chinese)"
+ },
+ "sakdaza/albw-switch": {
+  "needs": {
+   "game": "The Legend of Zelda: A Link Between Worlds"
+  },
+  "title": "A Link Between Worlds (Thai)"
+ },
+ "DABABYAHH/ALBW-nx": {
+  "needs": {
+   "game": "The Legend of Zelda: A Link Between Worlds"
+  },
+  "title": "A Link Between Worlds"
+ },
+ "Kevin-J2006/AirborneNX": {
+  "needs": {
+   "game": "Asphalt 8: Airborne"
+  },
+  "title": "Asphalt 8: Airborne (AirborneNX)"
+ },
+ "TitanNut88/BelthasarNX": {
+  "needs": {
+   "game": "Chrono Trigger (USA)",
+   "platform": "Super Nintendo",
+   "to": "switch/BelthasarNX/",
+   "how": "On a computer, make the file ct_assets.dat from your own ROM of Chrono Trigger (USA) with tools/setup.py of the same version of this project. Copy it to /switch/BelthasarNX/, next to the program.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Chrono Trigger (BelthasarNX)"
+ },
+ "delsonazevedo/BattleShip-Switch": {
+  "needs": {
+   "game": "Super Smash Bros. (USA)",
+   "platform": "Nintendo 64",
+   "to": "switch/BattleShip/",
+   "how": "On a computer, run BattleShip with your own ROM of Super Smash Bros.: it makes the file BattleShip.o2r. Copy it to /switch/BattleShip/, next to the program."
+  },
+  "put": "yes",
+  "title": "Super Smash Bros. (BattleShip)"
+ },
+ "Thaolia/bo1-zombies-enhanced-edition": {
+  "needs": {
+   "game": "Call of Duty: Black Ops"
+  }
+ },
+ "lantus/cannonball-nx": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "rsn8887/cannonball": {
+  "needs": {
+   "game": "OutRun",
+   "platform": "Arcade"
+  },
+  "title": "Cannonball"
+ },
+ "Holymagi/CarlNX": {
+  "needs": {
+   "game": "Grand Theft Auto: San Andreas"
+  }
+ },
+ "sodasoba1/castlevania-rebirth-recomp-switch": {
+  "needs": {
+   "game": "Castlevania: The Adventure ReBirth",
+   "platform": "Wii"
+  },
+  "title": "Castlevania: The Adventure ReBirth"
+ },
+ "ChupathingyCE/warthog-switch": {
+  "needs": {
+   "game": "Halo: Combat Evolved"
+  },
+  "title": "Halo: Combat Evolved (ChupaThingyCE)"
+ },
+ "seamusduncmcgrath/OpenCE-nx": {
+  "needs": {
+   "game": "Halo: Combat Evolved"
+  }
+ },
+ "creeper771/OpenCESwitch": {
+  "needs": {
+   "game": "Halo: Combat Evolved"
+  }
+ },
+ "Jmesmykil/NxHalo-Releases": {
+  "needs": {
+   "game": "Halo: Combat Evolved",
+   "platform": "Xbox",
+   "to": "switch/halo/maps/",
+   "how": "Copy the map files (.map) of your own Halo: Combat Evolved for Xbox to /switch/halo/maps/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Halo: Combat Evolved (NxHalo)",
+  "put": "yes",
+  "folder": "switch/halo/"
+ },
+ "GreenieSparkles/COD6-NX": {
+  "needs": {
+   "game": "Call of Duty: Modern Warfare 2",
+   "platform": "Xbox 360",
+   "to": "switch/cod6-nx/game_root/",
+   "how": "Copy the files of your own Call of Duty: Modern Warfare 2 disc for Xbox 360 (default.xex and everything beside it) to /switch/cod6-nx/game_root/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Call of Duty: Modern Warfare 2",
+  "put": "yes"
+ },
+ "Eladerino/cttr-nx": {
+  "needs": {
+   "game": "Crash Tag Team Racing"
+  },
+  "title": "Crash Tag Team Racing"
+ },
+ "aagallag/DXX-Switch": {
+  "needs": {
+   "game": "Descent",
+   "platform": "PC"
+  },
+  "put": "yes",
+  "title": "Descent",
+  "take": [
+   "d1x*"
+  ]
+ },
+ "ClusterM/dxx-rebirth-switch": {
+  "needs": {
+   "game": "Descent or Descent II",
+   "to": "switch/dxx-rebirth-data/",
+   "platform": "PC",
+   "how": "Descent: copy descent.hog and descent.pig to /switch/dxx-rebirth-data/d1/.\nDescent II: copy its files to /switch/dxx-rebirth-data/d2/; PUT-DESCENT-2-FILES-HERE.txt in that folder lists them."
+  },
+  "title": "Descent and Descent II (DXX-Rebirth)",
+  "put": "yes"
+ },
+ "dxmxlxtxxn/damnationx-nx": {
+  "needs": {
+   "game": "Diablo"
+  },
+  "title": "DamnationX"
+ },
+ "lantus/devilution-nx": {
+  "needs": {
+   "game": "Diablo"
+  },
+  "title": "Diablo (Devilution)"
+ },
+ "fgsfdsfgs/dhewm3": {
+  "needs": {
+   "game": "Doom 3",
+   "platform": "PC",
+   "to": "switch/dhewm3/base/",
+   "how": "Copy pak000.pk4 to pak008.pk4 from the folder base of your Doom 3, patched to version 1.3.1 (the one from Steam is), to /switch/dhewm3/base/. Doom 3: BFG Edition does not work.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Doom 3 (dhewm3)"
+ },
+ "aarvsn/doom-nx": {
+  "needs": {
+   "game": "Doom",
+   "to": "doom/",
+   "platform": "PC"
+  },
+  "title": "Doom"
+ },
+ "sewerfilth/sillydoom": {
+  "needs": {
+   "game": "Doom",
+   "platform": "PC",
+   "to": "switch/sillydoom/",
+   "how": "Copy DOOM.WAD, DOOM2.WAD or the free DOOM1.WAD to /switch/sillydoom/, next to the program."
+  },
+  "put": "yes",
+  "title": "Doom (sillydoom)"
+ },
+ "d3adconnection/nyan-doom-nx": {
+  "needs": {
+   "game": "Doom, Doom II, Heretic or Hexen",
+   "platform": "PC",
+   "to": "switch/nyan-doom/",
+   "how": "Copy DOOM.WAD, DOOM2.WAD, HERETIC.WAD or HEXEN.WAD of your own game to /switch/nyan-doom/. The free Freedoom works too."
+  },
+  "put": "yes",
+  "title": "Doom (Nyan Doom)"
+ },
+ "Thorhax/GZDoom-NX-2026": {
+  "needs": {
+   "game": "Doom",
+   "platform": "PC"
+  }
+ },
+ "theargodarkness/gzdoom-nx-modern-plus": {
+  "needs": {
+   "game": "Doom",
+   "platform": "PC"
+  }
+ },
+ "doukutsu-rs/doukutsu-rs": {
+  "needs": {
+   "game": "Cave Story"
+  },
+  "title": "Cave Story (doukutsu-rs)"
+ },
+ "RonyAbreu/downhill-switch": {
+  "needs": {
+   "game": "Downhill Domination",
+   "platform": "PlayStation 2",
+   "to": "switch/downhill-switch/",
+   "how": "Copy the disc image of your own Downhill Domination for PlayStation 2 (USA) to /switch/downhill-switch/ under the name game.iso."
+  },
+  "title": "Downhill Domination (Downhill Switch)"
+ },
+ "Chazq2023/dusklight-NX": {
+  "needs": {
+   "game": "The Legend of Zelda: Twilight Princess",
+   "platform": "GameCube",
+   "to": "switch/dusklight/",
+   "how": "Copy the disc image of your own The Legend of Zelda: Twilight Princess for GameCube (USA or Europe, .iso or .rvz) to the SD card, for example to /switch/dusklight/, and choose it in the program."
+  },
+  "put": "yes",
+  "title": "The Legend of Zelda: Twilight Princess (Dusklight-NX)"
+ },
+ "Diragon99/dusklight": {
+  "needs": {
+   "game": "The Legend of Zelda: Twilight Princess",
+   "platform": "GameCube",
+   "to": "TwilitRealm/Dusklight/",
+   "how": "Start the program once: it makes the folder /TwilitRealm/Dusklight/ on the SD card. Copy the disc image of your own Twilight Princess for GameCube there (.iso, .gcm or .rvz, any name) and start it again."
+  },
+  "title": "The Legend of Zelda: Twilight Princess (Dusklight, Diragon99)"
+ },
+ "HayatoG/dusklight": {
+  "needs": {
+   "game": "The Legend of Zelda: Twilight Princess",
+   "platform": "GameCube",
+   "to": "TwilitRealm/Dusklight/",
+   "how": "Start the program once: it makes the folder /TwilitRealm/Dusklight/ on the SD card. Copy the disc image of your own Twilight Princess for GameCube there (.iso, .gcm or .rvz, any name) and start it again."
+  },
+  "title": "The Legend of Zelda: Twilight Princess (Dusklight, HayatoG)"
+ },
+ "souldbminerr/dusklight-nx": {
+  "needs": {
+   "game": "The Legend of Zelda: Twilight Princess",
+   "platform": "GameCube",
+   "to": "switch/dusklight/",
+   "how": "Copy the disc image of your own Twilight Princess for GameCube (USA or Europe; .iso or .rvz) to /switch/dusklight/."
+  },
+  "title": "The Legend of Zelda: Twilight Princess (Dusklight)"
+ },
+ "Project-Holon/eidos": {
+  "needs": {
+   "game": "Pokémon Black or White",
+   "platform": "Nintendo DS"
+  },
+  "title": "Pokémon Black / White (eidos)"
+ },
+ "muhilhammau/FAST5-NX": {
+  "needs": {
+   "game": "Fast Five HD"
+  },
+  "title": "Fast Five HD"
+ },
+ "Thaolia/FZeroGX-nx": {
+  "needs": {
+   "game": "F-Zero GX (USA)",
+   "platform": "GameCube",
+   "to": "switch/fzerogx/",
+   "how": "Copy the disc image of your own F-Zero GX (USA, .iso or .gcm) to /switch/fzerogx/ and choose it in the row Disc of the launcher. The European disc has a program of its own.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "F-Zero GX",
+  "put": "yes"
+ },
+ "chuzcuenca/gears2-nx2": {
+  "needs": {
+   "game": "Gears of War 2"
+  },
+  "title": "Gears of War 2"
+ },
+ "Slimer1/GettingUpNX": {
+  "needs": {
+   "game": "Marc Ecko's Getting Up"
+  },
+  "title": "Marc Ecko's Getting Up"
+ },
+ "tomplayer07/GT3-revisited-switch": {
+  "needs": {
+   "game": "Gran Turismo 3 A-Spec",
+   "platform": "PlayStation 2"
+  },
+  "title": "Gran Turismo 3 A-Spec (GT3 Revisited)"
+ },
+ "ArakiW/GT4-revisited-Switch": {
+  "needs": {
+   "game": "Gran Turismo 4",
+   "platform": "PlayStation 2",
+   "to": "switch/gt4r/",
+   "how": "Copy the disc image of your own Gran Turismo 4 for PlayStation 2 (.iso or .chd) to /switch/gt4r/. The program finds it by itself.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Gran Turismo 4 (GT4 Revisited)"
+ },
+ "MicleaChristian/gt4-NX-staticrecomp": {
+  "needs": {
+   "game": "Gran Turismo 4",
+   "platform": "PlayStation 2",
+   "to": "switch/GT4/",
+   "how": "Copy the plain disc image (.iso) of your own Gran Turismo 4 (USA, 2.00, SCUS-97328) to /switch/GT4/. The file is larger than 4 GB, so the SD card must be in exFAT.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Gran Turismo 4 (GT4Recomp)"
+ },
+ "CastleLine/MoonEngine": {
+  "needs": {
+   "game": "Gran Turismo 4",
+   "platform": "PlayStation 2",
+   "to": "switch/moonengine/",
+   "how": "Copy the disc image of your own Gran Turismo 4 to /switch/moonengine/ under the name gt4.iso. The file is larger than 4 GB, so the SD card must be in exFAT."
+  },
+  "title": "Gran Turismo 4 (MoonEngine)"
+ },
+ "kikurti/Guitar-Hero-Switch-Port-Guitar-Dream-Engine-Port-": {
+  "needs": {
+   "game": "Guitar Hero Encore: Rocks the 80s",
+   "platform": "PlayStation 2"
+  },
+  "put": "yes",
+  "title": "Guitar Hero Encore: Rocks the 80s",
+  "take": [
+   "gh80s.zip"
+  ],
+  "folder": "switch/gh80s/"
+ },
+ "SixSilica/ioq3": {
+  "put": "no",
+  "why": "автор переехал в SixSilica/quake3-switch"
+ },
+ "fgsfdsfgs/ioq3": {
+  "needs": {
+   "game": "Quake III Arena",
+   "platform": "PC",
+   "to": "switch/ioquake3/baseq3/",
+   "how": "Copy pak0.pk3 of your own Quake III Arena, and pak1.pk3 to pak8.pk3 of its last patch, to /switch/ioquake3/baseq3/."
+  },
+  "put": "yes",
+  "title": "Quake III Arena (ioquake3-nx)"
+ },
+ "danifunker/ioq3": {
+  "needs": {
+   "game": "Quake III Arena",
+   "platform": "PC",
+   "to": "switch/ioquake3/baseq3/",
+   "how": "Copy pak0.pk3 of your own Quake III Arena, and pak1.pk3 to pak8.pk3 of its last patch, to /switch/ioquake3/baseq3/."
+  },
+  "put": "yes",
+  "title": "Quake III Arena (ioquake3nx)",
+  "folder": "switch/ioquake3/"
+ },
+ "SixSilica/quake3-switch": {
+  "needs": {
+   "game": "Quake III Arena",
+   "platform": "PC"
+  },
+  "title": "Quake III Arena (quake3-switch)"
+ },
+ "theargodarkness/quake3-nx": {
+  "needs": {
+   "game": "OpenArena",
+   "platform": "PC"
+  },
+  "put": "yes",
+  "title": "OpenArena (Quake3-NX)",
+  "take": [
+   "OpenArenaNX.nro"
+  ]
+ },
+ "cyberiainteraktiv/OpenArenaNX": {
+  "needs": {
+   "game": "OpenArena",
+   "platform": "PC"
+  },
+  "put": "yes",
+  "title": "OpenArena",
+  "take": [
+   "OpenArenaNX*"
+  ]
+ },
+ "trailerparktycoon/Legacy-Unbound": {
+  "needs": {
+   "game": "Gauntlet: Dark Legacy",
+   "platform": "Xbox",
+   "to": "switch/gdl/disc/",
+   "how": "Copy the files of your own Gauntlet: Dark Legacy disc for Xbox (USA) to /switch/gdl/disc/, about 1 GB. Or, if the SD card is in exFAT, copy its disc image to /switch/gdl/ under the name gdl.iso.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Gauntlet: Dark Legacy (Legacy Unbound)"
+ },
+ "dyzz/srw64-recomp": {
+  "needs": {
+   "game": "Super Robot Wars 64",
+   "platform": "Nintendo 64"
+  }
+ },
+ "sylvyrbullyt/mkds-nx": {
+  "needs": {
+   "game": "Mario Kart DS"
+  }
+ },
+ "KakarottoCake/marioparty4-nx": {
+  "needs": {
+   "game": "Mario Party 4",
+   "platform": "GameCube",
+   "to": "switch/marioparty4_switch/",
+   "how": "On a computer, unpack the disc of your own Mario Party 4 (USA, revision 0). Copy its folder files to /switch/marioparty4_switch/."
+  },
+  "title": "Mario Party 4"
+ },
+ "NaGaa95/MarathonRecomp-NX": {
+  "put": "no",
+  "why": "автор сам отсылает к версии ChanseyIsTheBest"
+ },
+ "JatCool/sonic06-switch": {
+  "needs": {
+   "game": "Sonic the Hedgehog (2006)"
+  }
+ },
+ "NaGaa95/UnleashedRecomp-NX": {
+  "put": "no",
+  "why": "автор сам отсылает к версии ChanseyIsTheBest"
+ },
+ "Lau5555/NVRS-NX": {
+  "needs": {
+   "game": "Fallout: New Vegas",
+   "platform": "PC",
+   "to": "switch/fnv-game-link/",
+   "how": "Copy the folder Data and FalloutNV.exe of your own Fallout: New Vegas for PC to /switch/fnv-game-link/."
+  },
+  "title": "Fallout: New Vegas (nv-rs)"
+ },
+ "Lau5555/NVForever-NX": {
+  "put": "no",
+  "why": "проба: 2–4 кадра в секунду, и без папки schemas, которой в выпуске нет, не идёт"
+ },
+ "5omeOtherGuy/NVForever-NX": {
+  "title": "NVForever",
+  "put": "no",
+  "why": "часть порта лежит мимо папки switch/, HOME её не перенесёт"
+ },
+ "fgsfdsfgs/nxquake": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "fgsfdsfgs/QuakespasmNX": {
+  "needs": {
+   "game": "Quake",
+   "platform": "PC"
+  }
+ },
+ "thegamingboyridwan-tech/Quakespasmnx-enhanced-": {
+  "needs": {
+   "game": "Quake",
+   "platform": "PC"
+  }
+ },
+ "KranKRival/OpenJazzNX": {
+  "put": "yes",
+  "title": "Jazz Jackrabbit (OpenJazz)",
+  "free": true,
+  "about": "Jazz Jackrabbit with its free shareware episodes inside. For all episodes copy the files of your own copy to /switch/OpenJazzNX/, next to the program."
+ },
+ "fgsfdsfgs/openmw": {
+  "needs": {
+   "game": "The Elder Scrolls III: Morrowind",
+   "platform": "PC",
+   "to": "switch/openmw/data/",
+   "how": "Copy the folder Data Files and the file Morrowind.ini of your own Morrowind for PC to /switch/openmw/data/. Start it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "MJorink/OpenRAC-NX": {
+  "needs": {
+   "game": "Ratchet & Clank",
+   "platform": "PlayStation 2"
+  },
+  "title": "OpenRAC"
+ },
+ "rsn8887/OpenRCT2": {
+  "needs": {
+   "game": "RollerCoaster Tycoon 2",
+   "platform": "PC"
+  },
+  "title": "OpenRCT2"
+ },
+ "alexart878/OpenXcom-switch": {
+  "needs": {
+   "game": "X-COM: UFO Defense",
+   "platform": "PC",
+   "to": "switch/openxcom/",
+   "how": "On the author's page on GitHub choose Code, then Download ZIP. Copy what the folder bin of that archive holds to /switch/openxcom/.\nThen copy the files of your own X-COM: UFO Defense or Terror from the Deep for PC to /switch/openxcom/UFO/ or /switch/openxcom/TFTD/: README.txt in these folders says which ones. Start it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "toniisound/oracles-nx": {
+  "needs": {
+   "game": "The Legend of Zelda: Oracle of Ages / Oracle of Seasons"
+  }
+ },
+ "toniisound/The-Oracles-Project-NX": {
+  "needs": {
+   "game": "The Legend of Zelda: Oracle of Ages / Oracle of Seasons"
+  }
+ },
+ "Gabantax/orre-launcher-nx": {
+  "needs": {
+   "game": "Pokémon Colosseum and Pokémon XD",
+   "platform": "GameCube",
+   "to": "switch/orre-launcher/",
+   "how": "On a computer, unpack the North American discs of your own Pokémon Colosseum and Pokémon XD: Gale of Darkness. Copy the first to /switch/orre-launcher/colosseum/ and the second to /switch/orre-launcher/pokemon-xd/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Pokémon Colosseum + XD"
+ },
+ "Angle-Brackets/PaperBoat-Switch-Port": {
+  "needs": {
+   "game": "Paper Mario"
+  }
+ },
+ "CypherNoodle/PaperBoat-nx": {
+  "needs": {
+   "game": "Paper Mario",
+   "platform": "Nintendo 64"
+  }
+ },
+ "Ibnuard/pes13_nx": {
+  "needs": {
+   "game": "Pro Evolution Soccer 2013"
+  },
+  "title": "Pro Evolution Soccer 2013"
+ },
+ "christphe/project-dam-nx-old": {
+  "needs": {
+   "game": "GoldenEye 007 (USA)",
+   "platform": "Nintendo 64",
+   "to": "switch/project-dam/",
+   "how": "Copy your own ROM of GoldenEye 007 (USA) to /switch/project-dam/, next to the program."
+  },
+  "put": "yes",
+  "title": "GoldenEye 007 (Project Dam)"
+ },
+ "DanimanX/ProjectGauntlet": {
+  "needs": {
+   "game": "Thunder Force V (Japan, T-1811G)",
+   "platform": "Sega Saturn",
+   "to": "switch/ProjectGauntlet/disc/",
+   "how": "Copy the .cue and .bin files made from your own Thunder Force V (Japan) disc to /switch/ProjectGauntlet/disc/.\nA dump of the Saturn BIOS, saturn_bios.bin, may go to /switch/ProjectGauntlet/bios/, the game runs without it.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Thunder Force V (ProjectGauntlet)"
+ },
+ "DanimanX/BusterGear": {
+  "needs": {
+   "game": "Hyper Duel (Japan, T-1809G)",
+   "platform": "Sega Saturn",
+   "to": "switch/BusterGear/disc/",
+   "how": "Copy the .cue and .bin files made from your own Hyper Duel (Japan) disc to /switch/BusterGear/disc/.\nA dump of the Saturn BIOS, saturn_bios.bin, may go to /switch/BusterGear/bios/, the game runs without it.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Hyper Duel (BusterGear)"
+ },
+ "RetroGamer02/raptor-consoles": {
+  "title": "Raptor: Call of the Shadows",
+  "put": "yes",
+  "free": true,
+  "about": "Raptor: Call of the Shadows with the free shareware version inside. For the full version copy its .GLB files to /switch/Raptor/, next to the program."
+ },
+ "aarvsn/gta3-nx": {
+  "needs": {
+   "game": "Grand Theft Auto III",
+   "platform": "PC"
+  },
+  "title": "Grand Theft Auto III (re3)"
+ },
+ "eHerbaciarz/reclaw-engine": {
+  "needs": {
+   "game": "Captain Claw",
+   "platform": "PC"
+  }
+ },
+ "flowzart-studio/Reloaded-NX": {
+  "needs": {
+   "game": "Pokémon Reloaded",
+   "platform": "PC"
+  }
+ },
+ "digdat0/RogueLeaderNX": {
+  "needs": {
+   "game": "Star Wars Rogue Squadron II: Rogue Leader"
+  }
+ },
+ "ArakiW/rr3-switch": {
+  "needs": {
+   "game": "Real Racing 3",
+   "platform": "Android",
+   "to": "switch/rr3-native-rehost/data/",
+   "how": "The game data are seven files made on a computer from your own installed Real Racing 3: tools/README-hardware-test.md of this project tells how, in Chinese. Put them in /switch/rr3-native-rehost/data/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Real Racing 3",
+  "put": "yes"
+ },
+ "Kijijims/RSDKv5-Switch-Setup": {
+  "needs": {
+   "game": "Sonic Mania",
+   "platform": "PC"
+  },
+  "title": "Sonic Mania (RSDKv5U)"
+ },
+ "BirdSentinel/rvgl-for-switch": {
+  "needs": {
+   "game": "Re-Volt",
+   "platform": "PC"
+  }
+ },
+ "nesktf/rvgl_nx": {
+  "needs": {
+   "game": "Re-Volt",
+   "platform": "PC"
+  }
+ },
+ "TSRBerry/SpaceCadetPinball-NX": {
+  "needs": {
+   "game": "3D Pinball: Space Cadet"
+  }
+ },
+ "mobby45/sm64coopdx-switch": {
+  "needs": {
+   "game": "Super Mario 64"
+  }
+ },
+ "ArcheSV/sm64coopdx-switch": {
+  "needs": {
+   "game": "Super Mario 64"
+  }
+ },
+ "Minuteworld94/Dawn-of-the-dragon-recomp": {
+  "needs": {
+   "game": "The Legend of Spyro: Dawn of the Dragon"
+  },
+  "title": "The Legend of Spyro: Dawn of the Dragon"
+ },
+ "Hellsing/sssv-nx": {
+  "needs": {
+   "game": "Space Station Silicon Valley"
+  },
+  "title": "Space Station Silicon Valley"
+ },
+ "Hellsing/yugiohfmr-nx": {
+  "needs": {
+   "game": "Yu-Gi-Oh! Forbidden Memories"
+  },
+  "title": "Yu-Gi-Oh! Forbidden Memories"
+ },
+ "HarbourMasters/Starship": {
+  "needs": {
+   "game": "Star Fox 64"
+  }
+ },
+ "delsonazevedo/Starship": {
+  "needs": {
+   "game": "Star Fox 64"
+  }
+ },
+ "delsonazevedo/SpaghettiKart-Switch": {
+  "needs": {
+   "game": "Mario Kart 64"
+  },
+  "title": "SpaghettiKart"
+ },
+ "LLiLiTo/Super-Mario-World-Remastered-Plus-Switch": {
+  "needs": {
+   "game": "Super Mario World",
+   "platform": "Super Nintendo"
+  }
+ },
+ "delsonazevedo/Super-Mario-Bros.-Remastered-Switch": {
+  "needs": {
+   "game": "Super Mario Bros.",
+   "platform": "NES"
+  }
+ },
+ "dev1ce369/super3dx-plus-nx": {
+  "needs": {
+   "game": "Wangan Midnight Maximum Tune 3DX+",
+   "platform": "Arcade",
+   "to": "switch/super3dx+nx/",
+   "how": "On a computer, the setup of this project turns the files of your own Wangan Midnight Maximum Tune 3DX+ (export or Japan) into the folder data. Copy it to /switch/super3dx+nx/."
+  },
+  "title": "Wangan Midnight Maximum Tune 3DX+ (Super3DX+NX)"
+ },
+ "stefaniecheung-cmd/SwitchWakerHD": {
+  "needs": {
+   "game": "The Legend of Zelda: The Wind Waker HD"
+  }
+ },
+ "rashevskyv/SwitchWaker": {
+  "needs": {
+   "game": "The Legend of Zelda: The Wind Waker"
+  }
+ },
+ "cellux1002/TDU-nx": {
+  "needs": {
+   "game": "Test Drive Unlimited"
+  },
+  "title": "Test Drive Unlimited"
+ },
+ "NiceneNerd/Reditus-Regis-NX": {
+  "needs": {
+   "game": "The Lord of the Rings: The Return of the King"
+  }
+ },
+ "NiceneNerd/Turres-Duae-NX": {
+  "needs": {
+   "game": "The Lord of the Rings: The Two Towers"
+  }
+ },
+ "aidp2/tssm-ports": {
+  "needs": {
+   "game": "The SpongeBob SquarePants Movie",
+   "platform": "Xbox",
+   "to": "switch/tssm/assets/",
+   "how": "Copy the files of your own disc to /switch/tssm/assets/: from an Xbox disc the folder that holds boot.HIP, from a GameCube disc its folder files, from a PlayStation 2 disc (USA) the folder with BOOT.HIP and SYSTEM.CNF.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "The SpongeBob SquarePants Movie (TSSM Dehydrated)"
+ },
+ "K-Adam/UT2004": {
+  "needs": {
+   "game": "Unreal Tournament 2004",
+   "platform": "PC",
+   "to": "switch/ut2004/",
+   "how": "On its first start the program offers to download the game files; the full game takes 13 GB of free space.\nTo use your own copy instead, first copy its folders Animations, Maps, Music, Sounds, Speech, StaticMeshes and Textures to /switch/ut2004/."
+  },
+  "title": "Unreal Tournament 2004",
+  "put": "yes"
+ },
+ "unlimited6204/vcs_nx": {
+  "needs": {
+   "game": "Vice City Stories (USA, SLUS-21590)",
+   "platform": "PlayStation 2",
+   "to": "switch/vcs_nx/",
+   "how": "Copy the disc image of your own Vice City Stories for PlayStation 2 (USA, any name ending in .iso, about 4 GB) to /switch/vcs_nx/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "put": "yes",
+  "title": "Grand Theft Auto: Vice City Stories"
+ },
+ "cyberiainteraktiv/VoyagerNX": {
+  "needs": {
+   "game": "Star Trek: Voyager – Elite Force",
+   "platform": "PC"
+  }
+ },
+ "MintCarasique/Shipwright-NX": {
+  "needs": {
+   "game": "The Legend of Zelda: Ocarina of Time",
+   "platform": "Nintendo 64"
+  }
+ },
+ "jake4759/mm-modern-switch": {
+  "needs": {
+   "game": "The Legend of Zelda: Majora's Mask",
+   "platform": "Nintendo 64",
+   "to": "switch/2ship/",
+   "how": "On a computer, run 2 Ship 2 Harkinian 5.0.1 with your own ROM of Majora's Mask: it makes the file mm.o2r. Copy mm.o2r to /switch/2ship/."
+  },
+  "put": "yes",
+  "title": "The Legend of Zelda: Majora's Mask (MM Modern)"
+ },
+ "sthifen/Oot-GonDog": {
+  "put": "no",
+  "why": "не порт: ставит правки на игру Nintendo для Switch 2"
+ },
+ "brendongl/blur-nx": {
+  "needs": {
+   "game": "Blur"
+  },
+  "title": "Blur"
+ },
+ "Horraizer/nfsu_switch": {
+  "needs": {
+   "game": "Need for Speed: Underground",
+   "platform": "PC",
+   "to": "nfsu/",
+   "how": "From your own Need for Speed: Underground for PC (1.4, USA) copy the folders Cars, FrontEnd, Global, Languages, Movies, Sound, SNDSTREAMS, SpeechStreams and Tracks to the folder /nfsu/ of the SD card."
+  },
+  "title": "Need for Speed: Underground"
+ },
+ "ETCHDEV/BurialNX": {
+  "needs": {
+   "game": "The Coffin of Andy and Leyley"
+  },
+  "title": "The Coffin of Andy and Leyley (BurialNX)"
+ },
+ "rkoh46/Z-Cancel-NX": {
+  "needs": {
+   "game": "Super Smash Bros."
+  }
+ },
+ "IgnacioLeivaP/VB-Wario-land-Switch": {
+  "needs": {
+   "game": "Virtual Boy Wario Land",
+   "platform": "Virtual Boy"
+  }
+ },
+ "fgsfdsfgs/Serious-Engine": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "nicholemattera/NX-VVVVVV": {
+  "needs": {
+   "game": "VVVVVV",
+   "platform": "PC"
+  },
+  "title": "VVVVVV"
+ },
+ "Thaolia/FasterThanLight-nx": {
+  "needs": {
+   "game": "FTL: Faster Than Light"
+  },
+  "title": "FTL: Faster Than Light (Project Wormhole)"
+ },
+ "antoxa2584x/revib-sw": {
+  "needs": {
+   "game": "Vib-Ribbon"
+  }
+ },
+ "webvlad/VangersNSX": {
+  "needs": {
+   "game": "Vangers"
+  }
+ },
+ "kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch": {
+  "needs": {
+   "game": "The Amazing Spider-Man"
+  }
+ },
+ "fdogonf-create/LBA2-RE": {
+  "needs": {
+   "to": "lba2/",
+   "game": "Little Big Adventure 2",
+   "platform": "PC",
+   "how": "Copy LBA2.HQR, all the other .HQR files and the folders with music, video and voices of your own Little Big Adventure 2 to the folder /lba2/ of the SD card."
+  },
+  "title": "Little Big Adventure 2 (LBA2-RE)"
+ },
+ "LBALab/lba2-classic-community": {
+  "needs": {
+   "to": "lba2/",
+   "game": "Little Big Adventure 2",
+   "platform": "PC",
+   "how": "Copy LBA2.HQR, all the other .HQR files and the folders with music, video and voices of your own Little Big Adventure 2 to the folder /lba2/ of the SD card."
+  },
+  "title": "Little Big Adventure 2 (Classic Community)"
+ },
+ "nx-mod/wow-nx": {
+  "needs": {
+   "to": "wow-nx/"
+  }
+ },
+ "lswtcs-nx/lswtcs-nx": {
+  "needs": {
+   "to": "lswtcs/"
+  }
+ },
+ "g-brrzzn/return-to-castle-nx": {
+  "needs": {
+   "to": "return-to-castle/main/"
+  }
+ },
+ "aeon1911/DevilutionX-XeatedEdition": {
+  "put": "yes",
+  "needs": {
+   "game": "Diablo",
+   "platform": "PC"
+  }
+ },
+ "hiimghostine/ONScripter-NX-21.0.0": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "Common-Leap/JellyCar-NX": {
+  "put": "yes",
+  "free": true,
+  "title": "JellyCar"
+ },
+ "Kriperovich2/umsdpong-switch": {
+  "put": "yes",
+  "free": true,
+  "title": "Ultra Mega Super Duper Pong",
+  "about": "Pong for one or two players"
+ },
+ "noesio582/osu-lazer-nx": {
+  "put": "yes",
+  "free": true,
+  "title": "osu!lazer NX",
+  "about": "Rhythm game inspired by osu!lazer, plays .osz beatmaps from sdmc:/osumaps/"
+ },
+ "not-wlan/tictactoenx": {
+  "put": "yes",
+  "free": true,
+  "title": "Tic Tac Toe"
+ },
+ "LucassTml/tower-rogue-switch": {
+  "put": "yes",
+  "free": true,
+  "title": "Twice Cursed",
+  "about": "Pixel-art roguelike tower defense"
+ },
+ "Rimsoo/NXGo": {
+  "put": "yes",
+  "free": true,
+  "title": "NXGo"
+ },
+ "Stabyourself/mamono-sweeper-switch": {
+  "put": "yes",
+  "free": true,
+  "title": "Mamono Sweeper",
+  "about": "Minesweeper with monsters and levels"
+ },
+ "silvershadowkat/pokerogue-nx": {
+  "put": "yes",
+  "free": true,
+  "title": "PokeRogue",
+  "about": "Unofficial PokeRogue client: plays online, or downloads the free offline version by itself"
+ },
+ "Setivos/animone-3d": {
+  "put": "yes",
+  "free": true,
+  "title": "Animone 3D",
+  "about": "Monster-collecting RPG in 3D, prototype, in French"
+ },
+ "souldbminerr/sandboxels-nx": {
+  "put": "yes",
+  "free": true,
+  "title": "Sandboxels",
+  "about": "Falling-sand simulation game by R74n with over 500 elements"
+ },
+ "monster-hub14/SystemBreach-Releases": {
+  "put": "yes",
+  "free": true,
+  "title": "System Breach",
+  "skip": [
+   "SystemBreachGame.nro"
+  ]
+ },
+ "monster-hub14/Switchacade-Releases": {
+  "put": "yes",
+  "free": true,
+  "title": "Switchacade",
+  "about": "Eight small games for playing together: Tic Tac Toe, Hangman, Connect Four, Battleship, Checkers and more",
+  "skip": [
+   "SwitchacadeGame.nro"
+  ]
+ },
+ "SyntaxNyah/ferris-ao-switch": {
+  "put": "yes",
+  "free": true,
+  "title": "Attorney Online (Ferris AO)"
+ },
+ "Zumoly/Humbug-NX": {
+  "put": "yes",
+  "needs": {
+   "game": "Humbug",
+   "platform": "Android"
+  }
+ },
+ "simplePsyduck/MickeyAndDonaldCollection-NX": {
+  "put": "yes",
+  "title": "Mickey & Donald Collection",
+  "needs": {
+   "game": "Castle of Illusion, QuackShot, World of Illusion",
+   "platform": "Sega Genesis"
+  }
+ },
+ "noble1911/the-red-portal": {
+  "needs": {
+   "game": "Diablo",
+   "platform": "PC"
+  }
+ },
+ "Kiriox94/GamesIconRestorer": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "Muveeer/RadioNX": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "augustocco/lanywhere": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "majingabe/kodi-switch": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "maxnemoy/fogplay_nx": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "miyqwx-dev/ultrahand-mover": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "natureglass/Brewser": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "proconsule/nx-laserplayer": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "qubitpengu/TicoLoft": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "tbwcjw/nxcgol": {
+  "put": "no",
+  "why": "программа, а не игра"
+ },
+ "MrPowerUp82/wizard-coop": {
+  "put": "no",
+  "why": "новые версии автор выкладывает в MrPowerUp82/wizard-coop-ports"
+ },
+ "lantus/chocolate-doom-nx": {
+  "put": "no",
+  "why": "есть свежее: nicholemattera/Chocolate-Doom-NX"
+ },
+ "hyunwoo597-boop/Dragons-Cruwn-for-Switch-": {
+  "put": "no",
+  "why": "ставится как пакет системы"
+ },
+ "lain3d/HeavenClientNX": {
+  "put": "no",
+  "why": "нужен свой сервер MapleStory"
+ },
+ "Tweebbo/gopenguin-consoles": {
+  "put": "no",
+  "why": "внутри рисунки самой игры"
+ },
+ "AyaEX-PUBLIC/AyaEX": {
+  "put": "no",
+  "why": "внутри код и рисунки самой игры"
+ },
+ "basilomorireal/phigros_nx": {
+  "skip": [
+   "debug-on*"
+  ]
+ },
+ "aagallag/DXX-Switch#d2x": {
+  "put": "yes",
+  "title": "Descent II",
+  "take": [
+   "d2x*"
+  ],
+  "folder": "switch/d2x-switch/",
+  "needs": {
+   "game": "Descent II",
+   "platform": "PC"
+  }
+ },
+ "cyberiainteraktiv/OpenArenaNX#q3a": {
+  "put": "yes",
+  "title": "Quake III Arena (Q3ArenaNX)",
+  "take": [
+   "Q3ArenaNX*"
+  ],
+  "folder": "switch/Q3ArenaNX/",
+  "needs": {
+   "game": "Quake III Arena",
+   "platform": "PC"
+  }
+ },
+ "theargodarkness/quake3-nx#q3a": {
+  "put": "yes",
+  "title": "Quake III Arena (Quake3-NX)",
+  "take": [
+   "Quake3NX.nro"
+  ],
+  "folder": "switch/quake3-nx/",
+  "needs": {
+   "game": "Quake III Arena",
+   "platform": "PC"
+  }
+ },
+ "cznn999/cod-nx": {
+  "put": "yes",
+  "title": "Call of Duty",
+  "take": [
+   "cod1.nro"
+  ],
+  "needs": {
+   "game": "Call of Duty",
+   "platform": "PC",
+   "to": "switch/cod1/pc/"
+  }
+ },
+ "cznn999/cod-nx#uo": {
+  "put": "yes",
+  "title": "Call of Duty: United Offensive",
+  "take": [
+   "cod1uo.nro"
+  ],
+  "folder": "switch/cod1/",
+  "needs": {
+   "game": "Call of Duty + United Offensive",
+   "platform": "PC",
+   "to": "switch/cod1/pc/"
+  }
+ },
+ "DevZer0D4Y/ReCoD4": {
+  "put": "yes",
+  "title": "Call of Duty 4: Modern Warfare",
+  "take": [
+   "cod4sp.nro"
+  ],
+  "folder": "switch/cod4/",
+  "needs": {
+   "game": "Call of Duty 4: Modern Warfare",
+   "platform": "PC",
+   "to": "switch/cod4/",
+   "how": "Copy localization.txt and the folders main and zone of your own Call of Duty 4: Modern Warfare for PC to /switch/cod4/, as they are."
+  }
+ },
+ "DevZer0D4Y/ReCoD4#mp": {
+  "put": "yes",
+  "title": "Call of Duty 4: Modern Warfare (multiplayer)",
+  "take": [
+   "cod4mp.nro"
+  ],
+  "folder": "switch/cod4/",
+  "needs": {
+   "game": "Call of Duty 4: Modern Warfare",
+   "platform": "PC",
+   "to": "switch/cod4/",
+   "how": "Copy localization.txt and the folders main and zone of your own Call of Duty 4: Modern Warfare for PC to /switch/cod4/, as they are."
+  }
+ },
+ "fgsfdsfgs/Serious-Engine#tse": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "kikurti/Guitar-Hero-Switch-Port-Guitar-Dream-Engine-Port-#gd01": {
+  "put": "yes",
+  "title": "Guitar Hero",
+  "take": [
+   "gd01.zip"
+  ],
+  "folder": "switch/gd01/",
+  "needs": {
+   "game": "Guitar Hero",
+   "platform": "PlayStation 2"
+  }
+ },
+ "PalindromicBreadLoaf/HotPursuitNX": {
+  "put": "yes",
+  "title": "Need for Speed II: SE",
+  "take": [
+   "nfs2se.nro"
+  ],
+  "needs": {
+   "game": "Need for Speed II: SE",
+   "platform": "PC"
+  }
+ },
+ "PalindromicBreadLoaf/HotPursuitNX#nfs3": {
+  "put": "yes",
+  "title": "Need for Speed III: Hot Pursuit",
+  "take": [
+   "nfs3hp.nro"
+  ],
+  "folder": "switch/nfs3hp/",
+  "needs": {
+   "game": "Need for Speed III: Hot Pursuit",
+   "platform": "PC"
+  }
+ },
+ "rsn8887/rocksndiamonds": {
+  "put": "yes",
+  "title": "Rocks'n'Diamonds",
+  "free": true,
+  "take": [
+   "rocksndiamonds*"
+  ],
+  "folder": "switch/rocksndiamonds/",
+  "about": "Boulder Dash type game with levels from Boulder Dash, Emerald Mine and Supaplex",
+  "with": {
+   "rocksndiamonds_data.zip": "switch/"
+  }
+ },
+ "rsn8887/rocksndiamonds#mirrormagic": {
+  "put": "yes",
+  "title": "Mirrormagic",
+  "free": true,
+  "take": [
+   "mirrormagic*"
+  ],
+  "folder": "switch/mirrormagic/",
+  "about": "Guide a laser beam with mirrors, in the tradition of Deflektor",
+  "with": {
+   "mirrormagic_data.zip": "switch/"
+  }
+ },
+ "centollOS/SwitchWaker": {
+  "put": "yes",
+  "title": "The Legend of Zelda: The Wind Waker (USA)",
+  "take": [
+   "*-switch.zip"
+  ],
+  "needs": {
+   "game": "The Legend of Zelda: The Wind Waker (GZLE01, USA)",
+   "platform": "GameCube"
+  }
+ },
+ "centollOS/SwitchWaker#eur": {
+  "put": "yes",
+  "title": "The Legend of Zelda: The Wind Waker (Europe)",
+  "take": [
+   "*-switch-eur.zip"
+  ],
+  "needs": {
+   "game": "The Legend of Zelda: The Wind Waker (GZLP01, Europe)",
+   "platform": "GameCube"
+  }
+ },
+ "laureladastra/mcdub3-nx": {
+  "put": "yes",
+  "title": "Midnight Club 3: DUB Edition Remix (USA)",
+  "take": [
+   "mcdub3remix-nx-usa.nro"
+  ],
+  "folder": "switch/mcdub3remix-nx/",
+  "needs": {
+   "game": "Midnight Club 3: DUB Edition Remix (USA)",
+   "platform": "Xbox",
+   "to": "switch/mcdub3remix-nx/game-usa/",
+   "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition Remix (USA) for Xbox. Copy its files to /switch/mcdub3remix-nx/game-usa/.\nThe author's page leads through it step by step: laureladastra.github.io/mcdub3-homepage."
+  }
+ },
+ "laureladastra/mcdub3-nx#remix-eur": {
+  "put": "yes",
+  "title": "Midnight Club 3: DUB Edition Remix (Europe)",
+  "take": [
+   "mcdub3remix-nx-eur.nro"
+  ],
+  "folder": "switch/mcdub3remix-nx/",
+  "needs": {
+   "game": "Midnight Club 3: DUB Edition Remix (Europe)",
+   "platform": "Xbox",
+   "to": "switch/mcdub3remix-nx/game-eur/",
+   "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition Remix (Europe) for Xbox. Copy its files to /switch/mcdub3remix-nx/game-eur/.\nThe author's page leads through it step by step: laureladastra.github.io/mcdub3-homepage."
+  }
+ },
+ "laureladastra/mcdub3-nx#usa": {
+  "put": "yes",
+  "title": "Midnight Club 3: DUB Edition (USA)",
+  "take": [
+   "mcdub3-nx-usa.nro"
+  ],
+  "folder": "switch/mcdub3-nx/",
+  "needs": {
+   "game": "Midnight Club 3: DUB Edition (USA)",
+   "platform": "Xbox",
+   "to": "switch/mcdub3-nx/game-usa/",
+   "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition (USA) for Xbox. Copy its files to /switch/mcdub3-nx/game-usa/.\nThe author's page leads through it step by step: laureladastra.github.io/mcdub3-homepage."
+  }
+ },
+ "laureladastra/mcdub3-nx#eur": {
+  "put": "yes",
+  "title": "Midnight Club 3: DUB Edition (Europe)",
+  "take": [
+   "mcdub3-nx-eur.nro"
+  ],
+  "folder": "switch/mcdub3-nx/",
+  "needs": {
+   "game": "Midnight Club 3: DUB Edition (Europe)",
+   "platform": "Xbox",
+   "to": "switch/mcdub3-nx/game-eur/",
+   "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition (Europe) for Xbox. Copy its files to /switch/mcdub3-nx/game-eur/.\nThe author's page leads through it step by step: laureladastra.github.io/mcdub3-homepage."
+  }
+ },
+ "IKallS/mcdub3-nx": {
+  "put": "yes",
+  "title": "Midnight Club 3: DUB Edition Remix (USA)",
+  "take": [
+   "mcdub3remix-nx-*.zip"
+  ],
+  "needs": {
+   "game": "Midnight Club 3: DUB Edition Remix (USA)",
+   "platform": "Xbox",
+   "to": "switch/mcdub3remix-nx/game-usa/",
+   "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition Remix (USA) for Xbox. Copy its files to /switch/mcdub3remix-nx/game-usa/."
+  }
+ },
+ "Kaays/nfscarbon-nx": {
+  "put": "yes",
+  "title": "Need for Speed: Carbon (USA)",
+  "take": [
+   "nfscarbon-nx-usa.zip"
+  ],
+  "folder": "switch/nfscarbon-nx-usa/",
+  "needs": {
+   "game": "Need for Speed: Carbon (USA)",
+   "platform": "Xbox 360",
+   "to": "switch/nfscarbon-nx-usa/game_root/"
+  }
+ },
+ "Kaays/nfscarbon-nx#pal2": {
+  "put": "yes",
+  "title": "Need for Speed: Carbon (Europe)",
+  "take": [
+   "nfscarbon-nx-pal2.zip"
+  ],
+  "folder": "switch/nfscarbon-nx-pal2/",
+  "needs": {
+   "game": "Need for Speed: Carbon (Europe)",
+   "platform": "Xbox 360",
+   "to": "switch/nfscarbon-nx-pal2/game_root/"
+  }
+ },
+ "Kaays/nfscarbon-nx#collector-usa": {
+  "put": "yes",
+  "title": "Need for Speed: Carbon (Collector's Edition, USA)",
+  "take": [
+   "nfscarbon-nx-collector_usa.zip"
+  ],
+  "folder": "switch/nfscarbon-nx-collector-usa/",
+  "needs": {
+   "game": "Need for Speed: Carbon (Collector's Edition, USA)",
+   "platform": "Xbox 360",
+   "to": "switch/nfscarbon-nx-collector-usa/game_root/"
+  }
+ },
+ "Kaays/nfscarbon-nx#collector-pal": {
+  "put": "yes",
+  "title": "Need for Speed: Carbon (Collector's Edition, Europe)",
+  "take": [
+   "nfscarbon-nx-collector_pal.zip"
+  ],
+  "folder": "switch/nfscarbon-nx-collector-pal/",
+  "needs": {
+   "game": "Need for Speed: Carbon (Collector's Edition, Europe)",
+   "platform": "Xbox 360",
+   "to": "switch/nfscarbon-nx-collector-pal/game_root/"
+  }
+ },
+ "infriker/mini-ninjas-nx": {
+  "with": {
+   "mini-ninjas-runtime.zip": "switch/mini-ninjas/"
+  },
+  "folder": "switch/mini-ninjas/"
+ },
+ "DI4VOLO-dev/Zenonia_nx#zenonia1": {
+  "put": "yes",
+  "why": "первая часть, отдельный выпуск того же репозитория",
+  "take": [
+   "zenonia_nx.nro"
+  ],
+  "title": "ZENONIA",
+  "folder": "switch/zenonia_nx/",
+  "needs": {
+   "platform": "Android",
+   "to": "switch/zenonia_nx/",
+   "how": "You need:\n• A Switch running Atmosphère, with sphaira installed.\n• Your own APK of ZENONIA: com.gamevil.zenonia, version 1.6.6 (versionCode 166). The port refuses any other build.\n\n1. Copy the APK (any file name ending in .apk) to /switch/zenonia_nx/. Nothing needs to be extracted from it.\n2. In sphaira: Homebrew → the game → Install Forwarder, then launch the new HOME icon. The first launch unpacks the game's library (once).\n\nTo remove the port, delete its forwarder and its atmosphere/contents folder (the ID is in title_id.txt, inside the game's folder)."
+  }
+ },
+ "cyberiainteraktiv/GodotNXPorts#untold": {
+  "put": "yes",
+  "why": "свободная игра на Godot, отдельный выпуск того же репозитория",
+  "free": true,
+  "take": [
+   "Untold.nro"
+  ],
+  "title": "Untold",
+  "folder": "switch/Untold/",
+  "about": "A port of Untold by JohnGabrielUK."
+ },
+ "cyberiainteraktiv/GodotNXPorts#pocket-tactics": {
+  "put": "yes",
+  "why": "свободная игра на Godot, отдельный выпуск того же репозитория",
+  "free": true,
+  "take": [
+   "PocketTactics.nro"
+  ],
+  "title": "Pocket Tactics",
+  "folder": "switch/PocketTactics/",
+  "about": "A port of Pocket Tactics by Team Potato."
+ },
+ "cyberiainteraktiv/GodotNXPorts#titan-tactics": {
+  "put": "yes",
+  "why": "свободная игра на Godot, отдельный выпуск того же репозитория",
+  "free": true,
+  "take": [
+   "TitanTactics.nro"
+  ],
+  "title": "Titan Tactics",
+  "folder": "switch/TitanTactics/",
+  "about": "A port of Titan Tactics by Team Potato."
+ },
+ "cyberiainteraktiv/GodotNXPorts#hunt-for-the-shadow-rider": {
+  "put": "yes",
+  "why": "свободная игра на Godot, отдельный выпуск того же репозитория",
+  "free": true,
+  "take": [
+   "HuntForTheShadowRider.nro"
+  ],
+  "title": "Hunt for the Shadow Rider",
+  "folder": "switch/HuntForTheShadowRider/",
+  "about": "A port of Hunt for the Shadow Rider by bluestreak0. The menu needs the touch screen."
+ },
+ "capsterx/solarus": {
+  "put": "no",
+  "why": "движок без игр; игра с ним есть в Homebrew App Store"
+ },
+ "diasurgical/DevilutionX": {
+  "put": "yes",
+  "title": "Diablo (DevilutionX)",
+  "folder": "switch/devilutionx/",
+  "needs": {
+   "game": "Diablo",
+   "platform": "PC",
+   "to": "switch/devilutionx/",
+   "how": "Copy DIABDAT.MPQ from your Diablo CD or installation to /switch/devilutionx/. Without the full game, spawn.mpq from the free shareware version works too.\nFor the Hellfire expansion also copy hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq."
+  }
+ },
+ "bvschaik/julius": {
+  "put": "yes",
+  "title": "Caesar III (Julius)",
+  "folder": "switch/julius/",
+  "needs": {
+   "game": "Caesar III",
+   "platform": "PC",
+   "to": "switch/julius/",
+   "how": "Copy all the files from a Caesar 3 install into /switch/julius/, so that you have /switch/julius/c3.eng and the rest next to the program."
+  }
+ },
+ "Keriew/augustus": {
+  "put": "yes",
+  "title": "Caesar III (Augustus)",
+  "folder": "switch/julius/",
+  "about": "Caesar III with new gameplay features: roadblocks, more storage orders, new monuments and more",
+  "needs": {
+   "game": "Caesar III",
+   "platform": "PC",
+   "to": "switch/julius/",
+   "how": "Copy all the files from a Caesar 3 install into /switch/julius/, so that you have /switch/julius/c3.eng and the rest next to the program.\nThe same files serve Julius, if you have it."
+  }
+ },
+ "isledecomp/isle-portable": {
+  "put": "yes",
+  "title": "LEGO Island (isle-portable)",
+  "folder": "switch/isle/",
+  "needs": {
+   "game": "LEGO Island",
+   "platform": "PC",
+   "to": "switch/isle/LEGO/",
+   "how": "You need your own LEGO Island, version 1.1, English.\nCopy the LEGO folder from the disc or the installation to /switch/isle/, so that you have /switch/isle/LEGO/Scripts/ and /switch/isle/LEGO/data/."
+  }
+ },
+ "nxengine/nxengine-evo": {
+  "put": "yes",
+  "free": true,
+  "title": "Cave Story (NXEngine-evo)",
+  "about": "The freeware game Cave Story on a rewritten engine"
+ },
+ "AlisterT/openjazz": {
+  "put": "yes",
+  "title": "Jazz Jackrabbit (OpenJazz)",
+  "folder": "switch/OpenJazz/",
+  "needs": {
+   "game": "Jazz Jackrabbit",
+   "platform": "PC",
+   "to": "switch/OpenJazz/",
+   "how": "Copy the files of the original Jazz Jackrabbit (the full game, the shareware version or Holiday Hare) to /switch/OpenJazz/, next to the program."
+  }
+ },
+ "sergiou87/open-supaplex": {
+  "put": "yes",
+  "free": true,
+  "title": "Supaplex (OpenSupaplex)",
+  "why": "данные игры авторы раздают бесплатно, они в выпуске"
+ },
+ "sacredbanana/lab3d-sdl": {
+  "put": "yes",
+  "free": true,
+  "title": "Ken's Labyrinth",
+  "why": "автор раздаёт игру бесплатно, она в выпуске"
+ },
+ "taisei-project/taisei": {
+  "put": "yes",
+  "free": true,
+  "title": "Taisei Project",
+  "folder": "switch/taisei/",
+  "why": "свободная игра, данные — её же"
+ },
+ "TheXTech/TheXTech": {
+  "put": "yes",
+  "title": "TheXTech (Super Mario Bros. X)",
+  "about": "The engine of the fan game Super Mario Bros. X, rewritten in C++",
+  "needs": {
+   "game": "Super Mario Bros. X",
+   "platform": "PC",
+   "to": "TheXTech/",
+   "how": "The program needs a free package of game assets: they are on the page “Game assets packages” of the TheXTech wiki on GitHub.\nExtract the package to the folder /TheXTech/ in the root of the SD card (case matters), so that you have /TheXTech/battle/, /TheXTech/graphics/, /TheXTech/music/, /TheXTech/sound/, /TheXTech/worlds/ and /TheXTech/gameinfo.ini."
+  }
+ },
+ "SilverwireGames/ReChan": {
+  "put": "yes",
+  "title": "Jackie Chan Stuntmaster",
+  "needs": {
+   "game": "Jackie Chan Stuntmaster",
+   "platform": "PlayStation 1",
+   "to": "switch/rechan/discimage/",
+   "how": "Place an NTSC-U game image made from your own disc (.bin or .iso, any name) in /switch/rechan/discimage/. Keep only one image there.\nOn the first launch ReChan checks the version of the disc and extracts what it needs. After that the image can be deleted."
+  }
+ },
+ "previouslevelgames/recharged": {
+  "put": "yes",
+  "title": "Mario Strikers Charged",
+  "needs": {
+   "game": "Mario Strikers Charged",
+   "platform": "Wii",
+   "to": "switch/recharged/game/",
+   "how": "Copy the disc image of your own Mario Strikers Charged (.rvz, .wbfs or .iso) to /switch/recharged/game/: USA (R4QE01, revision 1), Europe (R4QP01, revision 1 or 2), Japan (R4QJ01) or Korea (R4QK01). A FAT32 card holds no file over 4 GB: use .rvz or .wbfs there."
+  }
+ },
+ "YoshiCrystal9/2ship2harkinian-Switch": {
+  "put": "yes",
+  "title": "The Legend of Zelda: Majora's Mask (2Ship)",
+  "platform": "Nintendo 64",
+  "needs": {
+   "game": "The Legend of Zelda: Majora's Mask",
+   "platform": "Nintendo 64",
+   "to": "switch/2Ship-Keiichi-Alfa-NX/",
+   "how": "Run one of the PC releases of 2 Ship 2 Harkinian with your own ROM: it makes the file mm.o2r.\nCopy mm.o2r to /switch/2Ship-Keiichi-Alfa-NX/, next to the program."
+  },
+  "about": "2 Ship 2 Harkinian: the port of Majora's Mask, for Switch"
+ },
+ "XProger/OpenLara": {
+  "put": "no",
+  "why": "в Homebrew App Store та же сборка вместе с демо-уровнем, а здесь одна программа"
+ },
+ "usineur/hode": {
+  "put": "no",
+  "why": "в Homebrew App Store та же версия вместе с демо, а здесь одна программа"
+ },
+ "switchports/xash3d-switch": {
+  "put": "no",
+  "why": "сборка 2019 года; автор сам отсылает к fgsfdsfgs/xash3d-fwgs"
+ },
+ "DrakonPL/JellyCar": {
+  "put": "no",
+  "why": "новее — Common-Leap/JellyCar-NX"
+ },
+ "psi29a/d2decomped": {
+  "put": "no",
+  "why": "автор пишет: на Switch ещё ни разу не запускали"
+ },
+ "supertuxkart/stk-code": {
+  "put": "no",
+  "why": "данные игры лежат в корне карты, мимо папки switch/"
+ },
+ "ppkantorski/taisei": {
+  "put": "no",
+  "why": "исходный taisei-project/taisei выпускает сборки для Switch сам"
+ },
+ "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless": {
+  "put": "yes",
+  "title": "Cyberworld Endless (Mega Man Battle Network 6)",
+  "kind": "fan",
+  "folder": "switch/cyberworld-endless/",
+  "needs": {
+   "game": "Mega Man Battle Network 6 (USA)",
+   "platform": "Game Boy Advance",
+   "to": "switch/cyberworld-endless/rom/",
+   "how": "Put your own ROM of Mega Man Battle Network 6 (USA, Gregar or Falzar) into /switch/cyberworld-endless/rom/: any file name works. The game also looks into /roms/gba/, /roms/ and /gba/.\nStart it over a game (hold R), so that it has enough memory."
+  }
+ },
+ "Decryptu/pokerecomp": {
+  "put": "yes",
+  "title": "Pokémon Gen 1 and 2 (pokerecomp)",
+  "kind": "reimplementation",
+  "needs": {
+   "game": "Pokémon Red, Blue, Yellow, Gold, Silver or Crystal",
+   "platform": "Game Boy Color",
+   "to": "switch/pokerecomp/",
+   "how": "Copy your own cartridge dumps to any folder of the SD card, for example /switch/pokerecomp/: the program asks which one to open."
+  }
+ },
+ "LucaSilva-r/Waddamburo-public": {
+  "put": "yes",
+  "title": "Waddamburo",
+  "free": true,
+  "kind": "native",
+  "why": "свободная ритм-игра со своим движком и оформлением; песни — свои"
+ },
+ "Yonokid/YataiDON": {
+  "put": "yes",
+  "title": "YataiDON",
+  "free": true,
+  "kind": "native",
+  "why": "свободный проигрыватель барабанных песен, оформление своё",
+  "platform": "PC"
+ },
+ "DogParty/iPodClickWheelRecomps": {
+  "put": "yes",
+  "title": "Mini Golf (iPod)",
+  "kind": "recompilation",
+  "folder": "switch/minigolf-switch/",
+  "needs": {
+   "game": "Mini Golf",
+   "platform": "iPod",
+   "to": "switch/minigolf/88888/",
+   "how": "Copy the folder 88888 of your own copy of the iPod game to /switch/minigolf/88888/.\nThe author has not tried this version on a real console."
+  }
+ },
+ "CrossCraft/CrossCraft": {
+  "put": "yes",
+  "title": "CrossCraft Classic",
+  "free": true,
+  "kind": "reimplementation",
+  "about": "Minecraft Classic 0.30 written from scratch: alone or on servers, compatible with ClassiCube",
+  "why": "написана с нуля, своё оформление"
+ },
+ "wlfn1116/OpenTyrian2000-Engaged": {
+  "put": "yes",
+  "title": "OpenTyrian 2000 Engaged",
+  "free": true,
+  "kind": "native",
+  "folder": "switch/opentyrian2000/",
+  "why": "данные Tyrian 2000 их авторы отдали бесплатно"
+ },
+ "Memorix101/space_invaders_project": {
+  "put": "yes",
+  "title": "Space Invaders (raylib)",
+  "free": true,
+  "kind": "fan"
+ },
+ "DakkJaniels/DevilutionX-MiddleEarthMod": {
+  "put": "yes",
+  "title": "Diablo: Middle Earth (DevilutionX)",
+  "folder": "switch/devilutionx-me/",
+  "needs": {
+   "game": "Diablo",
+   "platform": "PC",
+   "to": "switch/devilutionx-me/",
+   "how": "Copy DIABDAT.MPQ from your Diablo CD or installation, and the files of the Middle Earth mod, next to the program."
+  }
+ },
+ "hadryndev/7-seconds-to-do": {
+  "put": "yes",
+  "title": "7 Seconds To Do",
+  "free": true,
+  "kind": "native"
+ },
+ "MrPowerUp82/cosmic-vanguard": {
+  "put": "yes",
+  "title": "Cosmic Vanguard",
+  "free": true,
+  "kind": "native"
+ },
+ "sourmelee/ffseraph": {
+  "put": "yes",
+  "title": "Final Fantasy Dimensions (FFSeraph)",
+  "kind": "reimplementation",
+  "needs": {
+   "game": "Final Fantasy Dimensions",
+   "platform": "Android",
+   "to": "switch/FFSeraph/",
+   "how": "On a computer, open the FFSeraph launcher from the same release, prepare the data from your own Android copy of the game and choose “Export for device”. Copy the folder FFSeraph-data it makes to /switch/FFSeraph/."
+  }
+ },
+ "sergiou87/open-desktop-adventures": {
+  "put": "yes",
+  "title": "Indiana Jones and Star Wars: Yoda Stories (Desktop Adventures)",
+  "kind": "decompilation",
+  "needs": {
+   "game": "Indiana Jones and his Desktop Adventures or Star Wars: Yoda Stories",
+   "platform": "PC",
+   "to": "indydesk/",
+   "how": "Copy the files of your own original game: Indiana Jones and his Desktop Adventures to /indydesk/ in the root of the SD card, Star Wars: Yoda Stories to /yodesk/. English and Spanish editions work."
+  }
+ },
+ "jamesishandsome/switch-xiuxian": {
+  "put": "yes",
+  "title": "一念修仙 (Switch Xiuxian)",
+  "free": true,
+  "kind": "native"
+ },
+ "2000Slash/Snek": {
+  "put": "yes",
+  "title": "Snek",
+  "free": true,
+  "kind": "native"
+ },
+ "kitta88/neszapper": {
+  "put": "yes",
+  "title": "ZAPP-con",
+  "free": true,
+  "kind": "native",
+  "about": "Shooting gallery in the spirit of NES light gun games: aim with the motion of the Joy-Con"
+ },
+ "abysphalt/nx-openTyrian": {
+  "put": "no",
+  "why": "старая сборка OpenTyrian, есть новее"
+ },
+ "MartinEesmaa/hahcf-raylib": {
+  "put": "no",
+  "why": "начатая заготовка: играть ещё не во что"
+ },
+ "hyunwoo597-boop/AIstorage-": {
+  "put": "no",
+  "why": "эмулятор DOS под одну игру для взрослых, в выпусках свалка разных файлов"
+ },
+ "CommitteeOfZero/impacto": {
+  "put": "no",
+  "why": "движок для целого семейства новелл, а не порт одной игры"
+ },
+ "RedTopper/Super-Haxagon": {
+  "put": "yes",
+  "title": "Super Haxagon",
+  "free": true,
+  "kind": "fan",
+  "why": "свободная копия Super Hexagon со своей музыкой"
+ },
+ "MegaZeux/megazeux": {
+  "put": "no",
+  "why": "редактор и среда для чужих игр; есть в каталоге Homebrew App Store"
+ },
+ "OTPR26/Ocarina-ReTuned": {
+  "put": "no",
+  "why": "собирается на компьютере из своего ROM: готовой программы для Switch в выпуске нет"
+ },
+ "OpenLF2/OpenLF2": {
+  "put": "yes",
+  "title": "Little Fighter 2 (OpenLF2)",
+  "kind": "reimplementation",
+  "needs": {
+   "game": "Little Fighter 2 v2.0a",
+   "platform": "PC",
+   "to": "switch/openlf2/",
+   "how": "Little Fighter 2 is given away for free. Download its installer LF2_v2.0a.exe on the site lf2.net and copy it to /switch/openlf2/."
+  }
+ },
+ "usineur/Eldritch": {
+  "put": "yes",
+  "title": "Eldritch",
+  "kind": "native",
+  "about": "First-person action game inspired by roguelikes and H. P. Lovecraft",
+  "needs": {
+   "game": "Eldritch",
+   "platform": "PC",
+   "to": "switch/Eldritch/",
+   "how": "Copy all .cpk files of your Eldritch (the latest version, 406) to /switch/Eldritch/, next to the program."
+  }
+ },
+ "LittlePlanetCD/Sonic-CD-2011-SwitchEdition": {
+  "put": "yes",
+  "title": "Sonic CD (2011)",
+  "kind": "decompilation",
+  "needs": {
+   "game": "Sonic CD (2011)",
+   "platform": "PC",
+   "to": "switch/scd2011/"
+  }
+ },
+ "simontime/MazeNX": {
+  "put": "yes",
+  "title": "Scary Maze Game",
+  "free": true,
+  "kind": "fan",
+  "about": "The old maze game with a loud scare at the end"
+ },
+ "GuglioIsStupid/BFs-Superhero-Movie-FNFR": {
+  "put": "yes",
+  "title": "Friday Night Funkin': BF's Superhero Movie",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком",
+  "move": "switch/bfs-superhero-movie/"
+ },
+ "GuglioIsStupid/FNFR-Vs-Miku": {
+  "put": "yes",
+  "title": "Friday Night Funkin': Vs. Hatsune Miku",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком",
+  "about": "The mod Vs. Hatsune Miku for Friday Night Funkin' on Vanilla Engine"
+ },
+ "GuglioREAL/neo-fnfr": {
+  "put": "yes",
+  "title": "Friday Night Funkin': Neo",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком",
+  "move": "switch/neo-fnfr/"
+ },
+ "GuglioREAL/fnfr-ben-drowned-mic-of-time": {
+  "put": "yes",
+  "title": "Friday Night Funkin': Vs. Ben Drowned",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком"
+ },
+ "mayo78/vsdave-switch": {
+  "put": "yes",
+  "title": "Friday Night Funkin': Vs. Dave and Bambi",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком"
+ },
+ "claus296/Nermal-Nermal-Nermallin-fnfr": {
+  "put": "yes",
+  "title": "Friday Night Funkin': Vs. Nermal",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "переделка бесплатной Friday Night Funkin', раздаётся авторами целиком",
+  "move": "switch/nermal-fnfr/"
+ },
+ "Diflic/CaseohDaGame": {
+  "put": "no",
+  "why": "насмешка над живым человеком"
+ },
+ "fefoSheep/fefoSheep-Switch": {
+  "put": "no",
+  "why": "шутка, а не игра"
+ },
+ "rchristie95/MinkowskiKart": {
+  "put": "no",
+  "why": "данные игры лежат в корне карты, мимо папки switch/"
+ },
+ "theKlanc/Z5": {
+  "put": "no",
+  "why": "движок с показом, выпусков для Switch нет"
+ },
+ "0d3n3h547v/game-example": {
+  "put": "no",
+  "why": "учебный пример"
+ },
+ "auggeythecat/Notes--recompiled": {
+  "put": "no",
+  "why": "заметки, а не игра"
+ },
+ "suchmememanyskill/Notes": {
+  "put": "no",
+  "why": "заметки, а не игра"
+ },
+ "auggeythecat/uae4all2-Recompiled": {
+  "put": "no",
+  "why": "эмулятор"
+ },
+ "mamesj/pokemon-fulldex": {
+  "put": "no",
+  "why": "переехал в mamesj/fulldex, а там оболочка с эмуляторами"
+ },
+ "nicolvus/pokemon-fulldex": {
+  "put": "no",
+  "why": "оболочка с эмуляторами"
+ },
+ "uyjulian/ponscripter-fork": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "rsn8887/scummvm": {
+  "put": "no",
+  "why": "движок, а не игра; в каталоге fortheusers новее"
+ },
+ "SwitchGDX/Planet-Generator-SwitchGDX": {
+  "put": "no",
+  "why": "рисует планеты, это не игра"
+ },
+ "Cpasjuste/eduke32_old": {
+  "put": "no",
+  "why": "старая копия Cpasjuste/eduke32"
+ },
+ "mysterypaintwo/gradius-rebirth-recomp": {
+  "put": "no",
+  "why": "та же сборка на более старой 0.5.0, новее — sodasoba1/gradius-rebirth-recomp"
+ },
+ "onibakuu/dragons-crown-pro-nx": {
+  "put": "no",
+  "why": "пересборка DevCrashDay/dragons-crown-pro-nx без своих правок"
+ },
+ "theflippedbit/opentyrian-nx": {
+  "put": "no",
+  "why": "новее — bladeSk/opentyrian-nx"
+ },
+ "keeganatorr/Wolf4SDL-Switch": {
+  "put": "no",
+  "why": "новее — Thorhax/Wolf4SDL-NX-Modern"
+ },
+ "aagallag/kgdoom": {
+  "put": "no",
+  "why": "рядом нужен kgdoom.wad, отдельный файл выпуска; полный пакет есть в каталоге fortheusers"
+ },
+ "niceboat0/CLANNAD-remake-Switch": {
+  "put": "no",
+  "why": "данные на 4,8 ГБ надо самому собрать скриптами, автор на консоли не проверял"
+ },
+ "leleletus/Funkin-Rewritten": {
+  "put": "no",
+  "why": "1,5 ГБ на карте, после песен из модов падает; то же — htv04/funkin-rewritten"
+ },
+ "zqzhuhai-commits/Swag-Shooter2-Switch": {
+  "put": "no",
+  "why": "проверочная сборка, игра не идёт"
+ },
+ "usineur/bermuda": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "usineur/f2bgl": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "usineur/hota": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "usineur/rawgl": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "usineur/sdlpal": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "usineur/SDLPoP": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "fgsfdsfgs/eduke32": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "keeganatorr/openfodder-switch": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "Cpasjuste/REminiscence": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "Ch0wW/odamex": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "ZetaDesigns/SudokuNX": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "I-EAT-CHEEZE-YO/switch_sdl_pong": {
+  "put": "no",
+  "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
+ },
+ "ZenoArrows/The-Simpsons-Hit-and-Run": {
+  "put": "no",
+  "why": "собран из утёкших исходников самой игры"
+ },
+ "eradicatinglove/The-Simpsons-Hit-and-Run": {
+  "put": "no",
+  "why": "собран из утёкших исходников самой игры"
+ },
+ "miikearthur/The-Simpsons-Hit-and-Run": {
+  "put": "no",
+  "why": "собран из утёкших исходников самой игры"
+ },
+ "Thorhax/The-Simpsons-Hit-and-Run": {
+  "put": "no",
+  "why": "собран из утёкших исходников самой игры"
+ },
+ "Anakinxxsky05-dev/Prelude-Nro": {
+  "put": "no",
+  "why": "не игра"
+ },
+ "CostelaCNX/CNX": {
+  "put": "no",
+  "why": "сборка системы"
+ },
+ "Istador/odyssey-downgrade": {
+  "put": "no",
+  "why": "правит версию чужой игры"
+ },
+ "auggeythecat/odyssey-downgrade-updated": {
+  "put": "no",
+  "why": "правит версию чужой игры"
+ },
+ "MiaouMeowMiaou/j2me-for-switch": {
+  "put": "no",
+  "why": "эмулятор"
+ },
+ "TR4UNEXUS/Nexus-USB-HATS": {
+  "put": "no",
+  "why": "сборка системы"
+ },
+ "TooTallNate/switch-ascii-starwars": {
+  "put": "no",
+  "why": "ролик, а не игра"
+ },
+ "arthurwang2026/gt7-switch-sim-ddu": {
+  "put": "no",
+  "why": "приборы для игры на другой приставке"
+ },
+ "eqnx-emu/equinox-genesis-plus-gx": {
+  "put": "no",
+  "why": "эмулятор"
+ },
+ "lapht/faina": {
+  "put": "no",
+  "why": "не игра"
+ },
+ "ofdnith/pontepn-": {
+  "put": "no",
+  "why": "не игра"
+ },
+ "rsn8887/openbor": {
+  "put": "no",
+  "why": "движок, а не игра"
+ },
+ "zqzhuhai-commits/tvbox-switch": {
+  "put": "no",
+  "why": "проигрыватель видео"
+ },
+ "Craftyawesome/RingRacers-Switch": {
+  "put": "yes",
+  "title": "Dr. Robotnik's Ring Racers",
+  "free": true,
+  "kind": "fan",
+  "platform": "PC",
+  "why": "бесплатная любительская игра, раздаётся целиком"
+ },
+ "Cpasjuste/ManaPlus": {
+  "put": "yes",
+  "title": "The Mana World (ManaPlus)",
+  "free": true,
+  "kind": "native",
+  "platform": "PC",
+  "why": "свободная сетевая игра"
+ },
+ "Diflic/Oshawott-Plush-Game": {
+  "put": "yes",
+  "title": "Oshawott Plush: The Game",
+  "free": true,
+  "kind": "fan",
+  "why": "своя бесплатная игра автора"
+ },
+ "SwitchGDX/Mindustry-SwitchGDX": {
+  "put": "yes",
+  "title": "Mindustry",
+  "free": true,
+  "kind": "native",
+  "platform": "PC",
+  "why": "свободная игра (GPL), её авторы раздают её целиком"
+ },
+ "capsterx-switch/abuse": {
+  "put": "yes",
+  "title": "Abuse",
+  "free": true,
+  "kind": "native",
+  "platform": "PC",
+  "why": "игра отдана в общее пользование вместе с данными"
+ },
+ "soykhaler/LaDeuda": {
+  "put": "yes",
+  "title": "La Deuda",
+  "free": true,
+  "kind": "native",
+  "why": "своя игра автора, исходники открыты"
+ },
+ "M-Essa11/Bounce-NX": {
+  "put": "yes",
+  "title": "Bounce",
+  "free": true,
+  "kind": "reimplementation",
+  "platform": "Java",
+  "about": "The ball game from old Nokia phones: all 11 levels, new artwork",
+  "why": "игра шла в телефонах даром, код написан заново"
+ },
+ "capsterx-switch/BrogueCE": {
+  "put": "yes",
+  "title": "Brogue: Community Edition",
+  "free": true,
+  "kind": "native",
+  "platform": "PC",
+  "why": "свободная игра"
+ },
+ "SwitchGDX/Klooni1010-SwitchGDX": {
+  "put": "yes",
+  "title": "Klooni 1010!",
+  "free": true,
+  "kind": "native",
+  "why": "свободная игра"
+ },
+ "rsn8887/OpenTTD": {
+  "put": "yes",
+  "title": "OpenTTD",
+  "free": true,
+  "kind": "native",
+  "platform": "PC",
+  "why": "свободная игра со своими данными"
+ },
+ "TechMaster85/bouncy_brawl": {
+  "put": "yes",
+  "title": "Bouncy Brawl",
+  "free": true,
+  "kind": "native"
+ },
+ "leleletus/Funkin": {
+  "title": "Friday Night Funkin' (V-Slice, leleletus)",
+  "platform": "PC",
+  "free": true,
+  "put": "yes",
+  "why": "Friday Night Funkin' бесплатна"
+ },
+ "BernardoGiordano/2048": {
+  "put": "yes",
+  "title": "2048 (BernardoGiordano)",
+  "free": true,
+  "folder": "switch/BernardoGiordano-2048/",
+  "about": "The number puzzle 2048, one of the first games for homebrew on Switch"
+ },
+ "sakdaza/sm3dl-switch": {
+  "title": "Super Mario 3D Land (Thai)",
+  "needs": {
+   "game": "Super Mario 3D Land",
+   "platform": "Nintendo 3DS"
+  }
+ },
+ "dannyboyjaros/switchclassof09thereup": {
+  "put": "yes",
+  "title": "Class of '09: The Re-Up",
+  "needs": {
+   "game": "Class of '09: The Re-Up",
+   "platform": "PC",
+   "to": "switch/class09ru/assets/",
+   "how": "Copy the folder game of your own Class of '09: The Re-Up for PC to /switch/class09ru/assets/, so that you have /switch/class09ru/assets/game/."
+  },
+  "take": [
+   "*class09ru*"
+  ],
+  "why": "в последнем выпуске по ошибке лежит первая игра, берём прежний"
+ },
+ "capsterx-switch/iortcw": {
+  "put": "yes",
+  "title": "Return to Castle Wolfenstein (iortcw)",
+  "needs": {
+   "game": "Return to Castle Wolfenstein",
+   "platform": "PC",
+   "to": "switch/main/",
+   "how": "Copy pak0.pk3, sp_pak1.pk3, sp_pak2.pk3 and sp_pak3.pk3 from the folder Main of your Return to Castle Wolfenstein to /switch/main/, next to the files of the port. Only the single player game works."
+  }
+ },
+ "capsterx-switch/systemshock": {
+  "put": "yes",
+  "title": "System Shock (Shockolate)",
+  "needs": {
+   "game": "System Shock",
+   "platform": "PC",
+   "to": "switch/systemshock/res/data/",
+   "how": "Copy the data files of the CD version, or of System Shock: Enhanced Edition, to /switch/systemshock/res/data/. The floppy version does not work."
+  }
+ },
+ "capsterx-switch/Vanilla-Conquer": {
+  "put": "yes",
+  "title": "Command & Conquer: Tiberian Dawn and Red Alert (Vanilla Conquer)",
+  "needs": {
+   "game": "Command & Conquer: Tiberian Dawn or Red Alert",
+   "platform": "PC",
+   "to": "switch/cnc/",
+   "how": "Both games were released by their publisher for free.\nTiberian Dawn (the Gold CD release): copy the files of the disc to /switch/cnc/.\nRed Alert (with the 3.03 patch): copy the files of the discs to /switch/redalert/CD1/ and /switch/redalert/CD2/."
+  }
+ },
+ "dguenther/alephone-switch": {
+  "put": "yes",
+  "title": "Marathon (Aleph One)",
+  "needs": {
+   "game": "Marathon, Marathon 2 or Marathon Infinity",
+   "platform": "PC",
+   "to": "switch/alephone/",
+   "how": "The Marathon games are given away for free: download one on the page alephone.lhowon.org/scenarios.html and unpack it to /switch/alephone/."
+  }
+ },
+ "kgsws/eduke32": {
+  "put": "yes",
+  "title": "Shadow Warrior (VoidSW)",
+  "needs": {
+   "game": "Shadow Warrior",
+   "platform": "PC",
+   "to": "switch/voidsw/",
+   "how": "Copy SW.GRP of your Shadow Warrior (1997) to /switch/voidsw/, next to the program."
+  },
+  "about": "VoidSW: Shadow Warrior on the engine of EDuke32"
+ },
+ "rohit-n/dominatrix": {
+  "put": "yes",
+  "title": "SiN (Dominatrix)",
+  "needs": {
+   "game": "SiN",
+   "platform": "PC",
+   "to": "switch/sin/base/",
+   "how": "Copy the files of the folder base of your SiN to /switch/sin/base/, keep the files of the port that are already there. The expansion Wages of SiN does not work."
+  }
+ },
+ "Parm-1/ghostship-deko3d": {
+  "put": "yes",
+  "title": "Super Mario 64 (Ghostship, deko3d)",
+  "needs": {
+   "game": "Super Mario 64 (USA or Japan)",
+   "platform": "Nintendo 64",
+   "to": "switch/ghostship-deko3d/",
+   "how": "On a computer, run Ghostship 3.0.0 with your own ROM of Super Mario 64: it makes the file sm64.o2r. Copy sm64.o2r to /switch/ghostship-deko3d/, next to the program.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch": {
+  "put": "yes",
+  "title": "Rise of the Tomb Raider",
+  "needs": {
+   "game": "Rise of the Tomb Raider (Chinese edition, title update 4)",
+   "platform": "Xbox 360",
+   "to": "switch/rottr-switch/game/",
+   "how": "An early try: 2 or 3 frames per second.\nUnpack your own Xbox 360 copy: the game with default.xex to /switch/rottr-switch/game/, the title update to /switch/rottr-switch/update/. Copy rottr-switch.toml from the page of the project next to the program."
+  },
+  "folder": "switch/rottr-switch/",
+  "state": "unfinished",
+  "about": "Research in progress: the Xbox 360 version gets from the main menu to the prologue; in Chinese"
+ },
+ "zqzhuhai-commits/Warcraft3-switch": {
+  "put": "yes",
+  "title": "Warcraft III (OpenRealm)",
+  "needs": {
+   "game": "Warcraft III: Reign of Chaos or The Frozen Throne",
+   "platform": "PC",
+   "to": "switch/warcraft3/data/",
+   "how": "Copy War3.mpq and War3Local.mpq, and for The Frozen Throne also War3x.mpq and War3xLocal.mpq, from your Warcraft III to /switch/warcraft3/data/. The folder Maps may go there too. Warcraft III: Reforged does not work.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "kind": "reimplementation"
+ },
+ "usineur/residualvm": {
+  "put": "yes",
+  "title": "Grim Fandango and Escape from Monkey Island (ResidualVM)",
+  "needs": {
+   "game": "Grim Fandango, Escape from Monkey Island or Myst III: Exile",
+   "platform": "PC",
+   "to": "switch/residualvm/",
+   "how": "Grim Fandango: copy all .LAB files of both discs and the update gfupd101.exe to one folder, for example /switch/residualvm/grim/.\nEscape from Monkey Island: all .m4b files, the folders Textures and Movies of both discs and the update for your language to another folder.\nThen choose Add Game in the program and point it to the folder."
+  }
+ },
+ "cyberpunkych/hp1-nx": {
+  "put": "yes",
+  "title": "Harry Potter and the Philosopher's Stone (Flipendo)",
+  "needs": {
+   "game": "Harry Potter and the Philosopher's Stone (2001)",
+   "platform": "PC",
+   "to": "switch/flipendo-nx/games/HP/",
+   "how": "Copy the install folder of your own PC copy to /switch/flipendo-nx/games/HP/, so that you have there the folders System (HP.exe and the .u, .ini and .int files), Maps, Textures, Sounds and Music."
+  }
+ },
+ "DanimanX/GunyaDrive": {
+  "put": "yes",
+  "title": "Blast Wind (GunyaDrive)",
+  "needs": {
+   "game": "Blast Wind (Japan, T-1810G)",
+   "platform": "Sega Saturn",
+   "to": "switch/GunyaDrive/disc/",
+   "how": "Copy the .cue and .bin files made from your own Blast Wind disc to /switch/GunyaDrive/disc/. The English translation works too.\nA dump of the Saturn BIOS, saturn_bios.bin, may go to /switch/GunyaDrive/bios/, the game runs without it.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled": {
+  "put": "yes",
+  "title": "Yu-Gi-Oh! Forbidden Memories (YFM Re-Decomp)",
+  "needs": {
+   "game": "Yu-Gi-Oh! Forbidden Memories (USA)",
+   "platform": "PlayStation 1",
+   "to": "switch/yfm-redecomp/game/",
+   "how": "Copy the .bin made from your own USA disc (SLUS-01411) to /switch/yfm-redecomp/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "fm360/sonic3air": {
+  "put": "yes",
+  "title": "Sonic 3 A.I.R.",
+  "needs": {
+   "game": "Sonic 3 & Knuckles",
+   "platform": "Sega Genesis",
+   "to": "switch/sonic3air/",
+   "how": "Copy your own ROM of Sonic 3 & Knuckles, named Sonic_Knuckles_wSonic3.bin, to /switch/sonic3air/, next to the program."
+  },
+  "kind": "fan"
+ },
+ "Leerp-debug/Sonic3AIR-Switch-Modern": {
+  "put": "yes",
+  "title": "Sonic 3 A.I.R. (Modern)",
+  "needs": {
+   "game": "Sonic 3 & Knuckles",
+   "platform": "Sega Genesis",
+   "to": "switch/sonic3air/",
+   "how": "Copy your own ROM of Sonic 3 & Knuckles, named Sonic_Knuckles_wSonic3.bin, to /switch/sonic3air/, next to the program."
+  },
+  "kind": "fan"
+ },
+ "ultra-azu/sonic3air": {
+  "put": "yes",
+  "title": "Sonic 3 A.I.R. (2022)",
+  "needs": {
+   "game": "Sonic 3 & Knuckles",
+   "platform": "Sega Genesis",
+   "to": "switch/Sonic3AIR-2022/",
+   "how": "Copy your own ROM of Sonic 3 & Knuckles, named Sonic_Knuckles_wSonic3.bin, to /switch/Sonic3AIR-2022/, next to the program."
+  },
+  "kind": "fan",
+  "folder": "switch/Sonic3AIR-2022/"
+ },
+ "DCRSDK/S3K-DCRSDK-Edition": {
+  "put": "yes",
+  "title": "Sonic 3 & Knuckles (DCRSDK Edition)",
+  "needs": {
+   "game": "Sonic 3 & Knuckles",
+   "platform": "Sega Genesis",
+   "to": "switch/s3k-c-dcrsdk/",
+   "how": "Copy your own ROM of Sonic 3 & Knuckles (USA or World, 4 MB, any file name) to /switch/s3k-c-dcrsdk/, next to the program. Sonic & Knuckles and Sonic 3 as two files work too; Sonic 3 alone does not.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "folder": "switch/s3k-c-dcrsdk/",
+  "kind": "decompilation"
+ },
+ "MatyMeatBoy/ReKHCoM": {
+  "put": "yes",
+  "title": "Kingdom Hearts: Chain of Memories (ReKHCoM)",
+  "needs": {
+   "game": "Kingdom Hearts: Chain of Memories",
+   "platform": "Game Boy Advance",
+   "to": "switch/ReKHCoM/",
+   "how": "Copy your own cartridge dump (Europe, USA or Japan, any name ending in .gba) to /switch/ReKHCoM/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "sodasoba1/gradius-rebirth-recomp": {
+  "title": "Gradius ReBirth",
+  "needs": {
+   "game": "Gradius ReBirth (USA, WiiWare)",
+   "platform": "Wii"
+  }
+ },
+ "sodasoba1/contra-rebirth-recomp-switch": {
+  "title": "Contra ReBirth",
+  "needs": {
+   "game": "Contra ReBirth (USA, WiiWare)",
+   "platform": "Wii"
+  }
+ },
+ "ZallaxDev/new-pokepinball": {
+  "put": "yes",
+  "title": "Pokémon Pinball: Ruby & Sapphire (New Poké Pinball)",
+  "needs": {
+   "game": "Pokémon Pinball: Ruby & Sapphire",
+   "platform": "Game Boy Advance",
+   "to": "roms/",
+   "how": "Copy your own ROM to the SD card, to /roms/ for example: the game finds it on its first start and does not ask again.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "fgsfdsfgs/ArxLibertatis": {
+  "put": "yes",
+  "title": "Arx Fatalis (Arx Libertatis)",
+  "needs": {
+   "game": "Arx Fatalis",
+   "platform": "PC",
+   "to": "switch/arx/data/",
+   "how": "Copy from your Arx Fatalis to /switch/arx/data/: the folders graph and misc and the files data.pak, data2.pak, sfx.pak, speech.pak and loc.pak. The demo should work too.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "usineur/rvm_soniccd": {
+  "put": "yes",
+  "title": "Sonic CD (RVM)",
+  "needs": {
+   "game": "Sonic CD Classic",
+   "platform": "Android",
+   "to": "switch/soniccd/",
+   "how": "iPhone version 3.0.6: copy Data.rsdk and all .mp4 files from the .ipa to /switch/soniccd/.\nAndroid version 2.0.0: rename patch.49.com.sega.soniccd.classic.obb to Data.rsdk, unpack main.11.com.sega.soniccd.classic.obb (it is a zip archive), and copy Data.rsdk and the .mp4 files to /switch/soniccd/."
+  },
+  "folder": "switch/soniccd/",
+  "kind": "decompilation"
+ },
+ "YottaImoto/TDU2-NX": {
+  "needs": {
+   "game": "Test Drive Unlimited 2",
+   "platform": "Xbox 360",
+   "to": "switch/tdu2-nx/game_root/"
+  }
+ },
+ "MinecraftMyGamr/GDLoader-NX-Public": {
+  "put": "yes",
+  "title": "Geometry Dash (GDLoader)",
+  "author": "MinecraftMyGamr",
+  "needs": {
+   "game": "Geometry Dash 2.2091",
+   "platform": "Android",
+   "to": "switch/gdash/",
+   "how": "Open the APK of your own Geometry Dash 2.2091 for Android as a zip archive and copy lib/arm64-v8a/libcocos2dcpp.so and lib/arm64-v8a/libfmod.so to /switch/gdash/. Copy the whole APK there too, under any name ending in .apk.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "folder": "switch/gdash/",
+  "kind": "native"
+ },
+ "dtnprt/openbiing": {
+  "put": "yes",
+  "title": "Biing! (openbiing)",
+  "needs": {
+   "game": "Biing! (German disk version 1.4 or the GOG edition)",
+   "platform": "PC",
+   "to": "switch/biing/game/",
+   "how": "On a computer, prepare your own copy of Biing! with the program of this port for Windows or Linux, or with tools/setup_game.py: you get a folder with BIPRO.EXE and DATA. Copy its contents to /switch/biing/game/.\nThe author has not started the Switch version on a real console."
+  },
+  "kind": "decompilation"
+ },
+ "jackazz86/unreal_nx-fw21": {
+  "put": "yes",
+  "title": "Unreal (firmware 21 and later)",
+  "needs": {
+   "game": "Unreal or Unreal Gold with the OldUnreal 227j patch",
+   "platform": "PC",
+   "to": "switch/unreal/",
+   "how": "Install the free OldUnreal 227j patch over your own Unreal or Unreal Gold on a computer. Copy the contents of the game folder to /switch/unreal/ and do not replace the files of the port that are already there."
+  },
+  "folder": "switch/unreal/",
+  "kind": "native"
+ },
+ "fgsfdsfgs/xash3d-fwgs": {
+  "put": "yes",
+  "title": "Half-Life (Xash3D FWGS)",
+  "needs": {
+   "game": "Half-Life",
+   "platform": "PC",
+   "to": "switch/xash3d/valve/",
+   "how": "Copy the folder valve of your Half-Life (the Steam version) to /switch/xash3d/ and do not replace anything if asked.\nFor Blue Shift copy the folder bshift, for Opposing Force gearbox, for Counter-Strike cstrike."
+  },
+  "folder": "switch/xash3d/",
+  "kind": "reimplementation",
+  "why": "библиотеки собраны из открытого кода, файлы игры — свои"
+ },
+ "antoinebou12/sm64coopdx-switch-N3DS": {
+  "put": "yes",
+  "title": "SM64CoopDX (antoinebou12)",
+  "needs": {
+   "game": "Super Mario 64 (USA)",
+   "platform": "Nintendo 64",
+   "to": "switch/sm64coopdx/",
+   "how": "Copy your own ROM of Super Mario 64 (USA, .z64) to /switch/sm64coopdx/ under the name baserom.us.z64.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "kind": "decompilation"
+ },
+ "capsterx-switch/exult": {
+  "put": "yes",
+  "title": "Ultima VII (Exult)",
+  "needs": {
+   "game": "Ultima VII: The Black Gate or Serpent Isle",
+   "platform": "PC",
+   "to": "switch/exult/game/",
+   "how": "Copy the folder static of your own Ultima VII to the SD card: of The Black Gate to /switch/exult/game/blackgate/, of Serpent Isle to /switch/exult/game/serpentisle/."
+  },
+  "kind": "reimplementation"
+ },
+ "fgsfdsfgs/Doom64EX": {
+  "put": "yes",
+  "title": "Doom 64 (Doom64EX)",
+  "needs": {
+   "game": "Doom 64",
+   "platform": "Nintendo 64",
+   "to": "switch/doom64ex/",
+   "how": "On a computer, download the same release and start wadgen/WadGen.exe with your own ROM of Doom 64: it makes DOOM64.WAD and DOOMSND.SF2. Copy both to /switch/doom64ex/."
+  },
+  "kind": "reimplementation",
+  "why": "мимо папки switch/ лежит только программа для ПК"
+ },
+ "souldbminerr/0ad-switch": {
+  "put": "yes",
+  "title": "0 A.D.",
+  "needs": {
+   "game": "0 A.D.",
+   "platform": "PC",
+   "to": "switch/0ad-switch/",
+   "how": "0 A.D. is free, but the release holds only the program. Take the data (the folder binaries/data with public.zip and mod.zip) from the free version 28 for PC, play0ad.com, and copy it to the SD card. The author does not name the exact folder."
+  }
+ },
+ "NaGaa95/freespace2_nx": {
+  "put": "yes",
+  "title": "FreeSpace 2",
+  "needs": {
+   "game": "FreeSpace 2",
+   "platform": "PC",
+   "to": "switch/freespace2/",
+   "how": "Copy all data files of your FreeSpace 2 (the .vp files and the rest) to /switch/freespace2/, next to the program."
+  }
+ },
+ "etonedemid/mirrorsedge-nx": {
+  "put": "yes",
+  "title": "Mirror's Edge",
+  "needs": {
+   "game": "Mirror's Edge",
+   "platform": "Xbox 360",
+   "to": "switch/mirrorsedge-nx/game_root/",
+   "how": "Copy the files of your own Mirror's Edge for Xbox 360 to /switch/mirrorsedge-nx/game_root/. The first start takes longer than the rest.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Thorhax/Cannonball-NX-Modern": {
+  "put": "yes",
+  "title": "OutRun (Cannonball)",
+  "needs": {
+   "game": "OutRun (revision B)",
+   "platform": "Arcade",
+   "to": "switch/Cannonball_Switch/roms/",
+   "how": "Copy the files of your own OutRun ROM set, revision B, to /switch/Cannonball_Switch/roms/."
+  }
+ },
+ "delsonazevedo/Zelda-LA-DX-HD-Updated": {
+  "put": "yes",
+  "title": "The Legend of Zelda: Link's Awakening DX HD",
+  "needs": {
+   "game": "Link's Awakening DX HD 1.0.0",
+   "platform": "PC",
+   "to": "switch/zelda-ladxhd/",
+   "how": "The release holds no game files. They are made on a computer: the patcher from the page of the PC version of this project turns the files of Link's Awakening DX HD 1.0.0 into those of version 1.7.3. Copy the folders Content and Data to /switch/zelda-ladxhd/, next to the program."
+  }
+ },
+ "rashevskyv/atomic-bomberman": {
+  "put": "yes",
+  "title": "Atomic Bomberman",
+  "free": true,
+  "about": "Atomic Bomberman rebuilt, with its own free pictures and sounds. To play with the original ones, copy the files of your own copy for PC to /switch/atomic-bomberman/game/."
+ },
+ "djmuted/ClawSwitch": {
+  "put": "no",
+  "why": "в выпуске лежит CLAW.REZ, то есть сама игра; без неё есть ReClaw"
+ },
+ "gerisson1996/COLD-FEAR-NX-PORT": {
+  "put": "yes",
+  "title": "Cold Fear",
+  "needs": {
+   "game": "Cold Fear (NTSC-U)",
+   "platform": "Xbox",
+   "to": "switch/coldfear/game/",
+   "how": "Copy the files of your own Cold Fear disc for Xbox (NTSC-U) to /switch/coldfear/game/, or put the disc image (.iso) there.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "gerisson1996/MADAGASCAR-NX-PORT": {
+  "put": "yes",
+  "title": "Madagascar",
+  "needs": {
+   "game": "Madagascar",
+   "platform": "Xbox",
+   "to": "switch/madagascar/game/",
+   "how": "Copy the files of your own Madagascar disc for Xbox (default.xbe and the folders) to /switch/madagascar/game/, or put the disc image (.iso) there.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "souldbminerr/DKC3Recomp-NX": {
+  "put": "yes",
+  "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "needs": {
+   "game": "Donkey Kong Country 3 (USA)",
+   "platform": "Super Nintendo",
+   "to": "switch/dkc3/",
+   "how": "Copy your own ROM of Donkey Kong Country 3 (USA, no header) to /switch/dkc3/ under the name rom.sfc."
+  }
+ },
+ "souldbminerr/DKC2Recomp-NX": {
+  "put": "yes",
+  "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "needs": {
+   "game": "Donkey Kong Country 2 (USA, v1.0)",
+   "platform": "Super Nintendo",
+   "to": "switch/dkc2/",
+   "how": "Copy your own ROM of Donkey Kong Country 2 (USA, v1.0) to /switch/dkc2/ under the name rom.sfc."
+  }
+ },
+ "1weell/DKC2Recomp-Switch": {
+  "put": "yes",
+  "title": "Donkey Kong Country 2 (1weell)",
+  "needs": {
+   "game": "Donkey Kong Country 2 (USA, v1.0)",
+   "platform": "Super Nintendo",
+   "to": "switch/DKC2Recomp/",
+   "how": "Copy your own ROM of Donkey Kong Country 2 (USA, v1.0) to /switch/DKC2Recomp/ under the name DKC2-USA-v1.0.sfc."
+  }
+ },
+ "MaximLopez/HeartOfDarkness-SDL": {
+  "put": "yes",
+  "title": "Heart of Darkness",
+  "needs": {
+   "game": "Heart of Darkness",
+   "platform": "PC",
+   "to": "switch/HeartOfDarkness_SDL/",
+   "how": "Copy from your Heart of Darkness for Windows, or from its demo, to /switch/HeartOfDarkness_SDL/: hod.paf, setup.dat and all files whose names end in _hod.lvl, _hod.sss and _hod.mst."
+  }
+ },
+ "ihhub/fheroes2": {
+  "put": "yes",
+  "title": "Heroes of Might and Magic II (fheroes2)",
+  "needs": {
+   "game": "Heroes of Might and Magic II",
+   "platform": "PC",
+   "to": "switch/fheroes2/",
+   "how": "Copy the folders ANIM, DATA, MAPS and MUSIC of your Heroes of Might and Magic II to /switch/fheroes2/. DATA and MAPS of the free demo are enough to try the game."
+  }
+ },
+ "deathkiller/jazz2": {
+  "put": "yes",
+  "title": "Jazz Jackrabbit 2 (Jazz² Resurrection)",
+  "needs": {
+   "game": "Jazz Jackrabbit 2",
+   "platform": "PC",
+   "to": "Games/Jazz2/Source/",
+   "how": "Copy all files of your own Jazz Jackrabbit 2 to /Games/Jazz2/Source/ on the SD card. The first start takes longer than the rest.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "NaGaa95/openmohaa_nx": {
+  "put": "yes",
+  "title": "Medal of Honor: Allied Assault (OpenMoHAA)",
+  "needs": {
+   "game": "Medal of Honor: Allied Assault",
+   "platform": "PC",
+   "to": "switch/openmohaa/",
+   "how": "Copy the folder main of your own Medal of Honor: Allied Assault to /switch/openmohaa/, next to the program. For Spearhead copy the folder mainta too, for Breakthrough maintt."
+  }
+ },
+ "nicholemattera/Chocolate-Doom-NX": {
+  "put": "yes",
+  "title": "Doom (Chocolate Doom)",
+  "free": true,
+  "about": "Doom with its free first episode inside. For the whole game copy doom.wad or doom2.wad of your own copy to /switch/ChocolateDoomNX/, next to the program."
+ },
+ "pierphtml/ykw-port-builds": {
+  "put": "yes",
+  "title": "Yo-kai Watch Blasters",
+  "needs": {
+   "game": "Yo-kai Watch Blasters",
+   "platform": "Nintendo 3DS",
+   "to": "switch/ykw/",
+   "how": "The release holds only the program: the files of the game come from your own cartridge. The author does not say which ones."
+  }
+ },
+ "slicey64/rehatched-nx": {
+  "put": "yes",
+  "title": "Angry Birds Trilogy",
+  "needs": {
+   "game": "Angry Birds Trilogy",
+   "platform": "Xbox 360",
+   "to": "switch/rehatched-nx/game_root/",
+   "how": "Unpack your own Xbox 360 disc and copy its files to /switch/rehatched-nx/game_root/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Bonanno1234/Dynomite-NX": {
+  "put": "yes",
+  "title": "Dynomite! Deluxe",
+  "needs": {
+   "game": "Dynomite! Deluxe",
+   "platform": "PC",
+   "to": "switch/dynomite/data/",
+   "how": "On a computer, run tools/pack_assets.py of this project on your own Dynomite! Deluxe (it needs Python): you get the folder data with sprites.pak. Copy its contents to /switch/dynomite/data/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "skeammer/jsrf-nx": {
+  "put": "yes",
+  "title": "Jet Set Radio Future",
+  "needs": {
+   "game": "Jet Set Radio Future (USA)",
+   "platform": "Xbox",
+   "to": "switch/jsrf/",
+   "how": "Copy the disc image of your own Jet Set Radio Future (Xbox, USA, .iso) to /switch/jsrf/: the first start unpacks it and needs about 2.5 GB more. The unpacked files in the folder game work too.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Thorhax/sega-vr-disasm": {
+  "put": "yes",
+  "title": "Virtua Racing Deluxe",
+  "needs": {
+   "game": "Virtua Racing Deluxe",
+   "platform": "Sega 32X",
+   "to": "switch/virtuaracing32x/",
+   "how": "Copy your own ROM of Virtua Racing Deluxe to /switch/virtuaracing32x/ under the name rom.bin."
+  }
+ },
+ "HDErick/OpenBLOPS-NX": {
+  "put": "yes",
+  "title": "Call of Duty: Black Ops",
+  "needs": {
+   "game": "Call of Duty: Black Ops",
+   "platform": "PC",
+   "to": "switch/OpenBLOPS-NX/",
+   "how": "Open hderick.github.io/OpenBLOPS-NX in the browser of a computer and point the page to your own PC copy of the game: it makes a zip with the files for the Switch. Unpack it to the root of the SD card, so that everything lies in /switch/OpenBLOPS-NX/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "JohnUzoka/TriAevum-Switch": {
+  "needs": {
+   "game": "The Legend of Zelda: Ocarina of Time 3D",
+   "platform": "Nintendo 3DS",
+   "to": "switch/oot3dre/",
+   "how": "Copy the decrypted dump of your own Ocarina of Time 3D cartridge (.3ds or .cci; USA revision 1 or Europe) to /switch/oot3dre/. The first start turns it into the files of the game, about a minute.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "GustavoHenriqueRocha/TriAevum-Switch": {
+  "needs": {
+   "game": "The Legend of Zelda: Ocarina of Time 3D",
+   "platform": "Nintendo 3DS",
+   "to": "switch/oot3dre/",
+   "how": "Copy the decrypted dump of your own Ocarina of Time 3D cartridge (.3ds or .cci; USA revision 1 or Europe) to /switch/oot3dre/. The first start turns it into the files of the game, about a minute.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Mas-Deabes/ClawSwitch": {
+  "put": "no",
+  "why": "в выпуске лежит CLAW.REZ, то есть сама игра; без неё есть ReClaw"
+ },
+ "Puyodead1/bejeweled-deluxe-nx": {
+  "put": "no",
+  "why": "картинки, звуки и музыка самой игры зашиты в программу"
+ },
+ "BanhMi93P/megabonk-nx": {
+  "put": "no",
+  "why": "просит файлы самодельной сборки для Android, внутри которой вся игра: из своей копии их не взять"
+ },
+ "Solari0225/OpenNFS-HighStakes-Switch": {
+  "put": "no",
+  "why": "набор для сборки NSP на компьютере, одной программы мало"
+ },
+ "Thorhax/OpenOMF-NX-Modern": {
+  "put": "yes",
+  "title": "One Must Fall 2097 (OpenOMF)",
+  "free": true,
+  "kind": "reimplementation",
+  "platform": "PC",
+  "why": "One Must Fall 2097 её авторы раздают бесплатно с 1999 года"
+ },
+ "gerisson1996/SILENT-HILL-HD-COLLECTION-NX": {
+  "put": "yes",
+  "title": "Silent Hill 3 (HD Collection)",
+  "needs": {
+   "game": "Silent Hill HD Collection",
+   "platform": "Xbox 360",
+   "to": "switch/sh3-nx/game_root/",
+   "how": "From your own Silent Hill HD Collection disc for Xbox 360 copy sh3_360.xex and the folder sh3_360 to /switch/sh3-nx/game_root/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "gerisson1996/SHH-NX-PORT": {
+  "put": "yes",
+  "title": "Silent Hill: Homecoming",
+  "needs": {
+   "game": "Silent Hill: Homecoming",
+   "platform": "Xbox 360",
+   "to": "switch/shh-nx/game_root/",
+   "how": "Copy the files of your own Silent Hill: Homecoming disc for Xbox 360 (default.xex and everything beside it) to /switch/shh-nx/game_root/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Yang12334/boku3-nx": {
+  "put": "yes",
+  "title": "Boku no Natsuyasumi 3",
+  "needs": {
+   "game": "Boku no Natsuyasumi 3",
+   "platform": "PlayStation 3",
+   "to": "switch/boku3-nx/",
+   "how": "From your own PlayStation 3 disc copy the folder PS3_GAME/USRDIR to /switch/boku3-nx/USRDIR/. Decrypt EBOOT.BIN on a computer (RPCS3 can do it) and put the result there as /switch/boku3-nx/EBOOT.ELF.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "aniikiki/ng2recomp-nx": {
+  "put": "yes",
+  "title": "Ninja Gaiden II (NG2 Recompiled)",
+  "needs": {
+   "game": "Ninja Gaiden II",
+   "platform": "Xbox 360",
+   "to": "switch/ng2-runtime/disc/",
+   "how": "Copy the files of your own Ninja Gaiden II disc for Xbox 360 (the World version) to /switch/ng2-runtime/disc/ and put default.xexp of title update 3 there, next to default.xex.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "6eone6/phigros_nx_cn": {
+  "put": "yes",
+  "title": "Phigros (Chinese version)",
+  "needs": {
+   "game": "Phigros 4.0.0 (Chinese version)",
+   "platform": "Android",
+   "to": "switch/phigros/",
+   "how": "From your own Phigros 4.0.0 for Android (the Chinese version) copy libmain.so, libunity.so, libil2cpp.so and libnativeaudioe7.so to /switch/phigros/, and the folder assets there too.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "headfirstforhaloss/Bully360Recomp": {
+  "put": "yes",
+  "title": "Bully: Scholarship Edition",
+  "needs": {
+   "game": "Bully: Scholarship Edition",
+   "platform": "Xbox 360",
+   "to": "switch/Bully360Recomp/game_root/",
+   "how": "Copy the files of your own Bully: Scholarship Edition disc for Xbox 360 (default.xex and everything beside it) to /switch/Bully360Recomp/game_root/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "ipungsx/condemned2BSx360-Port-Switch": {
+  "put": "yes",
+  "title": "Condemned 2: Bloodshot",
+  "needs": {
+   "game": "Condemned 2: Bloodshot",
+   "platform": "Xbox 360",
+   "to": "switch/condemned2-nx/game/",
+   "how": "Copy the files of your own Condemned 2: Bloodshot disc for Xbox 360 (default.xex and everything beside it) to /switch/condemned2-nx/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "ipungsx/condemnedCOx360-Port-Switch": {
+  "put": "yes",
+  "title": "Condemned: Criminal Origins",
+  "needs": {
+   "game": "Condemned: Criminal Origins",
+   "platform": "Xbox 360",
+   "to": "switch/condemned-nx/game/",
+   "how": "Copy the files of your own Condemned: Criminal Origins disc for Xbox 360 (default.xex and everything beside it) to /switch/condemned-nx/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "ipungsx/fear2X360-Port-Switch": {
+  "put": "yes",
+  "title": "F.E.A.R. 2: Project Origin",
+  "needs": {
+   "game": "F.E.A.R. 2: Project Origin",
+   "platform": "Xbox 360",
+   "to": "switch/fear2-nx/game/",
+   "how": "Copy the files of your own F.E.A.R. 2 disc for Xbox 360 (default.xex and everything beside it) to /switch/fear2-nx/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "ipungsx/tenchuZx360-Port-Switch": {
+  "put": "yes",
+  "title": "Tenchu Z",
+  "needs": {
+   "game": "Tenchu Z",
+   "platform": "Xbox 360",
+   "to": "switch/tenchu-nx/game/",
+   "how": "Copy the files of your own Tenchu Z disc for Xbox 360 (default.xex and everything beside it) to /switch/tenchu-nx/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "ipungsx/wolfensteinX360-Port-Switch": {
+  "put": "yes",
+  "title": "Wolfenstein (2009)",
+  "needs": {
+   "game": "Wolfenstein",
+   "platform": "Xbox 360",
+   "to": "switch/wolfenstein/game/",
+   "how": "Copy the files of your own Wolfenstein disc for Xbox 360 (default.xex and everything beside it) to /switch/wolfenstein/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "maafeu/MPayne-nx": {
+  "put": "yes",
+  "title": "Max Payne",
+  "needs": {
+   "game": "Max Payne (USA)",
+   "platform": "Xbox",
+   "to": "switch/MPayne-nx/game/",
+   "how": "Copy the files of your own Max Payne disc for Xbox (USA) to /switch/MPayne-nx/game/, or put the disc image (.iso) there.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "maafeu/MPayne2-nx": {
+  "put": "yes",
+  "title": "Max Payne 2: The Fall of Max Payne",
+  "needs": {
+   "game": "Max Payne 2 (USA)",
+   "platform": "Xbox",
+   "to": "switch/MPayne2-nx/",
+   "how": "Open maafeu.github.io/MPayne2-nx in the browser of a computer: from your own Max Payne 2 disc for Xbox (USA) it makes the folder for the SD card. Copy it to /switch/MPayne2-nx/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "plv890/dsouls-nx": {
+  "put": "yes",
+  "title": "Demon's Souls (DSouls NX)",
+  "needs": {
+   "game": "Demon's Souls (Europe, BLES00932)",
+   "platform": "PlayStation 3",
+   "to": "switch/des-nx/game/",
+   "how": "On a computer, prepare the files of your own European Demon's Souls disc with the script of this project: INSTALL.md tells how. Copy the folder PS3_GAME, with EBOOT.elf in it, to /switch/des-nx/game/. About 10 GB.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "KostinKD/ds2scholar-nx": {
+  "put": "yes",
+  "title": "Dark Souls II: Scholar of the First Sin (ds2scholar-nx)",
+  "needs": {
+   "game": "Dark Souls II: Scholar of the First Sin",
+   "platform": "Xbox 360",
+   "to": "switch/ds2scholar-nx/game_root/",
+   "how": "You need your own Games on Demand copy for Xbox 360 and its Compatibility Pack 4. On a computer with Python unpack the first with god_extract.py to /switch/ds2scholar-nx/game_root/, the second with stfs_extract.py; README of the project gives both commands, also in Russian. About 8 GB.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "mrOt4/DKC1Recomp-NX": {
+  "put": "yes",
+  "title": "Donkey Kong Country (mrOt4)",
+  "needs": {
+   "game": "Donkey Kong Country (USA, v1.0)",
+   "platform": "Super Nintendo",
+   "to": "switch/dkc1/",
+   "how": "Copy your own ROM of Donkey Kong Country (USA, v1.0) to /switch/dkc1/ under the name rom.sfc or rom.smc."
+  }
+ },
+ "souldbminerr/DKC1Recomp-NX": {
+  "put": "yes",
+  "title": "Donkey Kong Country",
+  "needs": {
+   "game": "Donkey Kong Country (USA, v1.0)",
+   "platform": "Super Nintendo",
+   "to": "switch/dkc1/",
+   "how": "Copy your own ROM of Donkey Kong Country (USA, v1.0, no header) to /switch/dkc1/ under the name rom.sfc."
+  }
+ },
+ "xflipperkast/earntodie2_nx": {
+  "put": "yes",
+  "title": "Earn to Die 2",
+  "needs": {
+   "game": "Earn to Die 2",
+   "platform": "Android",
+   "to": "switch/earntodie2_nx/",
+   "how": "Copy the package of your own Earn to Die 2 for Android to /switch/earntodie2_nx/ under the name earn2die.xapk."
+  }
+ },
+ "simplePsyduck/BustersHiddenTreasure-NX": {
+  "put": "yes",
+  "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
+  "needs": {
+   "game": "Buster's Hidden Treasure (USA)",
+   "platform": "Sega Genesis",
+   "to": "switch/BustersHiddenTreasure_nx/roms/",
+   "how": "Copy your own ROM of Buster's Hidden Treasure (USA) to /switch/BustersHiddenTreasure_nx/roms/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "The1Day/meinfiltrator_nx": {
+  "put": "yes",
+  "title": "Mass Effect: Infiltrator",
+  "needs": {
+   "game": "Mass Effect: Infiltrator (Gamepad edition)",
+   "platform": "Android",
+   "to": "switch/meinfiltrator_nx/",
+   "how": "Copy your own APK of the Gamepad edition (any name ending in .apk) and its assets.zip to /switch/meinfiltrator_nx/. Then make an icon for the HOME Menu with sphaira and start the game from it."
+  }
+ },
+ "Oleksa126/durak_nx": {
+  "put": "yes",
+  "title": "Durak",
+  "needs": {
+   "game": "Durak 25.0",
+   "platform": "Android",
+   "to": "switch/durak_nx/",
+   "how": "On a Windows computer, the scripts of this project check your own Durak 25.0 for Android and make the folder build/switch. Copy it to the root of the SD card.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "robzilla10001/Project_G.E.C.K.": {
+  "put": "yes",
+  "title": "Fallout 3 (Project G.E.C.K.)",
+  "needs": {
+   "game": "Fallout 3",
+   "platform": "Xbox 360",
+   "to": "switch/fo3/",
+   "how": "On a computer, scripts/extract_game_data.sh of this project takes the files out of your own Fallout 3 discs for Xbox 360. Copy the folders assets, update and dlc it makes to /switch/fo3/. About 7.7 GB.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "roger719/EstivalRecomp": {
+  "put": "yes",
+  "title": "Senran Kagura: Estival Versus",
+  "needs": {
+   "game": "Senran Kagura: Estival Versus",
+   "platform": "PlayStation Vita",
+   "to": "switch/sk_estival_versus/game_data/",
+   "how": "Decrypt the files of your own PlayStation Vita copy and put them in /switch/sk_estival_versus/game_data/decrypted/. The files eboot_metadata.json and eboot_relocated.elf are made by the setup program of this project on a computer: they go to game_data/elfs/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "16bryxn/ncaa14-nx": {
+  "put": "yes",
+  "title": "NCAA Football 14",
+  "needs": {
+   "game": "NCAA Football 14",
+   "platform": "Xbox 360",
+   "to": "switch/ncaa14-nx/game_root/",
+   "how": "Copy the files of your own NCAA Football 14 disc for Xbox 360 (default.xex without an update, the files qkl_*.AST and the folder data) to /switch/ncaa14-nx/game_root/, about 7 GB. The shaders are made once on a Windows computer: INSTALL.txt in the release tells how.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "16bryxn/legomovie-nx": {
+  "put": "yes",
+  "title": "The LEGO Movie Videogame",
+  "needs": {
+   "game": "The LEGO Movie Videogame",
+   "platform": "Xbox 360",
+   "to": "switch/legomovie-nx/game_root/",
+   "how": "Copy the files of your own LEGO Movie Videogame disc for Xbox 360 (Default.xex, the files GAME*.HDR and GAME*.DAT) to /switch/legomovie-nx/game_root/, about 6 GB. The shaders are made once on a Windows computer: INSTALL.txt in the release tells how.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "rashevskyv/guardian-heroes-recomp-public": {
+  "put": "yes",
+  "title": "Guardian Heroes",
+  "needs": {
+   "game": "Guardian Heroes (2011)",
+   "platform": "Xbox 360",
+   "to": "switch/gh/game/",
+   "how": "On a computer with Python, tools/stfs_extract.py of this project unpacks your own Guardian Heroes for Xbox 360, bought in its store. Copy what it makes (default.xex and the folder media) to /switch/gh/game/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Zumoly/samurai-ii-android-nx": {
+  "put": "yes",
+  "title": "Samurai II: Vengeance",
+  "needs": {
+   "game": "Samurai II: Vengeance",
+   "platform": "Android",
+   "to": "switch/samurai_ii_android/",
+   "how": "On a computer with Python and Docker, setup.py of this project makes the files for the Switch from the APK of your own Samurai II: Vengeance. Copy the folder dist/switch it makes to the root of the SD card."
+  }
+ },
+ "harrysof/VectorNX": {
+  "put": "yes",
+  "title": "Vector",
+  "needs": {
+   "game": "Vector Full 1.5.0",
+   "platform": "Android",
+   "to": "switch/vector/",
+   "how": "You need the APK of your own Vector Full 1.5.0. On a computer, tools/stage_sd.py of this project makes the folder for the SD card from it; the author's page gives the details. Copy the result to /switch/vector/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "cheviman/sunset-port": {
+  "put": "yes",
+  "title": "Sunset Riders",
+  "needs": {
+   "game": "Sunset Riders (ssriders)",
+   "platform": "Arcade",
+   "to": "switch/ssriders/",
+   "how": "Copy your own ROM set of Sunset Riders (ssriders.zip, 4 players, version EAC) to /switch/ssriders/."
+  }
+ },
+ "cheviman/tmnt-port": {
+  "put": "yes",
+  "title": "Teenage Mutant Ninja Turtles",
+  "needs": {
+   "game": "Teenage Mutant Ninja Turtles (tmnt)",
+   "platform": "Arcade",
+   "to": "switch/tmnt/",
+   "how": "Copy your own ROM set of Teenage Mutant Ninja Turtles (tmnt.zip, World, 4 players) to /switch/tmnt/."
+  }
+ },
+ "cheviman/simpsons-port": {
+  "put": "yes",
+  "title": "The Simpsons (arcade)",
+  "needs": {
+   "game": "The Simpsons (simpsons)",
+   "platform": "Arcade",
+   "to": "switch/simpsons-arcade/",
+   "how": "Copy your own ROM set of The Simpsons (simpsons.zip) to /switch/simpsons-arcade/."
+  }
+ },
+ "Niecks90/warioland4-nx": {
+  "put": "yes",
+  "title": "Wario Land 4",
+  "needs": {
+   "game": "Wario Land 4 (USA, Europe) and the GBA BIOS",
+   "platform": "Game Boy Advance",
+   "to": "switch/warioland4_nx/",
+   "how": "Copy your own ROM of Wario Land 4 (USA, Europe) as rom.gba and your own BIOS dump of the Game Boy Advance as gba_bios.bin to /switch/warioland4_nx/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "DomazinUS/RaceWave46-Switch": {
+  "put": "yes",
+  "title": "Wave Race 64 (RaceWave46)",
+  "needs": {
+   "game": "Wave Race 64 (USA, Rev 1)",
+   "platform": "Nintendo 64",
+   "to": "switch/RaceWave46/",
+   "how": "Copy your own ROM of Wave Race 64 (USA, Rev 1, .z64) to /switch/RaceWave46/ under the name waverace64.n64.us.rev1.z64.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "malinkin-s/naruto-rise-of-a-ninja-nx": {
+  "put": "yes",
+  "title": "Naruto: Rise of a Ninja",
+  "needs": {
+   "game": "Naruto: Rise of a Ninja",
+   "platform": "Xbox 360",
+   "to": "switch/naruto-nx/game/",
+   "how": "Open malinkin-s.github.io/naruto-nx-installer in the browser of a computer: from your own Xbox 360 disc it makes the folder for the SD card, with the shaders. Copy it to /switch/naruto-nx/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "evilHazzarD/ReHoMM4": {
+  "put": "yes",
+  "title": "Heroes of Might and Magic IV: Complete (ReHoMM4)",
+  "needs": {
+   "game": "Heroes of Might and Magic IV: Complete",
+   "platform": "PC",
+   "to": "switch/ReHoMM4/",
+   "how": "Copy the installer of your own Heroes of Might and Magic IV: Complete from GOG to /switch/ReHoMM4/. The first start installs the game from it and then deletes the copy of the installer.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "BanhMi93P/miside-nx": {
+  "put": "no",
+  "why": "просит файлы неофициальной сборки, где платная игра целиком"
+ },
+ "Thorhax/SonicDreamTeam-NX": {
+  "put": "no",
+  "why": "просит файлы неофициальной сборки, где платная игра целиком; остаётся порт aks796: он берёт игру из своей копии"
+ },
+ "aks796/infinityblade_nx": {
+  "put": "no",
+  "why": "просит файлы неофициальной сборки, где платная игра целиком"
+ },
+ "7UNC46/a6_nx": {
+  "put": "no",
+  "why": "берёт только переделанный чужими APK платной игры, с настоящим не идёт"
+ },
+ "jjmhalew/A2RacerIIRE": {
+  "needs": {
+   "game": "A2 Racer II",
+   "platform": "PC"
+  },
+  "title": "A2 Racer II"
+ },
+ "SantiBros/NFSMostWanted2012-Android-Switch": {
+  "needs": {
+   "game": "Need for Speed: Most Wanted (2012)",
+   "platform": "Android"
+  }
+ },
+ "YoruKitsune/SpaceRangersHD_FPC_Nintendo_Switch": {
+  "needs": {
+   "game": "Space Rangers HD: A War Apart",
+   "platform": "PC"
+  }
+ },
+ "solidTensionExperiment/Adventure-Run-NX": {
+  "needs": {
+   "game": "Beetle Adventure Racing!",
+   "platform": "Nintendo 64"
+  },
+  "title": "Beetle Adventure Racing! (Adventure Run NX)"
+ },
+ "simplePsyduck/BMHeroRecomp-NX": {
+  "needs": {
+   "game": "Bomberman Hero",
+   "platform": "Nintendo 64"
+  }
+ },
+ "harrysof/gow-betrayal-nx": {
+  "needs": {
+   "game": "God of War: Betrayal",
+   "platform": "J2ME"
+  }
+ },
+ "Dima353/heroes_lore_decomp": {
+  "needs": {
+   "game": "Heroes Lore: Wind of Soltia",
+   "platform": "J2ME"
+  }
+ },
+ "Ahmadsouri/jak-switch-port": {
+  "needs": {
+   "game": "Jak and Daxter: The Precursor Legacy",
+   "platform": "PlayStation 2"
+  }
+ },
+ "B-loom/YOUlauncher": {
+  "needs": {
+   "game": "Minecraft: Java Edition",
+   "platform": "PC"
+  }
+ },
+ "JohnUzoka/horizon-nx": {
+  "needs": {
+   "game": "Minecraft: Java Edition 26.3",
+   "platform": "PC",
+   "to": "switch/horizon/resources/",
+   "how": "On a computer, prepare the game from your own copy of Minecraft: Java Edition 26.3 with the Horizon launcher (playhorizon.dev). Copy what the prepared folder holds, the one with horizon-resources.json, to /switch/horizon/resources/. Sounds are a separate step there; without it the game is silent. Start it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "gentooenjoyer123/mineswitch": {
+  "needs": {
+   "game": "Minecraft: Java Edition",
+   "platform": "PC"
+  }
+ },
+ "boraeskicioglu/sonic-pocket-redux-nx": {
+  "needs": {
+   "game": "Sonic the Hedgehog: Pocket Adventure",
+   "platform": "Neo Geo Pocket Color"
+  }
+ },
+ "toomium/acww-port": {
+  "needs": {
+   "game": "Animal Crossing: Wild World",
+   "platform": "Nintendo DS"
+  }
+ },
+ "dannyboyjaros/switchclassof09": {
+  "needs": {
+   "game": "Class of '09",
+   "platform": "PC"
+  }
+ },
+ "AsmGecko/switchfish": {
+  "needs": {
+   "game": "Insaniquarium Deluxe",
+   "platform": "PC"
+  }
+ },
+ "Alexandre-Ale/Lightners-Live-Plus-for-Switch": {
+  "needs": {
+   "game": "Deltarune: Lightners Live Plus",
+   "platform": "PC"
+  }
+ },
+ "lantus/postal-nx": {
+  "needs": {
+   "game": "Postal",
+   "platform": "PC",
+   "to": "switch/Postal/",
+   "how": "Copy the folder res of your own Postal (Classic and Uncut) for PC to /switch/Postal/."
+  },
+  "title": "Postal"
+ },
+ "fgsfdsfgs/unreal_nx": {
+  "needs": {
+   "game": "Unreal",
+   "platform": "PC"
+  }
+ },
+ "RumaTeam/vpnx": {
+  "needs": {
+   "game": "Visual Pinball tables",
+   "platform": "PC"
+  }
+ },
+ "LittlePlanetCD/Sonic-1-2-2013-Decomp4Switch": {
+  "needs": {
+   "game": "Sonic the Hedgehog (2013)",
+   "platform": "Android"
+  }
+ },
+ "RadiantDelux/Sonic-Radiant": {
+  "needs": {
+   "game": "Sonic R",
+   "platform": "PC"
+  }
+ },
+ "GreenSwampDweller/torchlight-rekindled": {
+  "needs": {
+   "game": "Torchlight",
+   "platform": "PC"
+  }
+ },
+ "neverlless/tsto-nx": {
+  "needs": {
+   "game": "The Simpsons: Tapped Out",
+   "platform": "Android"
+  },
+  "title": "The Simpsons: Tapped Out (Springfield NX)"
+ },
+ "zofo007/NFS-Carbon-NX": {
+  "needs": {
+   "game": "Need for Speed: Carbon"
+  }
+ },
+ "hardran3/roguesquadronNX": {
+  "needs": {
+   "game": "Star Wars: Rogue Squadron"
+  }
+ },
+ "BlekjekSudo/mksm-nx": {
+  "needs": {
+   "game": "Mortal Kombat: Shaolin Monks"
+  }
+ },
+ "FurryLilManChild/SonicAdventureRe-NX": {
+  "needs": {
+   "game": "Sonic Adventure (Japan)",
+   "platform": "Dreamcast",
+   "to": "switch/SonicAdventureRe-nx/disc/",
+   "how": "Copy the disc image of your own Japanese Sonic Adventure for Dreamcast (.gdi or .cue with all its tracks) to /switch/SonicAdventureRe-nx/disc/. The US disc is optional and goes to /switch/SonicAdventureRe-nx/us_disc/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Sonic Adventure (SonicAdventureRe)"
+ },
+ "FurryLilManChild/CTDC-nx": {
+  "needs": {
+   "game": "Crazy Taxi (USA)",
+   "platform": "Dreamcast",
+   "to": "switch/crazytaxi/disc/",
+   "how": "Copy the disc dump of your own Crazy Taxi for Dreamcast (USA) to /switch/crazytaxi/disc/: the .chd file, or the .gdi file with all its tracks."
+  }
+ },
+ "FridiNaTor1/SafeHouse": {
+  "needs": {
+   "game": "Sly Cooper Trilogy"
+  }
+ },
+ "VadimVF2312/true-crime-nyc-nx": {
+  "needs": {
+   "game": "True Crime: New York City",
+   "platform": "Xbox",
+   "to": "switch/TrueCrimeNYC/assets/",
+   "how": "On a computer, unpack the disc of your own True Crime: New York City for Xbox. Copy its files, default.xbe and the folder data, to /switch/TrueCrimeNYC/assets/. The region must be the one the program is made for.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "youlaX/xna360-nx": {
+  "needs": {
+   "game": "The Dishwasher: Vampire Smile"
+  }
+ },
+ "bryanthaboi/gen1recomp": {
+  "needs": {
+   "game": "Pokémon Red, Blue or Yellow"
+  }
+ },
+ "DomazinUS/Terrordrome-Switch": {
+  "needs": {
+   "game": "Terrordrome: Rise of the Boogeymen",
+   "platform": "PC"
+  }
+ },
+ "760194962/toheart-nx": {
+  "needs": {
+   "game": "To Heart",
+   "platform": "PC"
+  },
+  "title": "To Heart"
+ },
+ "sergiou87/open-death-rally": {
+  "needs": {
+   "game": "Death Rally",
+   "platform": "PC"
+  }
+ },
+ "Liboicl/true-love": {
+  "needs": {
+   "game": "True Love",
+   "platform": "PC"
+  },
+  "title": "True Love"
+ },
+ "simplePsyduck/MagicalQuestTrilogy-NX": {
+  "needs": {
+   "game": "Disney's Magical Quest 1, 2 or 3",
+   "platform": "Super Nintendo"
+  }
+ },
+ "seamusduncmcgrath/cod-boz-arm64-nx": {
+  "needs": {
+   "game": "Call of Duty: Black Ops Zombies",
+   "platform": "Android"
+  }
+ },
+ "UluP-Labs/crashwoc-nuworld-nx": {
+  "needs": {
+   "game": "Crash Bandicoot: The Wrath of Cortex",
+   "platform": "PlayStation 2",
+   "to": "switch/NuWorld/import/",
+   "how": "Copy the disc image of your own Crash Bandicoot: The Wrath of Cortex for PlayStation 2 (PAL 1.03 or 2.01, USA 1.00 or 1.01; .iso, or .bin with .cue) to /switch/NuWorld/import/. Start NuWorld, press Import, then Start game."
+  },
+  "title": "Crash Bandicoot: The Wrath of Cortex (NuWorld)"
+ },
+ "FurryLilManChild/LoS1-nx": {
+  "needs": {
+   "game": "Castlevania: Lords of Shadow",
+   "platform": "Xbox 360",
+   "to": "switch/los1-nx/",
+   "how": "On a computer with Python, tools/extract_iso.py of this project unpacks both discs of your own Castlevania: Lords of Shadow for Xbox 360. Copy the first to /switch/los1-nx/game_root/ and the second to /switch/los1-nx/game_root_disc2/."
+  }
+ },
+ "douugr/ff6advance-nx": {
+  "needs": {
+   "game": "Final Fantasy VI",
+   "platform": "Super Nintendo",
+   "to": "switch/FF6Advance/",
+   "how": "Apply the patch FFVI SNES Advance 1.8 (Regular) to the ROM of your own cartridge. Copy the result to /switch/FF6Advance/ under the name ff6adv.sfc."
+  }
+ },
+ "mariob0y/gta3-nx": {
+  "needs": {
+   "game": "Grand Theft Auto III",
+   "platform": "Android",
+   "to": "switch/gta3/",
+   "how": "From your own Grand Theft Auto III for Android take libGame.so and libc++_shared.so of lib/arm64-v8a/ and the whole folder assets. Copy them to /switch/gta3/, about 1.3 GB."
+  }
+ },
+ "FurryLilManChild/MUA-nx": {
+  "needs": {
+   "game": "Marvel: Ultimate Alliance – Gold Edition",
+   "platform": "Xbox 360",
+   "to": "switch/mua-nx/",
+   "how": "The first time, make the full package: the author's page furrylilmanchild.github.io/mua-nx-installer builds it in the browser of a computer from your own Xbox 360 disc (.iso or its folder). Unzip it to the root of the SD card, about 6 GB. After that the updates are enough."
+  }
+ },
+ "UNDERdecoded/Gen2Recomped": {
+  "needs": {
+   "game": "Pokémon Gold, Silver or Crystal",
+   "platform": "Game Boy Color",
+   "to": "switch/gen2recomp/Gen2Recomp/imports/",
+   "how": "Copy the dump of your own cartridge to /switch/gen2recomp/Gen2Recomp/imports/."
+  }
+ },
+ "jjmhalew/RampageRE": {
+  "needs": {
+   "game": "Rampage: Total Destruction",
+   "platform": "PlayStation 2",
+   "to": "switch/rampagere/",
+   "how": "Copy the disc image of your own Rampage: Total Destruction for PlayStation 2, or only the files RAMPAGE.VOL and RAMPAGE.ELF from it, to /switch/rampagere/. The author has not tried the port on a real console yet."
+  }
+ },
+ "Thorhax/SecretOfEvermore-NX": {
+  "needs": {
+   "game": "Secret of Evermore",
+   "platform": "Super Nintendo",
+   "to": "switch/SecretOfEvermore/",
+   "how": "Copy the ROM of your own Secret of Evermore (USA) to /switch/SecretOfEvermore/ under the name Secret of Evermore (U) [!].smc."
+  }
+ },
+ "RohanBhattacharyya/oSBM": {
+  "needs": {
+   "game": "Starbound",
+   "platform": "PC",
+   "to": "switch/oSBM/assets/",
+   "how": "Copy packed.pak from the folder assets of your own Starbound for PC to /switch/oSBM/assets/."
+  }
+ },
+ "rashevskyv/tmnt-turtles-in-time-reshelled-recompiled": {
+  "needs": {
+   "game": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+   "platform": "Xbox 360",
+   "to": "switch/tmnt/game/",
+   "how": "Take the game files out of your own Xbox Live Arcade package of Turtles in Time Re-Shelled and copy them to /switch/tmnt/game/."
+  }
+ },
+ "JohnJames29/WOTW-NX": {
+  "needs": {
+   "game": "Tom and Jerry: War of the Whiskers",
+   "platform": "Xbox",
+   "to": "switch/wotw_nx/",
+   "how": "On a Windows computer, Setup-WOTW.exe from the author's page prepares the files of your own Tom and Jerry: War of the Whiskers for Xbox. Copy what its folder Switch-ready holds to the root of the SD card."
+  }
+ },
+ "jackazz86/skynet-godot-nx": {
+  "needs": {
+   "game": "The Terminator: SkyNET",
+   "platform": "PC",
+   "to": "switch/skynet_nx/",
+   "how": "Two things are needed: SkyNET.apk 0.4.0 of the free engine by nemo22, from its author's page, and the files of your own The Terminator: SkyNET for PC in the folder GAMEDATA. The steps are in /switch/skynet_nx/INSTALL.txt. The first start prepares the data, about 20 minutes.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "The Terminator: SkyNET"
+ },
+ "new-coke/strikers": {
+  "needs": {
+   "game": "Super Mario Strikers",
+   "platform": "GameCube",
+   "to": "switch/strikers/",
+   "how": "Copy the disc image of your own Super Mario Strikers for GameCube (.iso, .gcm, .ciso or .gcz) to /switch/strikers/."
+  }
+ },
+ "rathjo14/strikers": {
+  "needs": {
+   "game": "Super Mario Strikers",
+   "platform": "GameCube",
+   "to": "switch/strikers/",
+   "how": "Copy the disc image of your own Super Mario Strikers for GameCube (.iso, .gcm, .ciso or .gcz) to /switch/strikers/."
+  },
+  "title": "Super Mario Strikers (rathjo14)"
+ },
+ "afsenovilla/Tombi-Decomp": {
+  "needs": {
+   "game": "Tombi! (Tomba!)",
+   "platform": "PlayStation 1",
+   "to": "switch/tombi/",
+   "how": "Copy the disc image of your own Tombi! or Tomba! for PlayStation 1 (.bin with .cue, .iso or .chd) to /switch/tombi/."
+  },
+  "title": "Tombi!"
+ },
+ "soyjxck/trails-in-the-sky-fc-recomp": {
+  "needs": {
+   "game": "The Legend of Heroes: Trails in the Sky",
+   "platform": "PC",
+   "to": "switch/trails/game/",
+   "how": "Copy the whole folder of your own Trails in the Sky from Steam, the one with ed6_win_DX9.exe in it, to /switch/trails/game/. The port is made for its latest version."
+  },
+  "title": "The Legend of Heroes: Trails in the Sky"
+ },
+ "rashevskyv/sotn-decomp": {
+  "needs": {
+   "game": "Castlevania: Symphony of the Night",
+   "platform": "PlayStation 1",
+   "to": "switch/sotn-native/",
+   "how": "On a computer, the Data Maker from the author's page makes the folder data from your own PlayStation disc (USA, SLUS-00067). Discs for Saturn and PSP add extras. Copy the result to /switch/sotn-native/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Castlevania: Symphony of the Night"
+ },
+ "RobinVRL/Beatsaber-NSW": {
+  "needs": {
+   "game": "Beat Saber 1.40.8",
+   "platform": "Meta Quest",
+   "to": "switch/beat-saber-1408/",
+   "how": "You need the APK of your own Beat Saber 1.40.8 for Quest and its file main.1716.com.beatgames.beatsaber.obb. On a computer, prepare-sd.ps1 of this project makes the folder beat-saber-1408 from them. Copy it to /switch/.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "title": "Beat Saber"
+ },
+ "randygil/pokemon-anil-switch": {
+  "needs": {
+   "game": "Pokémon Añil 4.0",
+   "platform": "PC",
+   "to": "switch/pokemon-anil/",
+   "how": "On a Windows computer, Empaquetar.cmd from the author's release packs your own Pokémon Añil 4.0 for PC, about 700 MB. Copy the folder switch it makes to the root of the SD card."
+  },
+  "title": "Pokémon Añil"
+ },
+ "NaGaa95/hl2_nx": {
+  "needs": {
+   "game": "Half-Life 2",
+   "platform": "PC",
+   "to": "switch/hl2_nx/",
+   "how": "Two things go to /switch/hl2_nx/: the folders hl2 and platform (and for the episodes episodic and ep2) of your own Half-Life 2 for PC, and files from the package of nillerusr's Source Engine for Android: the libraries of lib/arm64-v8a/ to lib/, assets/extras_dir.vpk to assets/, the fonts (.ttf and .otf) to files/. The author's page names the package."
+  }
+ },
+ "BanhMi93P/heros-adventure-nx": {
+  "needs": {
+   "game": "Hero's Adventure (1.2.131)",
+   "platform": "Android",
+   "to": "switch/heros_adventure_nx/",
+   "how": "On a Windows computer, tools/stage_sd.ps1 of this project makes the folder for the SD card from the APK of your own Hero's Adventure for Android (com.xd.dxlzz.global.gp, 1.2.131, 64-bit). Copy it to /switch/heros_adventure_nx/."
+  }
+ },
+ "efimandreev0/DoomRPG-RE-NSLite": {
+  "needs": {
+   "game": "Doom RPG",
+   "platform": "BREW",
+   "to": "switch/doomrpg/",
+   "how": "From your own Doom RPG for BREW phones take the file doomrpg.bar. On a Windows computer, BarToZip.exe of the project DoomRPG-RE turns it into DoomRPG.zip. Unpack it to /switch/doomrpg/, and the author's doomrpg-datafiles.rar from the same release too."
+  }
+ },
+ "ChanseyIsTheBest/sts2_nx": {
+  "needs": {
+   "game": "Slay the Spire 2",
+   "platform": "PC",
+   "to": "switch/sls2_nx/",
+   "how": "On a computer, the scripts of this project (its folder aot tells how) build libsts2.so from your own Slay the Spire 2 on Steam. Copy it and the game's .pck, under the name sts2.pck, to /switch/sls2_nx/. From the open StS2-Launcher for Android add the folder assets and the libraries libgodot_android.so, libc++_shared.so, libGodotFmod.android.template_release.arm64.so and libspine_godot.android.template_release.arm64.so."
+  }
+ },
+ "Hahalegend/Slay-the-Spire-2": {
+  "needs": {
+   "game": "Slay the Spire 2",
+   "platform": "PC",
+   "to": "switch/sls2_nx/",
+   "how": "On a computer, the scripts of this project (its folder aot tells how) build libsts2.so from your own Slay the Spire 2 on Steam. Copy it and the game's .pck, under the name sts2.pck, to /switch/sls2_nx/. From the open StS2-Launcher for Android add the folder assets and the libraries libgodot_android.so, libc++_shared.so, libGodotFmod.android.template_release.arm64.so and libspine_godot.android.template_release.arm64.so."
+  },
+  "title": "Slay the Spire 2 (Hahalegend)"
+ },
+ "fukinclanker/IB2-Switch": {
+  "needs": {
+   "game": "Infinity Blade II",
+   "platform": "iOS",
+   "to": "switch/infinityblade2_nx/",
+   "how": "On a computer with Python, tools/prepare_runtime.py of this project takes the game from the IPA of your own Infinity Blade II for iPhone and adds the library libib3.so of its Android runtime. Copy what the folder runtime holds to /switch/infinityblade2_nx/."
+  }
+ },
+ "fukinclanker/IB3-Switch": {
+  "needs": {
+   "game": "Infinity Blade III",
+   "platform": "iOS",
+   "to": "switch/infinityblade3_nx/",
+   "how": "On a computer with Python, tools/prepare_runtime.py of this project takes the game from the IPA of your own Infinity Blade III for iPhone and adds the library libib3.so of its Android runtime. Copy what the folder runtime holds to /switch/infinityblade3_nx/."
+  },
+  "about": "Runs the ARM64 Android build of Infinity Blade III natively"
+ },
+ "Eladerino/phantom-tracks-nx": {
+  "needs": {
+   "game": "Phantom Hourglass and Spirit Tracks (USA)",
+   "platform": "Nintendo DS",
+   "to": "switch/ph-recomp/rom/",
+   "how": "Copy the dump of your own Phantom Hourglass (USA) to /switch/ph-recomp/rom/ and the dump of your own Spirit Tracks (USA, revision 0) to /switch/st-recomp/rom/."
+  },
+  "title": "The Legend of Zelda: Phantom Hourglass and Spirit Tracks"
+ },
+ "ChanseyIsTheBest/bejeweled3-nx": {
+  "needs": {
+   "game": "Bejeweled 3",
+   "platform": "Xbox 360",
+   "to": "switch/bejeweled3-nx/",
+   "how": "Open the web installer of this port (chanseyisthebest.github.io/bejeweled3-nx-installer) in the browser of a computer: it makes bejeweled3-nx.zip from the Xbox Live Arcade package of your own Bejeweled 3. Unpack it to /switch/.\nStart it over a game (hold R) or make an icon with sphaira (39-bit address space): from the album there is not enough memory."
+  }
+ },
+ "ChanseyIsTheBest/zuma-nx": {
+  "needs": {
+   "game": "Zuma",
+   "platform": "Xbox 360",
+   "to": "switch/zuma-nx/",
+   "how": "Open the web installer of this port (chanseyisthebest.github.io/zuma-nx-installer) in the browser of a computer: it makes zuma-nx.zip from the Xbox Live Arcade package of your own Zuma and its Title Update 2. Unpack it to /switch/.\nStart it over a game (hold R) or make an icon with sphaira (39-bit address space): from the album there is not enough memory."
+  }
+ },
+ "aks796/abrio_nx": {
+  "needs": {
+   "game": "Angry Birds Rio 2.6.8",
+   "platform": "Android",
+   "to": "switch/abrio_nx/",
+   "how": "Copy the APK of your own Angry Birds Rio 2.6.8 (com.rovio.angrybirdsrio, any file name) to /switch/abrio_nx/. Other versions do not work. The author tested the port with another edition of the same 2.6.8."
+  }
+ },
+ "aks796/abseasons_nx": {
+  "needs": {
+   "game": "Angry Birds Seasons 6.6.2",
+   "platform": "Android",
+   "to": "switch/abseasons_nx/",
+   "how": "Copy the APK of your own Angry Birds Seasons 6.6.2 (com.rovio.angrybirdsseasons, any file name) to /switch/abseasons_nx/. Other versions do not work. The author tested the port with another edition of the same 6.6.2."
+  }
+ },
+ "aks796/projectdream_nx": {
+  "needs": {
+   "game": "Sonic Dream Team 1.10.1",
+   "platform": "macOS",
+   "to": "switch/projectdream_nx/",
+   "how": "On a computer, projectdream_builder from the author's page makes sdt.apk from your own Sonic Dream Team 1.10.1 for macOS and the program Project Dream. It needs about 6 GB of free space. Copy the folder switch it makes to the root of the SD card."
+  },
+  "platform": "iOS"
+ },
+ "Inferture/ccleste": {
+  "title": "Celeste Classic"
+ },
+ "rsn8887/jumpnbump": {
+  "title": "Jump 'n Bump"
+ },
+ "Nop90-Switch/Meritous-Switch": {
+  "title": "Meritous",
+  "about": "Action-adventure dungeon crawler"
+ },
+ "minkcv/pinballnx": {
+  "title": "Pinball"
+ },
+ "samjones246/snake-nx": {
+  "title": "Snake"
+ },
+ "VelocityRa/powder-nx": {
+  "title": "The Powder Toy"
+ },
+ "Ryuzaki-MrL/tetriswitch": {
+  "title": "Tetriswitch"
+ },
+ "Slushi-Github/Switch-Funkin": {
+  "title": "Friday Night Funkin': Switch Funkin'",
+  "folder": "switch/Switch-Funkin/"
+ },
+ "Leerz/2Planes_SWITCH": {
+  "title": "2Planes"
+ },
+ "mactec0/2Planes_SWITCH": {
+  "title": "2Planes (mactec0)"
+ },
+ "Biancato-Diego/Undisputed3-NX": {
+  "put": "no",
+  "why": "в выпуске только обновление: полного набора для первой установки автор не выкладывает"
+ },
+ "amydevs/lainNX": {
+  "put": "no",
+  "why": "просит файл неофициальной сборки, где платная игра целиком; со своим диском не работает"
+ },
+ "NaGaa95/css_nx": {
+  "needs": {
+   "game": "Counter-Strike: Source",
+   "platform": "PC",
+   "to": "switch/css_nx/",
+   "how": "Two things go to /switch/css_nx/: the folders cstrike, hl2 and platform of your own Counter-Strike: Source for PC, and files from two packages of nillerusr's Source Engine for Android. From its main package: the libraries of lib/arm64-v8a/ to lib/, the fonts (.ttf and .otf) to files/. From its package for Counter-Strike: libclient.so and libserver.so to lib/ in place of the first ones, extras_dir.vpk to assets/. The author's page names both packages."
+  }
+ },
+ "ChanseyIsTheBest/pvz_fusion_en_nx": {
+  "needs": {
+   "game": "Plants vs. Zombies: Fusion 3.6.1",
+   "platform": "Android",
+   "to": "switch/pvz_fusion/",
+   "how": "Plants vs. Zombies: Fusion is a free game made by fans. From its Android version 3.6.1 in English take the libraries of lib/arm64-v8a/ and the whole folder assets. Copy them to /switch/pvz_fusion/."
+  }
+ },
+ "bshurikan/mpo_nx": {
+  "needs": {
+   "game": "Metroid Prime Origins 1.1.2",
+   "platform": "Android",
+   "to": "switch/mpo_nx/",
+   "how": "Metroid Prime Origins is a free game made by fans. Open the author's page bshurikan.github.io/mpo_nx, the Switch Port Generator, in the browser of a computer and give it the Android version 1.1.2 of the game. It makes a .zip: copy its folder mpo_nx to /switch/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "zhtipu/Bourne-NX": {
+  "put": "no",
+  "why": "играть можно только сборкой, которую делает программа автора на ПК; файл из выпуска сам не идёт"
+ },
+ "FurryLilManChild/CT3-nx": {
+  "needs": {
+   "game": "Crazy Taxi 3: High Roller",
+   "platform": "Xbox",
+   "to": "switch/ct3/game/",
+   "how": "On a computer, unpack the disc of your own Crazy Taxi 3 for Xbox. Copy its files to /switch/ct3/game/ (files, not an .iso)."
+  }
+ },
+ "JohnUzoka/dx-rust-nx": {
+  "needs": {
+   "game": "Deus Ex: Game of the Year Edition",
+   "platform": "PC",
+   "to": "switch/dxview/DeusEx/",
+   "how": "Copy the folder of your own Deus Ex: Game of the Year Edition for PC (1.112fm), the one with System, Maps, Textures, Music and Sounds, to /switch/dxview/DeusEx/."
+  },
+  "folder": "switch/dxview/"
+ },
+ "antoxa2584x/nv-rs-nx": {
+  "needs": {
+   "game": "Fallout: New Vegas",
+   "platform": "PC",
+   "to": "switch/FalloutNV/",
+   "how": "Copy the whole folder of your own Fallout: New Vegas for PC, the one with Data and FalloutNV.exe, to /switch/FalloutNV/, about 10 GB with the add-ons.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "new-coke/viblivion": {
+  "needs": {
+   "game": "The Elder Scrolls IV: Oblivion (2006)",
+   "platform": "PC",
+   "to": "switch/oblivion/Data/",
+   "how": "Copy the folder Data of your own Oblivion for PC (the game of 2006, not Remastered) to /switch/oblivion/Data/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "housedayne/viblivion-idk64": {
+  "needs": {
+   "game": "The Elder Scrolls IV: Oblivion (2006)",
+   "platform": "PC",
+   "to": "switch/oblivion/Data/",
+   "how": "Copy the folder Data of your own Oblivion for PC (the game of 2006, not Remastered) to /switch/oblivion/Data/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "JohnUzoka/skate-3-rust-engine-nx": {
+  "needs": {
+   "game": "Skate 3",
+   "platform": "Xbox 360",
+   "to": "switch/skate3rust/",
+   "how": "First set up the Windows version of this project with your own Skate 3 for Xbox 360. Then its script switch_export.py copies the files of the game to /switch/skate3rust/ on the SD card.\nStart it over a game (hold R): from the album there is not enough memory."
+  },
+  "folder": "switch/skate3rust/"
+ },
+ "kandowontu2/starfox-enhanced": {
+  "needs": {
+   "game": "Star Fox",
+   "platform": "Super Nintendo",
+   "to": "switch/StarFoxEnhanced/",
+   "how": "On a computer, the asset builder from the author's page makes Starfox-Assets.BIN from your own ROM of Star Fox. Copy it to /switch/StarFoxEnhanced/."
+  }
+ },
+ "gserect-gif/HOTD2-NX": {
+  "needs": {
+   "game": "The House of the Dead 2 (USA)",
+   "platform": "Dreamcast",
+   "to": "switch/Hotd2/game/",
+   "how": "Copy the disc dump of your own The House of the Dead 2 for Dreamcast (USA) to /switch/Hotd2/game/: the .gdi file under the name House of the Dead 2, The (USA).gdi and all its tracks."
+  }
+ },
+ "Thorhax/ra2-engine-switch": {
+  "needs": {
+   "game": "Red Alert 2 with Yuri's Revenge",
+   "platform": "PC",
+   "to": "switch/ra2engine/",
+   "how": "Copy all .mix and .csf files of your own Red Alert 2 with Yuri's Revenge for PC to /switch/ra2engine/.\nStart it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "NaGaa95/skate3recomp-nx": {
+  "put": "no",
+  "why": "автор пишет, что порт не играбелен и на обычной консоли, скорее всего, вылетит: проверен он только на 8 ГБ памяти"
+ },
+ "ChanseyIsTheBest/UnleashedRecomp-NX": {
+  "needs": {
+   "game": "Sonic Unleashed",
+   "platform": "Xbox 360",
+   "to": "switch/UnleashedRecomp/",
+   "how": "You need your own Sonic Unleashed for Xbox 360 (US or EU, not the Japanese one) and its title update. The DLC is optional.\nThe easiest way: install the game on a computer with Unleashed Recompiled, then copy its folders game, update, patched and dlc to /switch/UnleashedRecomp/.\nOr put the files taken from your Xbox 360 into /switch/UnleashedRecomp/install/ and follow the installer on the console. A file over 4 GB does not fit on a FAT32 card."
+  }
+ },
+ "ChanseyIsTheBest/MarathonRecomp-NX": {
+  "needs": {
+   "game": "Sonic the Hedgehog (2006)",
+   "platform": "Xbox 360",
+   "to": "switch/MarathonRecomp/game/",
+   "how": "On a computer, unpack the disc of your own Sonic the Hedgehog (2006) for Xbox 360. Copy its files (default.xex and the folders win32 and xenon) to /switch/MarathonRecomp/game/.\nOr install the game on a computer with Marathon Recompiled and copy its folder game to /switch/MarathonRecomp/."
+  }
+ },
+ "andrewnakas/skate3-switch": {
+  "needs": {
+   "game": "Skate 3",
+   "platform": "Xbox 360",
+   "to": "switch/skate3/game/",
+   "how": "On a computer, unpack the disc of your own Skate 3 for Xbox 360. Copy its files to /switch/skate3/game/, the folder with default.xex and data, and the package of its title update to /switch/skate3/install/.\nTake switch_args.txt from the release on the author's page and copy it to /switch/skate3/user/. Start it over a game (hold R): from the album there is not enough memory."
+  },
+  "folder": "switch/skate3/"
+ },
+ "seamusduncmcgrath/openmw-nx": {
+  "needs": {
+   "game": "The Elder Scrolls III: Morrowind",
+   "platform": "PC",
+   "to": "switch/openmw/data/",
+   "how": "Copy what the folder Data Files of your own Morrowind for PC holds to /switch/openmw/data/, so that there is /switch/openmw/data/Morrowind.esm. Copy Morrowind.ini, which lies next to Data Files, to /switch/openmw/. Start it over a game (hold R): from the album there is not enough memory."
+  }
+ },
+ "Zer0-AT/Bricks-NX": {
+  "about": "Break the bricks with the ball; there are power-ups"
+ },
+ "antoxa2584x/flatout2-sw": {
+  "about": "Static recompilation of the Xbox version of FlatOut 2, no emulator inside"
+ },
+ "FurryLilManChild/MPH-nx": {
+  "about": "Static recompilation of Metroid Prime Hunters"
+ },
+ "guiwege/goemon64recomp-nx": {
+  "about": "Unofficial port of Mystical Ninja Starring Goemon made with N64Recomp"
+ },
+ "FurryLilManChild/SonAdvance-nx": {
+  "about": "Sonic Advance built from its decompilation"
+ },
+ "FurryLilManChild/SonicRush-nx": {
+  "about": "Static recompilation of Sonic Rush"
+ },
+ "HarbourMasters/Ghostship": {
+  "about": "Super Mario 64 from the authors of Ship of Harkinian"
+ },
+ "sergiou87/triplane-turmoil": {
+  "about": "Side-scrolling dogfights of First World War triplanes, a remake of the 1996 game"
+ },
+ "tbittech/kof2002um-nx": {
+  "author": "tbittech"
+ }
+}

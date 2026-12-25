@@ -1,0 +1,83 @@
+name: Список портов
+
+on:
+  schedule:
+    - cron: "17 3 * * *"        # раз в сутки
+  workflow_dispatch:
+    inputs:
+      anyway:
+        description: Выложить, даже если список заметно похудел
+        type: boolean
+        default: false
+
+permissions:
+  contents: write               # ветка list
+  pages: write                  # страница
+  id-token: write
+
+concurrency:
+  group: list
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    environment:
+      name: github-pages
+      url: ${{ steps.page.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Проверки
+        run: python3 -m unittest discover -s tests -t .
+
+      # Что уже смотрели: без этого каждый день пришлось бы вскрывать все выпуски заново
+      - uses: actions/cache@v5
+        with:
+          path: state
+          key: looked-${{ github.run_id }}
+          restore-keys: looked-
+
+      # Ветка list — готовый список и имена записей. В ней всегда один коммит: история списка никому не нужна
+      - name: Прежний список
+        run: |
+          mkdir -p state out
+          if git fetch --depth=1 origin list; then
+            git archive FETCH_HEAD | tar -x -C out
+            mv out/ids.json state/ids.json
+          fi
+
+      - name: Обход
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scan.py find look where book ${{ inputs.anyway && 'anyway' || '' }}
+
+      # Сомнительное: решает человек, ответ — в lists/rules.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: review
+          path: out/review.json
+          retention-days: 14
+
+      - name: Ветка list
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cp state/ids.json out/ids.json
+          cd out
+          rm -f review.json skipped.json
+          git init -q -b list
+          git config user.name "Dimasick-git"
+          git config user.email "Dimasick-git@users.noreply.github.com"
+          git add .
+          git commit -q -m "Список портов"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" list
+
+      # Страница — первый адрес, по которому список читает HOME; ветка — запасной. Сама страница за веткой не следит: коммиты,
+      # отправленные с ключом действия, GitHub Pages не замечает. В настройках репозитория: Pages → Source → GitHub Actions
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+      - id: page
+        uses: actions/deploy-pages@v5
