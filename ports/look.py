@@ -4,6 +4,8 @@ import gzip
 import hashlib
 import json
 import os
+import re
+import threading
 
 from ports import asset, net, pick
 
@@ -22,11 +24,12 @@ class Memory:
 
     def __init__(self, facts, icons):
         self.facts, self.icons, self.used, self.pictures = facts, icons, set(), set()
+        self.guard, self.locks = threading.Lock(), {}
         os.makedirs(facts, exist_ok=True)
         os.makedirs(icons, exist_ok=True)
 
-    def see(self, f, to=""):
-        """Выводы о файле. {"bad": почему} — если он не тот, за который себя выдаёт. to — куда на карту, если это назвал человек."""
+    def see(self, f, to="", start=""):
+        """Выводы о файле. {"bad": почему} — если он не тот, за который себя выдаёт. to — куда на карту, если это назвал человек, start — какую папку архива."""
         got = self._note(f)
         if got.get("form") != FORM or not self._enough(got):
             got = self._keep(f, dict(self._ask(f), form=FORM))
@@ -34,9 +37,25 @@ class Memory:
             return {"bad": got["bad"]}
         self.pictures.update(p["icon"] + ".jpg" for p in got["programs"] if p.get("icon"))
         try:
-            return asset.look(f, got, to)
+            return asset.look(f, got, to, start)
         except asset.Bad as x:
             return {"bad": str(x)}
+
+    def alone(self, f):
+        """Замок на один файл выпуска."""
+        with self.guard:
+            return self.locks.setdefault(f["url"], threading.Lock())
+
+    def gift(self, f, to, start=""):
+        """Бесплатные файлы из чужого выпуска. to с «/» на конце — папка для архива, иначе файл ложится как есть, под этим именем."""
+        if not to.endswith("/"):
+            sha = (f.get("digest") or "").partition("sha256:")[2].lower() or self._note(f).get("sha256", "")
+            got = {"name": f["name"], "url": f["url"], "size": f["size"], "sha256": sha, "kind": "file", "from": "", "to": to, "bytes": f["size"]}
+        else:
+            got = self.see(f, to, start)
+            if "bad" in got:
+                raise ValueError("бесплатные файлы: " + got["bad"])
+        return {k: v for k, v in self.summed(f, got).items() if k in ("name", "url", "size", "sha256", "kind", "from", "to", "bytes")}
 
     def summed(self, f, seen):
         """Те же выводы, но с суммой. О старых файлах GitHub её не говорит, и ради неё файл качается целиком: спрашиваем только о том, что берём."""
@@ -47,6 +66,13 @@ class Memory:
         except net.Refused as x:
             raise Trouble(str(x))
         return dict(seen, sha256=got["sha256"])
+
+    def launchers(self, f):
+        """Ярлыки для главного экрана: сам файл выпуска или пакеты внутри архива — [{path, url, size, sha256[, at][, packed, crc]}]."""
+        if f["name"].lower().endswith(".nsp"):
+            seen = self.see(f)
+            return [dict({"path": f["name"]}, **{k: v for k, v in self.summed(f, seen).items() if k in ("url", "size", "sha256")})] if seen.get("launcher") else []
+        return [dict(x, url=f["url"]) for x in self._note(f).get("launchers", []) if not x.get("fake")]
 
     def _path(self, f):
         name = hashlib.sha256(("%s|%d|%s" % (f["url"], f["size"], f["updated"])).encode()).hexdigest()[:24] + ".json.gz"
@@ -69,7 +95,9 @@ class Memory:
 
     @staticmethod
     def _enough(got):
-        """Правила могли смениться: о нужных теперь программах знаем? А о безымянных — не плагины ли это?"""
+        """Правила могли смениться: о нужных теперь программах и ярлыках знаем? А о безымянных — не плагины ли это?"""
+        if "bad" not in got and not {x["path"] for x in got.get("launchers", [])} >= set(asset.launchers(got["entries"])):
+            return False
         return "bad" in got or {p["path"] for p in got["programs"]} >= set(asset.wanted([e[0] for e in got["entries"]])) and all("plugin" in p or p.get("name") or p.get("icon") or "name" not in p for p in got["programs"])
 
     def _ask(self, f):
@@ -103,7 +131,8 @@ def at(card, memory, rule={}):
     spare = None
     for r in pick.releases(card["releases"], rule.get("pre"))[:BACK]:
         by = {f["name"]: f for f in r["files"] if not named(f, "skip") and ("take" not in rule or named(f, "take"))}
-        seen = [memory.see(by[n]) for n in pick.switch_files(by)[:MOST]]
+        looked = pick.switch_files(by)[:MOST]
+        seen = [memory.see(by[n]) for n in looked]
         good = [g for g in seen if g.get("kind") in ("nro", "zip")]
         out = {"tag": r["tag"], "date": r["date"], "pre": r["pre"], "notes": r["notes"], "files": [], "others": [], "package": pick.packages(by), "closed": pick.closed_files(by)}
         if good:
@@ -115,11 +144,44 @@ def at(card, memory, rule={}):
             files = [main] + [g for g in seen if g.get("kind") == "data" and folder in g["folders"] and not pick.side(g["name"])] + placed
             out["files"] = [memory.summed(by[g["name"]], g) for g in files]
             out["others"] = _others(main, good)
+            inside = [f["name"] for f in files] + [n for n in looked if n not in {f["name"] for f in files}]
+            every = {f["name"]: f for f in r["files"] if not named(f, "skip")}
+            beside = [n for n in every if n.lower().endswith(".nsp") and every[n]["size"] <= asset.LAUNCHER and not pick.SWITCH2.search(n.lower())]      # «Game.Xbox.nsp» — ярлык порта с Xbox
+            out["launcher"], out["launchers"] = _launcher([x for n in inside + beside for x in memory.launchers(every[n])], rule)
             return out
         if not spare and (out["package"] or out["closed"]):
             out["files"] = [memory.summed(by[g["name"]], g) if "title_id" in rule else g for g in (memory.see(by[n]) for n in out["package"][:1]) if g.get("kind") == "nsp"]
             spare = out
     return spare
+
+
+def gifts(rule, cards, memory):
+    """Игру отдают даром, но выпускает её не автор порта. bring в правиле: [{repo, file — маска имени, to[, from]}]; берём из самого свежего выпуска, где такой файл есть."""
+    out = []
+    for g in rule.get("bring", []):
+        card = cards[g["repo"].lower()]
+        f = next((f for r in pick.releases(card["releases"], True) for f in r["files"] if fnmatch.fnmatchcase(f["name"].lower(), g["file"].lower())), None)
+        if not f:
+            raise ValueError("нет бесплатных файлов: %s, %s" % (g["repo"], g["file"]))
+        with memory.alone(f):                   # одну раздачу берут несколько портов сразу: качаем её один раз
+            out.append(dict(memory.gift(f, g["to"], g.get("from", "")), repo=card["repo"]))
+    return out
+
+
+ODD_ID = re.compile(r"(?<![0-9a-f])[0-9a-f]{13}(?!000)[0-9a-f]{3}(?![0-9a-f])", re.I)    # номер программы не кончается на 000: HOME такой пакет не поставит
+
+
+def _launcher(found, rule):
+    """Какой из ярлыков выпуска — этого порта, и как зовут остальных, если решать человеку. launcher в правиле — имя файла, пусто — ярлык не нужен."""
+    by_hand = rule.get("launcher")
+    if by_hand == "" or by_hand is None and "take" in rule:
+        return None, []
+    once = [x for x in list({x["sha256"]: x for x in reversed(found)}.values())[::-1] if not ODD_ID.search(x["path"])]
+    called = [(x["path"].rsplit("/", 1)[-1].lower(), x) for x in once]
+    if by_hand:
+        return next((x for n, x in called if fnmatch.fnmatchcase(n, by_hand.lower())), None), []
+    good = [x for n, x in called if "forwarder" in n] or once
+    return (good[0], []) if len(good) == 1 else (None, [x["path"] for x in good])
 
 
 def _same(a, b):

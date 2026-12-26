@@ -79,6 +79,11 @@ def nsp(files):
     return b"PFS0" + struct.pack("<III", len(files), len(names), 0) + table + names + data
 
 
+def launcher(fill=b"1"):
+    """Ярлык порта: маленький пакет, который система ставит на главный экран, — программа, картинка с названием и описание."""
+    return nsp({"01.nca": fill * 900, "02.nca": fill * 700, "03.cnmt.nca": fill * 90, "04.tik": b"t" * 20})
+
+
 class Bytes:
     """Файл «из сети»: отдаёт куски и помнит, сколько раз и сколько байт просили."""
 

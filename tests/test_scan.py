@@ -64,6 +64,12 @@ class Book(Folder):
         scan.save("state/store.json", {"a/fheroes2-git": [{"name": "fheroes2", "category": "game", "title": "fheroes2"}]})
         self.assertEqual(self.book()["a/fheroes2-git"]["id"], "fheroes2")
 
+    def test_launchers_a_person_must_choose_from_are_named(self):
+        self.add("A/game")
+        self.looked["a/game"]["launchers"] = ["Game.nsp", "Other.nsp"]
+        self.assertIn("A/game", self.book())            # сам порт в списке, ждёт только ярлык
+        self.assertEqual(scan.load("out/review.json", {}), {"A/game": "ярлыков несколько, нужно правило launcher: Game.nsp, Other.nsp"})
+
     def test_entry_home_would_refuse_is_left_out(self):
         self.add("a/good-nx")
         self.add("b/bad-nx")
@@ -269,9 +275,9 @@ class GitHub:
         names = re.findall(r'(r\d+): repository\(owner: "([^"]+)", name: "([^"]+)"\)', query)
         if "readme" in query:
             self.full += [n for _, _, n in names]
-        about = {"port-nx": "Port of a game to Switch", "tool": "Save manager for Nintendo Switch", "listed": "Save manager for Nintendo Switch", "fork-nx": "Port of a game to Switch", "stream": "Some project"}
+        about = {"port-nx": "Port of a game to Switch", "tool": "Save manager for Nintendo Switch", "listed": "Save manager for Nintendo Switch", "fork-nx": "Port of a game to Switch", "stream": "Some project", "data": "Save manager for Nintendo Switch"}
         parent = {"fork-nx": {"nameWithOwner": "up/stream"}}
-        return {a: {"nameWithOwner": o + "/" + n, "description": about[n], "licenseInfo": None, "stargazerCount": 1, "isArchived": False, "isFork": n in parent, "isPrivate": False, "homepageUrl": None, "parent": parent.get(n),
+        return {a: {"nameWithOwner": {"old/data": "a/tool"}.get(o + "/" + n, o + "/" + n), "description": about[n], "licenseInfo": None, "stargazerCount": 1, "isArchived": False, "isFork": n in parent, "isPrivate": False, "homepageUrl": None, "parent": parent.get(n),
                     "isLocked": False, "isDisabled": False, "hasIssuesEnabled": True, "isBlankIssuesEnabled": True, "issueTemplates": None,
                     "repositoryTopics": {"nodes": []}, "readme": None, "createdAt": "2024-01-01T00:00:00Z", "releases": {"nodes": [{
                         "tagName": "1", "name": "", "isDraft": False, "isPrerelease": False, "publishedAt": "2024-01-01T00:00:00Z", "description": "",
@@ -396,6 +402,25 @@ class LookAt(Folder):
         self.assertEqual([(e["id"], e["title"], e["repo"]) for e in scan.load("out/ports.json", {})["ports"]], [("port-nx", "One", "a/port-nx"), ("port-nx-two", "Two", "a/port-nx")])
         self.assertEqual(scan.load("out/skipped.json", {}), {"a/port-nx#three": "в выпусках нет файлов для Switch"})
         self.assertEqual(self.run_look(*scan.load("state/ids.json", {}), full=True), ([], looked_at))         # имена записей — тоже список репозиториев
+
+    def test_free_game_of_another_repository_comes_along(self):
+        """Игру отдаёт даром другой репозиторий, а в правиле он ещё под прежним именем: спрашиваем и о нём, но сам он в список не попадает."""
+        scan.save("state/moved.json", {"old/data": "a/tool"})
+        scan.save("lists/rules.json", {"a/port-nx": {"put": "yes", "bring": [{"repo": "Old/Data", "file": "*.nro", "to": "switch/port-nx/free.bin"}]}})
+        full, looked_at = self.run_look("a/port-nx", full=True)
+        self.assertEqual((full, sorted(looked_at)), (["data", "port-nx"], ["a/port-nx"]))
+        self.assertEqual([(g["repo"], g["to"], g["kind"]) for g in looked_at["a/port-nx"].get("gifts", [])], [("a/tool", "switch/port-nx/free.bin", "file")])
+        self.folder()
+        self.assertEqual([(e["id"], [f["to"] for f in e["files"]]) for e in scan.load("out/ports.json", {})["ports"]], [("port-nx", ["switch/port-nx/port-nx.nro", "switch/port-nx/free.bin"])])
+
+    def test_free_game_that_is_gone_does_not_drop_the_port(self):
+        """Раздачу убрали: порт остаётся в списке таким, каким его видели в прошлый раз."""
+        rule = {"put": "yes", "bring": [{"repo": "a/tool", "file": "*.nro", "to": "switch/port-nx/free.bin"}]}
+        scan.save("lists/rules.json", {"a/port-nx": rule})
+        was = self.run_look("a/port-nx", full=True)[1]
+        scan.save("lists/rules.json", {"a/port-nx": dict(rule, bring=[dict(rule["bring"][0], file="*.zip")])})
+        self.assertEqual(self.run_look("a/port-nx", full=True)[1], was)
+        self.assertEqual(len(was["a/port-nx"]["gifts"]), 1)
 
     def test_words_of_the_owner_reach_the_choice_of_files(self):
         scan.save("lists/rules.json", {"a/port-nx": {"put": "yes", "skip": ["*.nro"]}})

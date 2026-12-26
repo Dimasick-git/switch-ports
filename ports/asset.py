@@ -2,6 +2,7 @@
 
 gather ходит в сеть, look делает выводы. Правила меняются чаще, чем файлы: поменялось правило — качать заново ничего не надо.
 """
+import fnmatch
 import hashlib
 import re
 import struct
@@ -11,6 +12,7 @@ from ports import content, net, nro, pick, ziplist
 TINY = 2 << 20              # такой файл проще взять целиком
 SMALL = 4 << 20             # и такой тоже, если GitHub не назвал его суммы: её всё равно считать. Больше — уже не в память
 MANY = 6                    # о стольких программах архива узнаём подробности
+LAUNCHER = 1 << 20          # ярлык для главного экрана — картинка и ссылка на программу; пакет больше — уже сама игра
 MAX_FILE = 0xFFFFFFFE       # файл в 4 ГБ карта с FAT32 не вместит
 MAX_COUNT = 20000           # столько файлов в архиве читает HOME
 PAPER = re.compile(r"(?:^|/)(?:readme|licen[cs]e|copying|changelog|changes|credits|authors|install|news|todo|version|notice)[^/]*$|\.(?:txt|md|pdf|html?|url|rtf|docx?|nfo|sha256|png|jpe?g)$", re.I)
@@ -89,7 +91,31 @@ def _archive(read, size):
             programs.append(_program(ziplist.File(read, e), e.size, name))
         except (nro.NotNro, ziplist.NotZip):
             programs.append({"path": name, "size": e.size, "fake": True})
-    return {"entries": [[e.name, e.size, e.method] for e in z.entries], "odd": z.odd, "programs": programs}
+    entries = [[e.name, e.size, e.method] for e in z.entries]
+    return {"entries": entries, "odd": z.odd, "programs": programs, "launchers": [_launcher(read, by[n], z.odd) for n in launchers(entries)]}
+
+
+def _launcher(read, e, odd):
+    """Пакет из архива, если это ярлык: где его данные лежат в самом файле выпуска, — HOME возьмёт только их. fake — не ярлык."""
+    try:
+        f = ziplist.File(read, e)
+        data = b"" if odd == "encrypted" else f(0, e.size)
+        if len(data) != e.size or not _installs(_package(lambda at, n: data[at:at + n], e.size)["entries"]):
+            raise Bad("не ярлык")
+    except (Bad, ziplist.NotZip):
+        return {"path": e.name, "fake": True}
+    return dict({"path": e.name, "size": e.size, "sha256": hashlib.sha256(data).hexdigest(), "at": f.start}, **{"packed": e.packed, "crc": e.crc} if e.method else {})
+
+
+def launchers(entries):
+    """Пакеты архива, которые могут быть ярлыком порта. Модули системы — не они."""
+    return [n for n, size, method in entries if n.lower().endswith(".nsp") and 0 < size <= LAUNCHER and method in (0, 8) and not re.search(r"(?:^|/)atmosphere/", n, re.I)][:MANY]
+
+
+def _installs(entries):
+    """Такой пакет система поставит: в нём описание, программа и картинка с названием. В exefs.nsp и подобных — только код."""
+    low = [n.lower() for n, *_ in entries]
+    return sum(n.endswith(".cnmt.nca") for n in low) == 1 and sum(n.endswith(".nca") for n in low) >= 3
 
 
 def wanted(names):
@@ -99,7 +125,7 @@ def wanted(names):
     return sorted(mine, key=lambda n: (n != at["main"], n.count("/"), n.lower()))[:MANY]
 
 
-def look(a, facts, to=""):
+def look(a, facts, to="", start=""):
     """Выводы из того, что собрал gather; сети не нужно. kind: nro — программа, zip — архив с ней, data — архив с её файлами, nsp — пакет системы."""
     out, low = {"name": a["name"], "url": a["url"], "size": a["size"], "sha256": facts["sha256"]}, a["name"].lower()
     if low.endswith(".nro"):
@@ -109,8 +135,8 @@ def look(a, facts, to=""):
         return dict(out, kind="nro", **{"from": "", "to": "switch/%s/" % stem}, binary="switch/%s/%s.nro" % (stem, stem), count=1, extra=0, bytes=a["size"], programs=[_named(p)], game=_game(files), system=[], left=[], odd="", **_data(files))
     if low.endswith((".nsp", ".nsz")):
         return dict(out, kind="nsp", **{"from": "", "to": ""}, binary="", count=len(facts["entries"]), extra=0, bytes=sum(e[1] for e in facts["entries"]), programs=[_named({"path": a["name"], "size": a["size"]})],
-                    game=_game([(a["name"], a["size"])]), system=[], left=[], odd="", data=0, media=0, big=[])
-    return dict(out, **(_placed(facts, to) if to else _unpacked(facts)))
+                    game=_game([(a["name"], a["size"])]), system=[], left=[], odd="", data=0, media=0, big=[], launcher=low.endswith(".nsp") and a["size"] <= LAUNCHER and _installs(facts["entries"]))
+    return dict(out, **(_placed(facts, to, start) if to else _unpacked(facts)))
 
 
 def _ours(p):
@@ -177,9 +203,15 @@ def _extra(entries, odd):
     return _files(start, "switch/", [(n, size) for n, size in mine if n.startswith(start)], odd)
 
 
-def _placed(facts, to):
-    """Архив без программы, которому место на карте назвал человек."""
-    return dict(_files("", to, [(n, size) for n, size, _ in facts["entries"] if not content.RUBBISH.search(n.lower())], facts["odd"]), placed=True)
+def _placed(facts, to, start=""):
+    """Архив без программы, которому место на карте назвал человек. start — какую папку архива взять, можно маской: номер версии в ней меняется."""
+    mine = [(n, size) for n, size, _ in facts["entries"] if not content.RUBBISH.search(n.lower())]
+    if start:
+        deep = start.count("/")
+        start = next((s for s in ("/".join(n.split("/")[:deep]) + "/" for n, _ in mine if n.count("/") >= deep) if fnmatch.fnmatchcase(s.lower(), start.lower())), "")
+        if not start:
+            raise Bad("нет такой папки в архиве")
+    return dict(_files(start, to, [(n, size) for n, size in mine if n.startswith(start)], facts["odd"]), placed=True)
 
 
 def _files(start, to, mine, odd):

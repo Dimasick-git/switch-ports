@@ -132,6 +132,32 @@ class Entry(unittest.TestCase):
         e = book.entry("a", card(), got, None, {"title_id": "0100963461c50000", "free": True, "icon": "abcd"})
         self.assertEqual((e["files"][0]["title"], e["needs"], e["icon"]), ("0100963461C50000", None, "abcd"))
 
+    def test_free_data_goes_along_and_says_where_it_lies(self):
+        far = "https://github.com/free/data/releases/download/v1/"
+        gifts = [{"name": "set.zip", "url": far + "set.zip", "size": 50, "sha256": "ef" * 32, "kind": "data", "from": "set/", "to": "switch/hl2/id1/", "bytes": 70, "repo": "free/data"},
+                 {"name": "a.mpq", "url": far + "a.mpq", "size": 6, "sha256": "ab" * 32, "kind": "file", "from": "", "to": "switch/hl2/spawn.mpq", "bytes": 6, "repo": "free/data"}]
+        bare, e = book.entry("hl2_nx", card(), looked(), HUB, {}), book.entry("hl2_nx", card(), dict(looked(), gifts=gifts), HUB, {"bring": [{}]})
+        self.assertTrue(bare["needs"] and e["needs"] is None)               # игра приехала с портом: своей копии он не просит
+        self.assertEqual(e["files"][1:], [{k: v for k, v in g.items() if k != "bytes" and (k, v) != ("from", "")} for g in gifts])
+        self.assertEqual((e["size"], e["unpacked"], e["binary"], book.wrong(e)), (bare["size"] + 56, bare["unpacked"] + 76, bare["binary"], ""))
+        for field, value in {"repo": "free/other", "to": "switch/hl2/", "url": "https://example.org/a.mpq"}.items():
+            self.assertTrue(book.wrong(dict(e, files=e["files"][:2] + [dict(e["files"][2], **{field: value})])), field)
+        self.assertTrue(book.wrong(dict(e, files=e["files"][:2] + [dict(e["files"][2], to="switch/hl2/a.nro")])))
+        self.assertTrue(book.wrong(dict(e, files=[e["files"][0], {k: v for k, v in e["files"][1].items() if k != "repo"}])))
+        self.assertTrue(book.wrong(dict(e, files=e["files"][:1] + e["files"][1:2] * 8)))
+
+    def test_launcher_for_the_main_screen(self):
+        """Ярлык открывает программу по пути, который вписал автор. Раскладку выбрали мы — такой путь не наш, и нужен ли ярлык, скажет человек."""
+        x = {"path": "Game.nsp", "url": looked()["files"][0]["url"], "size": 9, "sha256": "cd" * 32, "at": 70, "packed": 8, "crc": 5}
+        want = {k: x[k] for k in ("url", "size", "sha256", "at", "packed", "crc")}
+        ready, ours = looked("zip", launcher=x), looked(launcher=x)
+        self.assertEqual(book.entry("hl2_nx", card(), ready, HUB, {})["launcher"], want)
+        self.assertNotIn("launcher", book.entry("hl2_nx", card(), ours, HUB, {}))
+        self.assertEqual(book.entry("hl2_nx", card(), ours, HUB, {"launcher": "*.nsp"})["launcher"], want)
+        self.assertNotIn("launcher", book.entry("hl2_nx", card(), ready, HUB, {"move": "switch/other/"}))
+        self.assertNotIn("launcher", book.entry("hl2_nx", card(), looked("zip", launcher=None), HUB, {}))
+        self.assertNotIn("launcher", book.entry("hl2_nx", card(), looked("zip"), HUB, {}))
+
     def test_needs_files_of_the_own_copy(self):
         e = book.entry("hl2_nx", card(), looked(), HUB, {})
         self.assertEqual({k: e["needs"][k] for k in ("game", "platform", "to")}, {"game": "Half-Life 2", "platform": "Android", "to": "switch/hl2/"})
@@ -226,6 +252,18 @@ class Sound(unittest.TestCase):
                         ({"to": "atmosphere/x.nro"}, {}), ({"to": "switch/../x.nro"}, {}), ({"to": "switch/a:b/x.nro"}, {}), ({"to": "switch//x.nro"}, {}), ({"kind": "zip", "from": "", "to": "switch"}, {}), ({"kind": "nsp"}, {}), ({"kind": "exe"}, {}),
                         ({}, {"binary": "switch/x.txt"}), ({}, {"binary": ""}), ({}, {"id": "a/b"}), ({}, {"id": "x" * 65}), ({}, {"files": []})):
             self.assertTrue(self.say(file, **k), (file, k))
+
+    def test_game_files_from_steam(self):
+        """Запись о файлах из Steam HOME проверяет сама и негодную молча отбрасывает: об ошибке в правиле говорим здесь."""
+        def said(**k):
+            steam = dict({"app": 38410, "size": 650000000, "depots": [38411], "take": [{"from": "master.dat", "to": "switch/fallout2/"}]}, **k)
+            return self.say(needs={"game": "Fallout 2", "steam": steam})
+        for good in ({}, {"depots": []}, {"take": [{"from": "", "to": "switch/a/"}]}, {"take": [{"from": "data/*.dat", "to": "switch/a/data/"}]}, {"take": [{"from": "data/", "to": "switch/a/"}] * 16}):
+            self.assertEqual("", said(**good), good)
+        for bad in ({"app": 0}, {"app": "38410"}, {"size": 0}, {"depots": ["38411"]}, {"depots": list(range(1, 18))}, {"take": []}, {"take": [{"from": "a", "to": "switch/a/"}] * 17},
+                    {"take": [{"from": "a", "to": "switch/"}]}, {"take": [{"from": "a", "to": "switch/a"}]}, {"take": [{"from": "a", "to": "config/a/"}]}, {"take": [{"from": "a", "to": "switch/../b/"}]},
+                    {"take": [{"from": "*/a", "to": "switch/a/"}]}, {"take": [{"from": "a*b*", "to": "switch/a/"}]}, {"take": [{"from": "../a", "to": "switch/a/"}]}, {"take": [{"from": "a"}]}, {"extra": 1}):
+            self.assertIn("Steam", said(**bad), bad)
 
     def test_package_only_in_the_personal_list(self):
         e = book.entry("lb", card(readme=""), looked(file={"name": "lb.nsp", "kind": "nsp", "to": "", "binary": "", "programs": [{"path": "lb.nsp", "name": "", "author": "", "version": "", "icon": "", "size": 100}]}), None, {"title_id": "0100963461c50000"})

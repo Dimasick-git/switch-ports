@@ -3,9 +3,10 @@ import hashlib
 import io
 import unittest
 import zipfile
+import zlib
 
 from ports import asset
-from tests.make import nro, nsp
+from tests.make import launcher, nro, nsp
 from tests.server import Server
 
 GAME = nro({0: ("OpenTTD", "OpenTTD Team")}, "14.1", b"\xff\xd8pic")
@@ -154,6 +155,46 @@ class Look(unittest.TestCase):
         got = self.look("x.zip", data, digest="sha256:" + "ab" * 32, small=1 << 20)
         self.assertEqual(got["programs"][0]["name"], "OpenTTD")
         self.assertTrue(all("Range" in h for _, h in self.server.seen))
+
+
+class Launcher(unittest.TestCase):
+    """Ярлык порта на главном экране — пакет в самом архиве. HOME берёт из архива только его, поэтому сканер говорит, где он там лежит."""
+
+    def found(self, files, method=zipfile.ZIP_DEFLATED, **k):
+        self.data = pack(dict({"switch/x/x.nro": GAME}, **files), method)
+        with Server({"/x.zip": self.data}) as s:
+            self.server = s
+            return asset.gather({"name": "x.zip", "url": s.url + "/x.zip", "size": len(self.data), "digest": None}, **k)["launchers"]
+
+    def test_where_it_lies(self):
+        body = launcher()
+        for method in (zipfile.ZIP_DEFLATED, zipfile.ZIP_STORED):
+            (x,) = self.found({"Game forwarder.nsp": body}, method)
+            self.assertEqual((x["path"], x["size"], x["sha256"]), ("Game forwarder.nsp", len(body), hashlib.sha256(body).hexdigest()))
+            raw = self.data[x["at"]:x["at"] + x.get("packed", x["size"])]
+            self.assertEqual(zlib.decompress(raw, -15) if "packed" in x else raw, body)
+            self.assertEqual(("packed" in x, x.get("crc")), (True, zlib.crc32(body)) if method == zipfile.ZIP_DEFLATED else (False, None))
+
+    def test_only_its_own_piece_is_read_from_a_big_archive(self):
+        self.assertEqual(len(self.found({"big.bin": bytes(range(256)) * 40000, "x.nsp": launcher()}, zipfile.ZIP_STORED, small=1 << 20)), 1)
+        self.assertTrue(all("Range" in h for _, h in self.server.seen))
+
+    def test_what_is_not_a_launcher(self):
+        """Подмена кода программы, модуль системы, сама игра пакетом и что угодно под видом пакета."""
+        code = nsp({"main": b"1" * 900, "main.npdm": b"2" * 90})
+        for name, body in (("exefs.nsp", code), ("switch/x/mem.nsp", code), ("atmosphere/contents/0100000000001000/x.nsp", launcher()), ("x.nsp", b"nothing" * 100), ("x.nsp", nsp({"01.nca": b"1", "03.cnmt.nca": b"1"})),
+                           ("game.nsp", nsp({"01.nca": bytes(range(256)) * 5000, "02.nca": b"1", "03.cnmt.nca": b"1"})), ("x.nsz", launcher()), ("x.nsp", b"")):
+            self.assertEqual([x for x in self.found({name: body}) if not x.get("fake")], [], name)
+
+    def test_no_package_no_words_about_it(self):
+        self.assertEqual(self.found({"switch/x/a.bin": b"1"}), [])
+
+    def test_package_beside_the_archive(self):
+        def said(name, body):
+            with Server({"/" + name: body}) as s:
+                a = {"name": name, "url": s.url + "/" + name, "size": len(body), "digest": None}
+                return asset.look(a, asset.gather(a))["launcher"]
+        self.assertEqual([said("x.nsp", launcher()), said("x.nsp", nsp({"main": b"1", "main.npdm": b"2"})), said("x.nsp", nsp({"01.nca": bytes(range(256)) * 5000, "02.nca": b"1", "03.cnmt.nca": b"1"}))], [True, False, False])
 
 
 class Names(unittest.TestCase):

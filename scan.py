@@ -205,6 +205,8 @@ def open_up(cards, names, rules, memory, keep=lambda looked: None):
         nonlocal done
         try:
             got = look.at(cards[whole(name)], memory, rules.get(name, {}))
+            if got and got["files"]:
+                got["gifts"] = look.gifts(rules.get(name, {}), cards, memory)
             with lock:
                 looked[name] = got
         except Exception as x:                      # один негодный выпуск не должен ронять весь обход
@@ -223,6 +225,15 @@ def open_up(cards, names, rules, memory, keep=lambda looked: None):
     return looked, bad
 
 
+def givers(api, cards, names, rules):
+    """Карточки тех, у кого порты берут бесплатные файлы: сами эти репозитории — не порты, и в списке их не будет."""
+    want = {g["repo"].lower() for n in names for g in rules.get(n, {}).get("bring", [])}
+    if not want:
+        return cards
+    got, moved = know(api, want)[0], load("state/moved.json", {})
+    return dict(cards, **got, **{old: got[moved[old]] for old in want if moved.get(old, old) != old and moved[old] in got})
+
+
 def everyone():
     """Кого смотреть: кого нашёл поиск, кого вписали рукой и кто уже в списке — из него порт не пропадёт, даже если поиск о нём промолчал."""
     return {*load("state/found.json", {}), *load("state/ids.json", {}), *(n for n, r in load("lists/rules.json", {}).items() if r.get("put") == "yes")}
@@ -236,6 +247,7 @@ def look_at(api, names, full=False):
     cards, names = sources(api, cards, names, rules)
     print("карточек", len(cards), "смотрим", len(names), flush=True)
     names += [n for n in rules if "#" in n and whole(n) in names]
+    cards = givers(api, cards, names, rules)
     looked, bad = open_up(cards, names, rules, memory, lambda looked: save("state/looked.json", dict(was, **looked)))
     if full and not bad:
         memory.forget()
@@ -311,7 +323,7 @@ def ask_folders():
 
 
 def write_book(anyway=False, api=None):
-    """ports.json — список, review.json — о чём должен решить человек, skipped.json — кто не прошёл и почему."""
+    """ports.json — список, review.json — о чём должен решить человек (порт или его ярлык), skipped.json — кто не прошёл и почему."""
     s, said = gathered(), load("state/where.json", {})
     ports = [book.entry(s.ids[n], s.cards[n], s.looked[n], s.hub.get(n), s.rules.get(n, {}), s.was.get(s.ids[n], ""), said.get(s.looked[n]["files"][0]["sha256"])) for n in s.yes]
     for e in list(ports):
@@ -327,7 +339,8 @@ def write_book(anyway=False, api=None):
     save("state/ids.json", dict(s.given, **s.ids))
     count(api, ports)
     put_out("out", ports)
-    save("out/review.json", s.ask)
+    several = {s.cards[n]["repo"]: s.looked[n]["launchers"] for n in s.yes if s.looked[n].get("launchers")}
+    save("out/review.json", dict(s.ask, **{repo: "ярлыков несколько, нужно правило launcher: " + ", ".join(names) for repo, names in several.items()}))
     save("out/skipped.json", s.no)
     print("в списке", len(ports), "на просмотр", len(s.ask), "мимо", len(s.no), flush=True)
 
@@ -349,7 +362,7 @@ def write_own(api):
     rules = load("personal/rules.json", {})
     cards, names = know(api, rules)
     rules = now(rules, load("state/moved.json", {}))
-    looked, _ = open_up(cards, names, rules, look.Memory(at("state/facts"), at("state/icons")))
+    looked, _ = open_up(givers(api, cards, names, rules), names, rules, look.Memory(at("state/facts"), at("state/icons")))
     ready = [n for n in names if looked.get(n) and looked[n]["files"]]
     ids = book.ids([cards[n]["repo"] for n in ready], {}, {})
     ports = [book.entry(ids[n], cards[n], looked[n], None, rules[n]) for n in ready]

@@ -164,7 +164,8 @@
   "why": "правка к купленной игре, а не порт"
  },
  "brendongl/supermariowar-nx": {
-  "free": true
+  "free": true,
+  "launcher": "supermariowar-nx-*forwarder.nsp"
  },
  "bscarell/GuitarNX": {
   "put": "yes",
@@ -300,14 +301,15 @@
  },
  "Dima353/2ship2harkinian-Switch-rus": {
   "put": "yes",
-  "why": "порт под свой ROM, с русским переводом",
+  "why": "порт под свой ROM, с русским переводом; ярлык автора не берём: его номер 05AFBD9D6A8CCCF5 не кончается на 000, HOME такой пакет не ставит",
   "title": "The Legend of Zelda: Majora's Mask (2Ship, русский перевод)",
   "platform": "Nintendo 64",
   "needs": {
    "game": "The Legend of Zelda: Majora's Mask",
    "platform": "Nintendo 64"
   },
-  "about": "2 Ship 2 Harkinian, порт Majora's Mask, с русским переводом"
+  "about": "2 Ship 2 Harkinian, порт Majora's Mask, с русским переводом",
+  "launcher": ""
  },
  "Dimasick-git/LUCID-BLOCKS-NX": {
   "put": "no",
@@ -546,11 +548,23 @@
   "free": true
  },
  "worthis/ZeldaOLB-new-engine": {
-  "free": true
+  "needs": {
+   "game": "Zelda: Oni Link Begins",
+   "platform": "PC",
+   "to": "switch/ZeldaOLB/",
+   "how": "The author keeps the files of the game apart from the program, and it does not start without them. On a computer open github.com/worthis/ZeldaOLB-new-engine, choose Code → Download ZIP and copy the folder data from the archive to /switch/ZeldaOLB/."
+  },
+  "put": "yes"
  },
  "worthis/ZeldaROTH-new-engine": {
   "title": "The Legend of Zelda: Return of the Hylian",
-  "free": true
+  "needs": {
+   "game": "Zelda: Return of the Hylian",
+   "platform": "PC",
+   "to": "switch/ZeldaROTH/",
+   "how": "The author keeps the files of the game apart from the program, and it does not start without them. On a computer open github.com/worthis/ZeldaROTH-new-engine, choose Code → Download ZIP and copy the folder data from the archive to /switch/ZeldaROTH/."
+  },
+  "put": "yes"
  },
  "yassinsolim/aw-nx": {
   "folder": "switch/aw-nx/",
@@ -618,7 +632,8 @@
    "to": "switch/Lorera/",
    "how": "Copy the APK of your own Lorera for Android to /switch/Lorera/ under the name game.apk."
   },
-  "title": "Lorera"
+  "title": "Lorera",
+  "launcher": "lorera-forwarder.nsp"
  },
  "iqbalriz/hawx_nx": {
   "put": "yes",
@@ -1844,7 +1859,8 @@
   "put": "yes",
   "free": true,
   "program": "PKMSVV.nro",
-  "title": "Pokémon Survivor"
+  "title": "Pokémon Survivor",
+  "launcher": ""
  },
  "Vroccolli/MegaMan-Fan-Legacy-Collection": {
   "program": "MegaManFanLegacy.nro",
@@ -2073,26 +2089,42 @@
   "title": "Doom (sillydoom)"
  },
  "d3adconnection/nyan-doom-nx": {
-  "needs": {
-   "game": "Doom, Doom II, Heretic or Hexen",
-   "platform": "PC",
-   "to": "switch/nyan-doom/",
-   "how": "Copy DOOM.WAD, DOOM2.WAD, HERETIC.WAD or HEXEN.WAD of your own game to /switch/nyan-doom/. The free Freedoom works too."
-  },
   "put": "yes",
-  "title": "Doom (Nyan Doom)"
+  "title": "Doom (Nyan Doom)",
+  "bring": [
+   {
+    "repo": "freedoom/freedoom",
+    "file": "freedoom-[0-9]*.zip",
+    "from": "freedoom-*/",
+    "to": "switch/nyan-doom/"
+   }
+  ],
+  "about": "A cuddly Doom engine with the free game Freedoom inside, two campaigns. For Doom, Doom II, Heretic or Hexen copy its .WAD of your own copy to /switch/nyan-doom/.",
+  "platform": "PC"
  },
  "Thorhax/GZDoom-NX-2026": {
-  "needs": {
-   "game": "Doom",
-   "platform": "PC"
-  }
+  "bring": [
+   {
+    "repo": "freedoom/freedoom",
+    "file": "freedoom-[0-9]*.zip",
+    "from": "freedoom-*/",
+    "to": "switch/gzdoom/"
+   }
+  ],
+  "about": "GZDoom rebuilt with new tools, with the free game Freedoom inside, two campaigns. For Doom, Doom II, Heretic or Hexen copy its .WAD of your own copy to /switch/gzdoom/.",
+  "platform": "PC"
  },
  "theargodarkness/gzdoom-nx-modern-plus": {
-  "needs": {
-   "game": "Doom",
-   "platform": "PC"
-  }
+  "bring": [
+   {
+    "repo": "freedoom/freedoom",
+    "file": "freedoom-[0-9]*.zip",
+    "from": "freedoom-*/",
+    "to": "switch/gzdoom/iwads/"
+   }
+  ],
+  "about": "GZDoom with split screen, with the free game Freedoom inside, two campaigns. For Doom, Doom II, Heretic or Hexen copy its .WAD of your own copy to /switch/gzdoom/iwads/.",
+  "platform": "PC"
  },
  "doukutsu-rs/doukutsu-rs": {
   "needs": {
@@ -2347,16 +2379,28 @@
   "why": "в каталоге fortheusers та же или новее, и полнее: с данными показа"
  },
  "fgsfdsfgs/QuakespasmNX": {
-  "needs": {
-   "game": "Quake",
-   "platform": "PC"
-  }
+  "bring": [
+   {
+    "repo": "lavenderdotpet/LibreQuake",
+    "file": "full.zip",
+    "from": "full/id1/",
+    "to": "switch/quakespasm/id1/"
+   }
+  ],
+  "about": "Quakespasm with the free game LibreQuake inside. For Quake itself put pak0.pak and pak1.pak of your own copy into /switch/quakespasm/id1/ instead.",
+  "platform": "PC"
  },
  "thegamingboyridwan-tech/Quakespasmnx-enhanced-": {
-  "needs": {
-   "game": "Quake",
-   "platform": "PC"
-  }
+  "bring": [
+   {
+    "repo": "lavenderdotpet/LibreQuake",
+    "file": "full.zip",
+    "from": "full/id1/",
+    "to": "switch/quakespasm/id1/"
+   }
+  ],
+  "about": "Quakespasm for the newer Quake files, with the free game LibreQuake inside. For Quake itself put pak0.pak and pak1.pak of your own copy into /switch/quakespasm/id1/ instead.",
+  "platform": "PC"
  },
  "KranKRival/OpenJazzNX": {
   "put": "yes",
@@ -2511,7 +2555,8 @@
   "needs": {
    "game": "Re-Volt",
    "platform": "PC"
-  }
+  },
+  "launcher": "rvgl.*.nsp"
  },
  "nesktf/rvgl_nx": {
   "needs": {
@@ -2722,7 +2767,8 @@
  "antoxa2584x/revib-sw": {
   "needs": {
    "game": "Vib-Ribbon"
-  }
+  },
+  "launcher": "vib-ribbon-forwarder*.nsp"
  },
  "webvlad/VangersNSX": {
   "needs": {
@@ -2769,10 +2815,15 @@
  },
  "aeon1911/DevilutionX-XeatedEdition": {
   "put": "yes",
-  "needs": {
-   "game": "Diablo",
-   "platform": "PC"
-  }
+  "bring": [
+   {
+    "repo": "diasurgical/devilutionx-assets",
+    "file": "spawn.mpq",
+    "to": "switch/devilutionx/spawn.mpq"
+   }
+  ],
+  "about": "A fork of DevilutionX 1.5.5 with the free demo of Diablo inside. For the whole game copy DIABDAT.MPQ of your own copy to /switch/devilutionx/; for Hellfire also hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq.",
+  "platform": "PC"
  },
  "hiimghostine/ONScripter-NX-21.0.0": {
   "put": "no",
@@ -3190,7 +3241,8 @@
    "platform": "Xbox",
    "to": "switch/mcdub3remix-nx/game-usa/",
    "how": "On a computer, unpack the disc of your own Midnight Club 3: DUB Edition Remix (USA) for Xbox. Copy its files to /switch/mcdub3remix-nx/game-usa/."
-  }
+  },
+  "launcher": "mcdub3remix-nx-usa-*.nsp"
  },
  "Kaays/nfscarbon-nx": {
   "put": "yes",
@@ -3316,12 +3368,15 @@
   "put": "yes",
   "title": "Diablo (DevilutionX)",
   "folder": "switch/devilutionx/",
-  "needs": {
-   "game": "Diablo",
-   "platform": "PC",
-   "to": "switch/devilutionx/",
-   "how": "Copy DIABDAT.MPQ from your Diablo CD or installation to /switch/devilutionx/. Without the full game, spawn.mpq from the free shareware version works too.\nFor the Hellfire expansion also copy hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq."
-  }
+  "bring": [
+   {
+    "repo": "diasurgical/devilutionx-assets",
+    "file": "spawn.mpq",
+    "to": "switch/devilutionx/spawn.mpq"
+   }
+  ],
+  "about": "DevilutionX with the free demo of Diablo inside. For the whole game copy DIABDAT.MPQ of your own copy to /switch/devilutionx/; for Hellfire also hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq.",
+  "platform": "PC"
  },
  "bvschaik/julius": {
   "put": "yes",
@@ -4079,12 +4134,25 @@
  "dguenther/alephone-switch": {
   "put": "yes",
   "title": "Marathon (Aleph One)",
-  "needs": {
-   "game": "Marathon, Marathon 2 or Marathon Infinity",
-   "platform": "PC",
-   "to": "switch/alephone/",
-   "how": "The Marathon games are given away for free: download one on the page alephone.lhowon.org/scenarios.html and unpack it to /switch/alephone/."
-  }
+  "bring": [
+   {
+    "repo": "Aleph-One-Marathon/alephone",
+    "file": "Marathon-20250829-Data.zip",
+    "to": "switch/alephone/"
+   },
+   {
+    "repo": "Aleph-One-Marathon/alephone",
+    "file": "Marathon2-20250829-Data.zip",
+    "to": "switch/alephone/"
+   },
+   {
+    "repo": "Aleph-One-Marathon/alephone",
+    "file": "MarathonInfinity-20250829-Data.zip",
+    "to": "switch/alephone/"
+   }
+  ],
+  "about": "Marathon, Marathon 2 and Marathon Infinity on the Aleph One engine: all three games are free and come along.",
+  "platform": "PC"
  },
  "kgsws/eduke32": {
   "put": "yes",
@@ -5126,7 +5194,8 @@
   "needs": {
    "game": "Sonic R",
    "platform": "PC"
-  }
+  },
+  "launcher": "sonic-radiant*.nsp"
  },
  "GreenSwampDweller/torchlight-rekindled": {
   "needs": {
@@ -5593,7 +5662,8 @@
    "platform": "PC",
    "to": "switch/FalloutNV/",
    "how": "Copy the whole folder of your own Fallout: New Vegas for PC, the one with Data and FalloutNV.exe, to /switch/FalloutNV/, about 10 GB with the add-ons.\nStart it over a game (hold R): from the album there is not enough memory."
-  }
+  },
+  "launcher": "nv-rs-*forwarder*.nsp"
  },
  "new-coke/viblivion": {
   "needs": {
@@ -5685,7 +5755,8 @@
   "about": "Break the bricks with the ball; there are power-ups"
  },
  "antoxa2584x/flatout2-sw": {
-  "about": "Static recompilation of the Xbox version of FlatOut 2, no emulator inside"
+  "about": "Static recompilation of the Xbox version of FlatOut 2, no emulator inside",
+  "launcher": "flatout.2.*.nsp"
  },
  "FurryLilManChild/MPH-nx": {
   "about": "Static recompilation of Metroid Prime Hunters"
@@ -5706,6 +5777,57 @@
   "about": "Side-scrolling dogfights of First World War triplanes, a remake of the 1996 game"
  },
  "tbittech/kof2002um-nx": {
-  "author": "tbittech"
+  "author": "tbittech",
+  "launcher": "kof2002um-nx-forwarder.nsp"
+ },
+ "XDASCATX/DS2_switch": {
+  "launcher": "dark.souls.ii.*.nsp"
+ },
+ "emoldtmann/Blobby-Volley-2-Switch": {
+  "launcher": "blobby volley 2*forwarder*.nsp"
+ },
+ "davidka2261-ai/heroes5-switch": {
+  "launcher": "heroes5-forwarder.nsp"
+ },
+ "jvankooo/masseffect-cinnamon": {
+  "launcher": "masseffect-nx-forwarder.nsp"
+ },
+ "antoxa2584x/nfsu2-sw": {
+  "launcher": "nfs.underground.2.*.nsp"
+ },
+ "jacquesdupontd/port0r": {
+  "launcher": ""
+ },
+ "Thorhax/DevilutionX-NX-Modern": {
+  "bring": [
+   {
+    "repo": "diasurgical/devilutionx-assets",
+    "file": "spawn.mpq",
+    "to": "switch/devilutionx/spawn.mpq"
+   }
+  ],
+  "about": "DevilutionX rebuilt with new tools, with the free demo of Diablo inside. For the whole game copy DIABDAT.MPQ of your own copy to /switch/devilutionx/; for Hellfire also hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq.",
+  "platform": "PC"
+ },
+ "Thorhax/Quakespasm-NX-Modern": {
+  "bring": [
+   {
+    "repo": "lavenderdotpet/LibreQuake",
+    "file": "full.zip",
+    "from": "full/id1/",
+    "to": "switch/quakespasm/id1/"
+   }
+  ],
+  "about": "Quakespasm rebuilt with new tools, with the free game LibreQuake inside. For Quake itself put pak0.pak and pak1.pak of your own copy into /switch/quakespasm/id1/ instead.",
+  "platform": "PC"
+ },
+ "antoxa2584x/burnout3-sw": {
+  "launcher": "burnout.3.*.nsp"
+ },
+ "antoxa2584x/nfsc-sw": {
+  "launcher": "nfs.carbon.*.nsp"
+ },
+ "antoxa2584x/nfsu1-sw": {
+  "launcher": "nfs.underground.xbox.*.nsp"
  }
 }
